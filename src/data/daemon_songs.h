@@ -6,6 +6,11 @@
 // the true note, the most agreeing first (a candidate leaves as the note is learned, the last listed first)
 #define SONG_WINDOW 31
 static const s8 sSongStatic[] = {2, -2, 4, -3, 5, -4, 1, -1};
+// T-611: a static note's chord -- the true note and at most this many candidates, a candidate this many cents
+// out a step from the true note (sharp above, flat below), the true note this many flat, scaled by how far
+#define SONG_CHORD       2
+#define SONG_CHORD_CENTS 9
+#define SONG_TRUE_CENTS  6
 
 // a note: its MIDI key, its length in half beats, and the share of its part (of 255) at which it is learned;
 // a part's last note at 255 exactly -- perfect is every note

@@ -10,15 +10,17 @@
 //     the tune    the HARP on SE2, a note at its frame (its start counted in half beats from the part's start, so the
 //                 tune and the bass never drift apart)
 //     the bass    the HARP on SE3, a root a bar, quieter until the part is known
-//     the static  a note not yet learned: the same HARP note, its pitch flickering every FLICKER frames among the notes
-//                 in the key that agree with it (sSongStatic, the least agreeing leaving first as it is learned) and the
-//                 true note more often the nearer it is; and under it the cartridge's noise channel on SE1, a hiss
-//                 that fades as the note closes. A bend never re-plucks, so it is one voice tuning in, as a radio does.
+//     the static  a note not yet learned (T-611: "a chord of all the potential notes, but where that chord is
+//                 intentionally out of tune"): the true note on SE2, a little flat, and on SE1's tracks the first
+//                 SONG_CHORD of the notes in the key that agree with it (sSongStatic, the least agreeing leaving first
+//                 as it is learned), each out of tune the further it is from the true note -- all of it closing into
+//                 tune as the note is learned, the true note last. What the follower draws still flickers among the
+//                 candidates every FLICKER frames (tHeard); the sound is the chord.
 // T-596, THE HUM: a daemon near its evolution hums one bar of its own part (SONG_HUM, DaemonSong_Hum), every voice of
 // it at HUM_VOLUME and the map's music left as it is, so it sits under the music where a song sits over it; the note
 // sounding and the pitch heard are kept in the task (tHeard), so the follower can draw what it hums as it hums it.
-// It costs no RAM but the task's own data: no static, no heap. The noise is a song of one note defined here (a voice
-// and a track in ROM), so no song table row, no voicegroup and no .mid were added for it.
+// It costs no RAM but the task's own data: no static, no heap. The chord is a song of one held note a track defined
+// here (PLAY's HARP from voicegroup193 and a track in ROM), so no song table row, no voicegroup and no .mid were added.
 #include "global.h"
 #include "daemon_song.h"
 #include "m4a.h"
@@ -81,7 +83,6 @@ struct DaemonSummon
 #define MAX_PARTS    3
 #define ALLUSION_MAX 4      // an allusion sings at most this many of a part's opening notes
 #define BGM_DUCKED   85     // the map's music, under a song, as under a cry (sound.c)
-#define HISS_MAX     80     // the noise at its loudest, a note with nothing of it learned (gensongs' STATIC_FLOOR)
 // T-596: a hum's every voice at 3/8 of a song's, the map's music not ducked. A song ducks the music to a third
 // (BGM_DUCKED) and sings over it; the hum is that ratio turned over -- about a third of the music's level, under it, so
 // it is heard as something the daemon does beside the player and never as the game's music stopping for it. DRAFT,
@@ -114,29 +115,33 @@ struct DaemonSummon
 #define tHeard    15  // T-596: the pitch heard this frame, semitones from middle C
 #define NOTHING_HEARD 0x7FFF
 
-// The noise under a static note: the noise channel, 15-bit (white), held, in a song of one long note. Stopped at the
-// note's end; left alone it ends by itself after four seconds.
-static const struct ToneData sHissVoice[] =
+// T-611: a static note's chord -- PLAY's HARP (voicegroup193's voice 0, as se_harp_c plays it), one held Cn3 a track,
+// each track bent to its candidate. A song of one track and one of two, so a voice that has left takes no channel.
+// Stopped at the note's end; left alone it ends by itself after four seconds.
+extern const struct ToneData voicegroup193[];
+static const u8 sChordTrack[] =
 {
-    {.type = 12, .key = 60, .length = 0, .pan_sweep = 0, .wav = NULL, .attack = 0, .decay = 0, .sustain = 15, .release = 0},
-};
-static const u8 sHissTrack[] =
-{
-    0xBE, 127,        // VOL
+    0xBE, 110,        // VOL, as se_harp_c's
     0xBB, 30,         // TEMPO: 60 beats a minute
-    0xBD, 0,          // VOICE 0
-    0xFF, 60, 127,    // N96 Cn3 v127: four beats, four seconds
+    0xBD, 0,          // VOICE 0: the HARP
+    0xFF, 60, 112,    // N96 Cn3 v112: four beats, four seconds
     0xB0,             // W96
     0xB1,             // FINE
 };
-static const struct SongHeader sHissSong =
+// a SongHeader with room for two tracks (the engine's declares one and reads on past it)
+struct ChordSong
 {
-    .trackCount = 1,
-    .blockCount = 0,
-    .priority = 5,
-    .reverb = 0,
-    .tone = (struct ToneData *)sHissVoice,
-    .part = {(u8 *)sHissTrack},
+    u8 trackCount;
+    u8 blockCount;
+    u8 priority;
+    u8 reverb;
+    struct ToneData *tone;
+    u8 *part[SONG_CHORD];
+};
+static const struct ChordSong sChordSongs[SONG_CHORD] =
+{
+    {.trackCount = 1, .priority = 3, .tone = (struct ToneData *)voicegroup193, .part = {(u8 *)sChordTrack}},
+    {.trackCount = 2, .priority = 3, .tone = (struct ToneData *)voicegroup193, .part = {(u8 *)sChordTrack, (u8 *)sChordTrack}},
 };
 
 // The natural each pitch class is played from (play.c bends a sharp up from its natural), so a bend can be set
@@ -250,32 +255,47 @@ static s32 FrameAt(const struct DaemonSongPart *p, s32 half)
 
 // ------------------------------------------------------------------------------------------------------ the static
 
-// The note's pitch for the next FLICKER frames: true, or one of the candidates still left, as gensongs' model has it
+// T-611: `cents` scaled by how far the note is from learned, in the pitch units of a bend (256 a semitone), as
+// gensongs.engine_cents
+static s16 Out(u16 cents, u8 near)
+{
+    return (s32)cents * 256 * (255 - near) / (100 * 255);
+}
+
+// The pitch drawn for the next FLICKER frames: true, or one of the candidates still left, as gensongs' model has it.
+// Since T-611 it is only drawn (tHeard): what sounds is the chord.
 static void Flicker(s16 *data, const struct DaemonSongPart *p)
 {
     u8 near = data[tNear];
     u8 keep = (8 * (255 - near) + 127) / 255;
     u16 trueOdds = 64 + 191 * near / 255;
     s16 pitch = data[tTrue];
-    s16 pc = ((data[tTrue] % 12) + 12) % 12;
 
     if (keep != 0 && (NextRng(data) >> 8) >= trueOdds)
         pitch = KeyStep(data[tTrue] + 60, sSongStatic[(NextRng(data) >> 8) % keep], p->tonic, p->minor) - 60;
-    data[tHeard] = pitch;   // T-596: what is heard, for the note drawn
-    m4aMPlayPitchControl(&gMPlayInfo_SE2, TRACKS_ALL, (pitch - sNaturalSemitone[pc]) * 256);
+    data[tHeard] = pitch;   // T-596: what is drawn
 }
 
-static void StartHiss(s16 *data, s16 midi, u8 near)
+// T-611: the candidates that sound with the true note, on SE1 -- the first SONG_CHORD still kept, a candidate k steps
+// from the true note SONG_CHORD_CENTS a step out of tune (sharp above it, flat below), closing into tune as it nears
+static void StartChord(s16 *data, const struct DaemonSongPart *p, u8 near)
 {
-    u16 vol = Loud(data, HISS_MAX * (255 - near) * (255 - near) / (255 * 255));
+    u8 keep = (8 * (255 - near) + 127) / 255, count = keep < SONG_CHORD ? keep : SONG_CHORD, i;
 
     m4aMPlayStop(&gMPlayInfo_SE1);
-    if (vol == 0)
+    if (count == 0)
         return;
-    MPlayStart(&gMPlayInfo_SE1, (struct SongHeader *)&sHissSong);
+    MPlayStart(&gMPlayInfo_SE1, (struct SongHeader *)&sChordSongs[count - 1]);
     m4aMPlayImmInit(&gMPlayInfo_SE1);
-    m4aMPlayPitchControl(&gMPlayInfo_SE1, TRACKS_ALL, (midi - 60) * 256);   // the hiss tinted toward the note
-    m4aMPlayVolumeControl(&gMPlayInfo_SE1, TRACKS_ALL, vol);
+    for (i = 0; i < count; i++)
+    {
+        s8 k = sSongStatic[i];
+        s16 bend = (KeyStep(data[tTrue] + 60, k, p->tonic, p->minor) - 60) * 256;
+
+        bend += k > 0 ? Out(SONG_CHORD_CENTS * k, near) : -Out(SONG_CHORD_CENTS * -k, near);
+        m4aMPlayPitchControl(&gMPlayInfo_SE1, 1 << i, bend);
+    }
+    m4aMPlayVolumeControl(&gMPlayInfo_SE1, TRACKS_ALL, Loud(data, 64 + 96 * (255 - near) / 255));
 }
 
 // ------------------------------------------------------------------------------------------------------- a part
@@ -391,8 +411,12 @@ static void StartNote(s16 *data)
         data[tNear] = near;
         data[tRng] = VerseSpecies(data) * 31 + data[tNote] * 7 + 1;
         m4aMPlayVolumeControl(&gMPlayInfo_SE2, TRACKS_ALL, Loud(data, 200 + 56 * near / 255));
+        // T-611: the true note a little flat, and the rest of its chord on SE1
+        m4aMPlayPitchControl(&gMPlayInfo_SE2, TRACKS_ALL,
+                             (data[tTrue] - sNaturalSemitone[((data[tTrue] % 12) + 12) % 12]) * 256
+                             - ((data[tShare] & SHARE_FLAT) ? ALMOST_FLAT : 0) - Out(SONG_TRUE_CENTS, near));
         Flicker(data, p);
-        StartHiss(data, pitch, near);
+        StartChord(data, p, near);
     }
     data[tMelCum] += n[1];
     data[tNote]++;
@@ -439,7 +463,7 @@ static void Task_DaemonSong(u8 taskId)
 
         if (data[tNote] >= count && data[tFrame] >= FrameAt(p, data[tMelCum]))
         {
-            data[tNear] = -1;                      // the part's last note is over: the hiss with it
+            data[tNear] = -1;                      // the part's last note is over: the chord with it
             m4aMPlayStop(&gMPlayInfo_SE1);
         }
         else if (since % FLICKER == 0)
