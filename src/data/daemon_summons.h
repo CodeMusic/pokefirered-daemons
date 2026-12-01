@@ -11,403 +11,403 @@ static const u8 sSummonNotes[] = {
     0, 2, 0, 4, 2, 4, 7,  // ROVERCUB
     7, 9, 9, 5, 4, 7, 4,  // ROVERSEER
     7, 9, 0, 11, 0, 2, 7,  // ROVERBYTE
-    0, 7, 5, 5, 4, 5, 7,  // LABEL
-    7, 2, 0, 2, 4, 5, 4,  // RUBRIC
-    0, 5, 7, 9, 2, 4, 7,  // CANON
-    0, 5, 4, 4, 2, 0, 7,  // CLUSTER
-    7, 0, 11, 0, 7, 5, 4,  // LOCUS
+    0, 7, 5, 0, 2, 0, 7,  // LABEL
+    7, 0, 2, 0, 7, 9, 4,  // RUBRIC
+    0, 5, 7, 9, 2, 0, 7,  // CANON
+    0, 5, 4, 4, 7, 5, 4,  // CLUSTER
+    7, 2, 4, 11, 0, 0, 4,  // LOCUS
     4, 11, 0, 7, 9, 9, 7,  // MANIFOLD
     4, 2, 0, 2, 5, 7, 4,  // CRAWLER
     7, 9, 11, 7, 9, 0, 7,  // PENDING
-    7, 5, 7, 2, 0, 2, 7,  // INDEXER
-    4, 2, 0, 4, 2, 0, 7,  // SCRAPER
-    7, 9, 7, 7, 0, 11, 7,  // BUFFER
-    7, 5, 7, 11, 9, 11, 4,  // INJECTOR
-    4, 11, 9, 0, 4, 5, 7,  // PACKET
+    7, 5, 4, 2, 4, 4, 7,  // INDEXER
+    4, 2, 5, 0, 2, 0, 4,  // SCRAPER
+    0, 11, 7, 9, 11, 0, 4,  // BUFFER
+    4, 2, 0, 11, 9, 7, 4,  // INJECTOR
+    0, 7, 5, 7, 2, 4, 7,  // PACKET
     7, 0, 2, 0, 2, 0, 4,  // RELAY
-    0, 5, 7, 9, 7, 5, 7,  // BROADCAST
+    4, 9, 11, 0, 4, 5, 7,  // BROADCAST
     4, 11, 9, 11, 0, 9, 7,  // NIBBLE
-    7, 2, 0, 0, 11, 9, 4,  // OVERFLOW
-    0, 7, 5, 5, 0, 2, 7,  // PING
-    7, 0, 2, 2, 7, 5, 4,  // FLOOD
+    7, 0, 2, 0, 9, 0, 4,  // OVERFLOW
+    0, 7, 5, 7, 4, 5, 7,  // PING
+    7, 0, 2, 4, 7, 9, 7,  // FLOOD
     0, 2, 3, 3, 8, 7, 3,  // WORM
-    0, 2, 0, 3, 8, 7, 3,  // OUTBREAK
+    7, 8, 0, 10, 10, 0, 3,  // OUTBREAK
     0, 0, 11, 2, 0, 4, 7,  // SPIKE
     7, 7, 9, 11, 11, 7, 4,  // SURGE
     7, 2, 4, 5, 7, 4, 7,  // SECTOR
-    7, 0, 11, 0, 11, 0, 4,  // PARTITION
+    4, 11, 0, 9, 11, 0, 4,  // PARTITION
     0, 2, 2, 5, 3, 3, 7,  // FORK
-    0, 2, 0, 0, 10, 2, 7,  // THREAD
-    7, 8, 7, 10, 10, 2, 3,  // SCHEDULER
-    3, 5, 2, 3, 5, 5, 7,  // BRANCH
-    7, 8, 10, 2, 3, 0, 3,  // PREDICTOR
-    7, 8, 7, 10, 7, 5, 7,  // PIPELINE
-    7, 2, 0, 11, 9, 11, 4,  // ANOMALY
+    0, 2, 3, 5, 3, 7, 3,  // THREAD
+    0, 2, 0, 7, 8, 3, 7,  // SCHEDULER
+    3, 5, 7, 2, 3, 2, 7,  // BRANCH
+    7, 8, 0, 2, 3, 2, 3,  // PREDICTOR
+    0, 2, 3, 10, 0, 2, 7,  // PIPELINE
+    7, 0, 2, 0, 7, 5, 4,  // ANOMALY
     4, 9, 11, 9, 5, 5, 7,  // OUTLIER
-    0, 3, 2, 3, 0, 7, 3,  // FLICKER
-    7, 10, 8, 0, 10, 0, 3,  // OVERRUN
-    7, 0, 2, 2, 0, 5, 4,  // SUSPEND
-    7, 2, 0, 11, 4, 2, 4,  // HIBERNATE
-    0, 2, 3, 7, 8, 7, 3,  // ECHO
-    0, 2, 0, 7, 5, 8, 7,  // TRACER
+    0, 3, 2, 7, 5, 7, 3,  // FLICKER
+    7, 10, 0, 2, 0, 3, 7,  // OVERRUN
+    7, 0, 2, 5, 4, 5, 4,  // SUSPEND
+    0, 5, 7, 9, 0, 9, 4,  // HIBERNATE
+    0, 2, 0, 5, 3, 2, 7,  // ECHO
+    0, 2, 0, 10, 0, 0, 3,  // TRACER
     0, 2, 0, 2, 5, 4, 7,  // SPRAWL
     4, 5, 7, 4, 2, 7, 4,  // SKEW
     0, 2, 4, 0, 11, 0, 4,  // BADSEED
-    4, 2, 4, 7, 9, 7, 4,  // PAYLOAD
-    7, 9, 11, 11, 2, 0, 7,  // ROOTKIT
-    7, 5, 4, 4, 0, 2, 4,  // RESIDENT
-    0, 11, 2, 4, 9, 7, 4,  // SPYWARE
-    7, 2, 4, 5, 4, 11, 7,  // TAPPOINT
-    4, 11, 0, 7, 9, 0, 4,  // WIRETAP
-    0, 7, 5, 9, 4, 5, 7,  // COOKIE
-    7, 2, 0, 11, 0, 9, 7,  // TRACKER
-    4, 2, 4, 0, 2, 4, 7,  // FAULT
-    7, 9, 11, 11, 9, 0, 7,  // HANDLER
-    0, 2, 0, 3, 7, 5, 7,  // PREEMPT
-    7, 8, 7, 10, 0, 2, 3,  // LIVELOCK
-    0, 3, 2, 3, 2, 5, 3,  // SENTRY
-    7, 10, 0, 2, 7, 5, 3,  // GUARDIAN
+    0, 2, 4, 4, 5, 2, 7,  // PAYLOAD
+    0, 11, 9, 11, 9, 11, 7,  // ROOTKIT
+    0, 2, 4, 0, 2, 4, 7,  // RESIDENT
+    7, 9, 7, 9, 11, 0, 4,  // SPYWARE
+    0, 5, 4, 2, 4, 7, 4,  // TAPPOINT
+    7, 0, 11, 9, 11, 0, 4,  // WIRETAP
+    0, 7, 5, 4, 5, 2, 4,  // COOKIE
+    7, 0, 2, 5, 4, 2, 7,  // TRACKER
+    4, 2, 4, 9, 7, 4, 7,  // FAULT
+    7, 9, 11, 7, 11, 0, 7,  // HANDLER
+    0, 2, 3, 8, 7, 0, 3,  // PREEMPT
+    7, 8, 10, 3, 2, 3, 7,  // LIVELOCK
+    7, 10, 8, 10, 10, 0, 7,  // SENTRY
+    7, 10, 8, 0, 10, 0, 7,  // GUARDIAN
     0, 2, 0, 2, 5, 7, 4,  // LOOP
-    7, 9, 11, 0, 2, 0, 4,  // SPINLOCK
-    7, 5, 4, 7, 5, 7, 4,  // MUTEX
+    7, 9, 2, 0, 11, 11, 4,  // SPINLOCK
+    7, 5, 7, 9, 11, 11, 7,  // MUTEX
     3, 8, 7, 3, 2, 0, 3,  // HUNCH
-    7, 0, 10, 2, 3, 5, 7,  // INFERENCE
-    3, 10, 0, 10, 8, 10, 3,  // CONJECTURE
+    7, 0, 10, 0, 2, 0, 7,  // INFERENCE
+    3, 10, 0, 5, 7, 8, 7,  // CONJECTURE
     3, 5, 3, 5, 0, 2, 7,  // PROOF
-    7, 8, 0, 5, 3, 7, 3,  // THEOREM
-    7, 8, 0, 8, 0, 2, 3,  // LEMMA MIND
+    7, 8, 8, 2, 0, 10, 3,  // THEOREM
+    7, 8, 7, 10, 3, 2, 3,  // LEMMA MIND
     0, 2, 4, 4, 5, 4, 7,  // SNARE
     7, 9, 11, 9, 11, 2, 4,  // HONEYPOT
     0, 2, 0, 5, 7, 7, 4,  // TARPIT
     0, 2, 4, 2, 5, 4, 7,  // DRIFTNET
-    0, 11, 0, 0, 2, 4, 7,  // DRAGNET
-    3, 0, 2, 5, 7, 5, 7,  // HEAP
-    3, 0, 10, 0, 7, 5, 3,  // STACK
-    7, 3, 5, 0, 10, 0, 3,  // MONOLITH
-    7, 10, 8, 3, 5, 8, 7,  // HOTPATH
-    7, 10, 8, 5, 3, 5, 3,  // OVERDRIVE
-    0, 2, 4, 2, 4, 0, 7,  // LATENCY
-    7, 9, 11, 2, 5, 7, 4,  // SHELL
+    4, 2, 4, 7, 9, 5, 4,  // DRAGNET
+    7, 3, 2, 3, 5, 7, 3,  // HEAP
+    0, 8, 7, 8, 2, 0, 3,  // STACK
+    3, 0, 3, 0, 10, 2, 7,  // MONOLITH
+    0, 3, 5, 5, 3, 2, 7,  // HOTPATH
+    0, 3, 5, 3, 5, 2, 3,  // OVERDRIVE
+    0, 2, 0, 0, 7, 5, 7,  // LATENCY
+    7, 9, 7, 11, 0, 0, 4,  // SHELL
     0, 0, 4, 0, 2, 0, 7,  // SENTINEL
     7, 7, 9, 7, 11, 0, 4,  // QUORUM
-    0, 7, 5, 7, 9, 7, 4,  // EDGECASE
-    0, 7, 5, 5, 9, 7, 4,  // DUALCORE
-    7, 0, 2, 0, 7, 5, 7,  // TRIPLECORE
-    4, 2, 0, 4, 7, 9, 7,  // HEATSINK
-    4, 2, 0, 9, 0, 0, 4,  // ARCHIVER
-    0, 2, 0, 2, 7, 5, 3,  // DEADLETTER
-    0, 2, 0, 10, 3, 2, 3,  // LANDFILL
-    4, 2, 0, 0, 5, 4, 7,  // CAPSULE
-    7, 9, 7, 9, 11, 9, 4,  // COLDVAULT
+    4, 11, 9, 0, 2, 4, 7,  // EDGECASE
+    0, 7, 5, 11, 9, 11, 7,  // DUALCORE
+    7, 2, 0, 0, 11, 0, 4,  // TRIPLECORE
+    0, 2, 5, 4, 2, 4, 7,  // HEATSINK
+    0, 11, 7, 9, 11, 11, 4,  // ARCHIVER
+    3, 5, 3, 7, 3, 8, 7,  // DEADLETTER
+    3, 5, 3, 2, 0, 3, 7,  // LANDFILL
+    0, 2, 0, 4, 11, 9, 7,  // CAPSULE
+    7, 9, 7, 11, 0, 11, 7,  // COLDVAULT
     0, 3, 2, 3, 8, 7, 3,  // DANGLING
     7, 10, 7, 10, 3, 2, 3,  // RESPAWN
     0, 3, 8, 10, 8, 8, 3,  // HAUNTPROC
-    0, 3, 2, 3, 2, 3, 7,  // BACKBONE
-    0, 5, 3, 5, 8, 10, 3,  // LULL
-    7, 0, 10, 8, 0, 5, 3,  // BUSYWAIT
-    7, 5, 2, 0, 2, 5, 4,  // ACQUIRE
-    7, 9, 7, 0, 11, 9, 4,  // LOCKUP
+    0, 3, 5, 8, 7, 5, 7,  // BACKBONE
+    0, 5, 3, 3, 2, 0, 3,  // LULL
+    7, 2, 3, 3, 0, 2, 3,  // BUSYWAIT
+    0, 2, 2, 5, 2, 4, 7,  // ACQUIRE
+    7, 9, 11, 2, 5, 4, 7,  // LOCKUP
     4, 4, 2, 5, 9, 11, 7,  // FUSE
     4, 4, 5, 9, 11, 7, 4,  // BREAKER
     0, 2, 5, 4, 5, 9, 7,  // BOOTSTRAP
     7, 9, 7, 11, 9, 11, 4,  // ENSEMBLE
-    0, 5, 4, 9, 7, 4, 7,  // ARTEFACT
+    7, 2, 4, 0, 4, 9, 7,  // ARTEFACT
     4, 11, 0, 4, 2, 0, 4,  // COREFILE
-    7, 8, 8, 0, 3, 5, 7,  // AXIOMKICK
-    7, 8, 7, 10, 0, 2, 7,  // REBUTTAL
-    0, 7, 5, 4, 5, 4, 7,  // SLURP
-    0, 2, 3, 5, 7, 3, 7,  // EXHAUST
-    7, 8, 10, 0, 3, 5, 7,  // SMOGSTACK
-    4, 9, 7, 9, 11, 0, 7,  // HARDCODE
-    7, 0, 11, 0, 4, 5, 4,  // MIGRATE
-    0, 7, 5, 0, 2, 5, 7,  // UPTIME
+    3, 5, 2, 0, 2, 0, 3,  // AXIOMKICK
+    0, 2, 10, 10, 7, 8, 7,  // REBUTTAL
+    0, 7, 5, 7, 4, 7, 4,  // SLURP
+    0, 2, 0, 0, 2, 8, 7,  // EXHAUST
+    7, 8, 7, 10, 0, 0, 3,  // SMOGSTACK
+    4, 9, 7, 5, 0, 2, 4,  // HARDCODE
+    7, 2, 4, 2, 4, 5, 4,  // MIGRATE
+    0, 7, 5, 2, 0, 2, 7,  // UPTIME
     4, 5, 7, 5, 7, 11, 7,  // SPAGHETTI
-    0, 7, 5, 4, 2, 4, 7,  // KEEPER
-    0, 2, 0, 0, 7, 5, 4,  // BOTTLENECK
-    0, 11, 9, 4, 2, 0, 4,  // BACKPRESS
-    0, 2, 0, 2, 5, 9, 7,  // SPAWN
-    0, 11, 9, 11, 0, 2, 7,  // UPSTREAM
-    0, 2, 0, 2, 4, 9, 7,  // BEACON
-    7, 9, 0, 4, 4, 5, 4,  // CRON
-    0, 5, 3, 5, 0, 2, 7,  // MIME
-    4, 2, 0, 2, 4, 2, 7,  // REAPER
-    7, 11, 9, 0, 4, 2, 4,  // COLDREAD
+    0, 7, 5, 2, 4, 2, 4,  // KEEPER
+    4, 2, 0, 0, 4, 9, 7,  // BOTTLENECK
+    0, 11, 9, 0, 2, 4, 7,  // BACKPRESS
+    0, 2, 5, 4, 0, 4, 7,  // SPAWN
+    7, 9, 7, 0, 11, 0, 7,  // UPSTREAM
+    4, 2, 2, 5, 9, 7, 4,  // BEACON
+    7, 9, 7, 2, 0, 0, 4,  // CRON
+    0, 5, 3, 5, 3, 3, 7,  // MIME
+    7, 5, 4, 0, 2, 2, 4,  // REAPER
+    0, 4, 4, 0, 2, 0, 7,  // COLDREAD
     7, 7, 9, 2, 0, 2, 7,  // DYNAMO
     7, 10, 0, 8, 10, 0, 3,  // FORGE
-    4, 2, 0, 4, 11, 9, 7,  // BLOCKING
-    0, 7, 5, 4, 5, 9, 4,  // STAMPEDE
-    0, 2, 0, 4, 4, 7, 4,  // STUB
-    7, 9, 7, 11, 0, 11, 4,  // ESCALATE
-    0, 2, 2, 0, 2, 5, 7,  // FERRY
-    0, 7, 5, 4, 7, 7, 4,  // MOCK
-    0, 7, 5, 4, 7, 9, 7,  // MUSAI
-    7, 2, 3, 5, 3, 5, 3,  // CAREMUSAI
+    0, 2, 0, 2, 2, 5, 7,  // BLOCKING
+    0, 7, 5, 4, 7, 4, 7,  // STAMPEDE
+    4, 2, 4, 2, 0, 4, 7,  // STUB
+    7, 9, 7, 9, 9, 0, 4,  // ESCALATE
+    0, 2, 0, 0, 4, 2, 7,  // FERRY
+    0, 7, 5, 7, 5, 7, 4,  // MOCK
+    0, 7, 5, 7, 5, 5, 4,  // MUSAI
+    7, 0, 10, 0, 7, 8, 7,  // CAREMUSAI
     4, 9, 7, 7, 4, 5, 7,  // SEEKMUSAI
-    7, 8, 7, 2, 3, 5, 7,  // CODEMUSAI
-    0, 7, 5, 9, 11, 0, 7,  // SUBSTRATE
+    7, 8, 2, 0, 2, 0, 7,  // CODEMUSAI
+    0, 7, 5, 4, 5, 11, 7,  // SUBSTRATE
     7, 3, 5, 3, 2, 3, 7,  // MAGTAPE
-    7, 10, 0, 0, 7, 5, 3,  // MAINFRAME
-    0, 3, 5, 7, 8, 5, 3,  // DRUM
-    7, 10, 5, 3, 5, 7, 3,  // PUNCHCARD
-    7, 3, 2, 3, 7, 5, 7,  // FOSSILNET
-    0, 7, 5, 7, 2, 0, 7,  // DEADLOCK
+    7, 10, 2, 3, 7, 2, 3,  // MAINFRAME
+    3, 0, 2, 3, 5, 7, 3,  // DRUM
+    3, 0, 10, 0, 3, 5, 3,  // PUNCHCARD
+    7, 3, 2, 0, 2, 5, 7,  // FOSSILNET
+    0, 7, 5, 11, 9, 0, 4,  // DEADLOCK
     0, 4, 7, 4, 7, 5, 7,  // ORPHEUS
     7, 7, 5, 4, 0, 2, 4,  // ASCLEPIUS
-    3, 7, 3, 3, 2, 0, 3,  // PROMETHEUS
-    0, 7, 5, 7, 8, 10, 7,  // CANARY
+    7, 10, 0, 0, 8, 10, 7,  // PROMETHEUS
+    0, 7, 5, 3, 5, 7, 3,  // CANARY
     7, 0, 2, 3, 3, 7, 7,  // EMERGENCE
-    0, 5, 7, 2, 0, 2, 7,  // SINGULAR
-    3, 8, 7, 8, 10, 0, 7,  // STARR
+    3, 8, 10, 2, 2, 3, 7,  // SINGULAR
+    3, 8, 7, 5, 3, 5, 7,  // STARR
     0, 5, 3, 8, 7, 5, 7,  // ARTSAI
     0, 2, 0, 7, 5, 4, 7,  // PRIMER
     7, 9, 7, 11, 0, 2, 7,  // SYLLABUS
     7, 9, 9, 11, 9, 11, 4,  // CURRICULUM
     7, 10, 8, 0, 8, 8, 7,  // TEPID
-    0, 3, 2, 3, 2, 0, 7,  // SEETHE
-    3, 0, 10, 0, 7, 8, 3,  // HEATDEATH
-    0, 2, 4, 7, 7, 5, 7,  // LEARNRATE
-    7, 9, 11, 4, 2, 4, 7,  // MOMENTUM
-    0, 11, 9, 5, 4, 11, 7,  // STEEPEST
-    0, 7, 5, 7, 11, 2, 4,  // ALARM
-    0, 7, 5, 2, 4, 2, 4,  // LOOKOUT
+    3, 7, 5, 7, 8, 3, 7,  // SEETHE
+    7, 10, 8, 7, 5, 2, 3,  // HEATDEATH
+    0, 2, 0, 2, 0, 4, 7,  // LEARNRATE
+    7, 9, 11, 4, 2, 0, 4,  // MOMENTUM
+    7, 5, 2, 4, 9, 7, 4,  // STEEPEST
+    4, 11, 9, 11, 0, 9, 4,  // ALARM
+    7, 0, 2, 4, 7, 5, 7,  // LOOKOUT
     7, 2, 0, 2, 5, 7, 4,  // POLL
-    7, 2, 0, 2, 2, 5, 7,  // SUPERVISOR
-    7, 5, 4, 7, 5, 2, 7,  // HUDDLE
-    7, 9, 2, 0, 2, 4, 7,  // GATHERING
-    4, 2, 4, 5, 2, 5, 7,  // AMBUSH
-    4, 2, 0, 11, 2, 2, 7,  // ENTRAPMENT
-    7, 8, 7, 0, 10, 0, 7,  // MULTICAST
-    0, 2, 2, 4, 0, 2, 7,  // PILOT
-    7, 9, 7, 11, 2, 4, 4,  // SOUNDING
+    7, 0, 2, 4, 5, 5, 4,  // SUPERVISOR
+    0, 2, 4, 5, 0, 11, 7,  // HUDDLE
+    7, 9, 0, 9, 7, 11, 4,  // GATHERING
+    0, 2, 0, 0, 4, 5, 7,  // AMBUSH
+    0, 11, 9, 2, 0, 2, 7,  // ENTRAPMENT
+    7, 8, 10, 0, 7, 8, 7,  // MULTICAST
+    0, 2, 0, 5, 4, 9, 7,  // PILOT
+    4, 2, 0, 4, 2, 11, 7,  // SOUNDING
     0, 0, 2, 5, 4, 5, 7,  // STATIC
-    0, 7, 5, 7, 9, 11, 7,  // RESIDUAL
-    0, 7, 5, 7, 4, 5, 4,  // STANDBY
-    0, 7, 5, 7, 9, 0, 4,  // TRUST
-    7, 0, 2, 0, 7, 9, 4,  // HOPE
-    0, 5, 3, 5, 8, 7, 3,  // VIGILANCE
-    7, 0, 10, 0, 2, 3, 7,  // PRESCIENCE
+    7, 2, 0, 11, 9, 5, 4,  // RESIDUAL
+    0, 7, 5, 0, 2, 5, 4,  // STANDBY
+    4, 11, 9, 7, 5, 2, 4,  // TRUST
+    7, 0, 2, 2, 11, 0, 7,  // HOPE
+    0, 5, 3, 2, 2, 3, 7,  // VIGILANCE
+    7, 0, 10, 0, 10, 7, 7,  // PRESCIENCE
     4, 4, 5, 5, 7, 2, 4,  // TENSION
     7, 7, 9, 7, 9, 0, 4,  // BUILDUP
     7, 7, 9, 7, 4, 2, 7,  // RELEASE
     7, 9, 5, 5, 2, 4, 7,  // GOLDSET
-    0, 11, 0, 2, 4, 11, 7,  // MOOD
-    7, 5, 4, 5, 5, 9, 4,  // ELATION
-    3, 0, 2, 3, 5, 2, 7,  // FAKEROOT
-    0, 11, 9, 5, 0, 11, 4,  // SEMAPHORE
+    7, 9, 7, 2, 0, 2, 4,  // MOOD
+    7, 5, 4, 7, 9, 11, 7,  // ELATION
+    7, 3, 3, 5, 3, 2, 7,  // FAKEROOT
+    7, 5, 4, 7, 9, 4, 7,  // SEMAPHORE
     4, 5, 4, 0, 0, 4, 7,  // WHIM
     7, 9, 11, 2, 5, 2, 4,  // CAPRICE
     7, 9, 7, 9, 7, 4, 7,  // ABANDON
-    0, 7, 5, 9, 11, 2, 4,  // GRASP
+    0, 7, 5, 0, 2, 0, 4,  // GRASP
     0, 2, 0, 5, 4, 2, 7,  // STARVED
     0, 2, 4, 7, 7, 2, 4,  // QUOTA
-    0, 2, 0, 2, 5, 5, 7,  // PERIPHERY
-    4, 2, 0, 4, 4, 7, 4,  // APATHY
-    7, 9, 9, 4, 2, 7, 4,  // TORPOR
+    0, 2, 0, 2, 7, 5, 7,  // PERIPHERY
+    7, 5, 7, 9, 9, 7, 4,  // APATHY
+    0, 11, 0, 11, 9, 9, 4,  // TORPOR
     0, 5, 3, 5, 8, 10, 7,  // LENSMUSAI
     3, 10, 0, 0, 10, 7, 3,  // MASKMUSAI
-    0, 5, 3, 5, 8, 5, 3,  // OMEN
-    7, 9, 0, 2, 5, 7, 4,  // KERNEL
+    7, 2, 3, 5, 7, 8, 7,  // OMEN
+    4, 2, 0, 11, 0, 4, 7,  // KERNEL
     0, 3, 2, 3, 7, 7, 3,  // DREAD
-    3, 8, 7, 5, 7, 8, 7,  // SYMBOL
-    7, 0, 10, 0, 7, 5, 3,  // RESENTMENT
-    0, 7, 5, 4, 5, 9, 7,  // DUPLEX
-    0, 2, 0, 2, 7, 5, 7,  // STARTLE
-    0, 11, 9, 11, 0, 2, 4,  // WITHDRAWAL
-    0, 7, 5, 4, 9, 7, 4,  // BLINDSPOT
-    7, 2, 4, 4, 7, 5, 7,  // GLIDEPATH
-    7, 0, 2, 0, 2, 4, 7,  // HARDLINE
-    4, 11, 9, 7, 0, 2, 4,  // WARNING
-    7, 2, 0, 11, 0, 0, 4,  // CRYWOLF
-    7, 5, 2, 4, 0, 2, 7,  // BRISTLE
-    7, 9, 11, 2, 0, 11, 4,  // SIGKILL
-    7, 5, 4, 4, 7, 9, 7,  // HOARDING
-    0, 2, 5, 4, 5, 7, 4,  // DRIVE
-    7, 2, 3, 5, 5, 2, 7,  // CUNNING
-    0, 7, 5, 7, 9, 2, 4,  // COMFORT
-    7, 0, 2, 0, 5, 4, 7,  // CRAVING
-    0, 3, 2, 5, 5, 3, 7,  // SIMMER
-    7, 10, 0, 2, 0, 10, 3,  // CALLOUS
+    0, 5, 3, 2, 0, 2, 3,  // SYMBOL
+    7, 2, 3, 5, 2, 0, 7,  // RESENTMENT
+    4, 11, 9, 7, 11, 11, 7,  // DUPLEX
+    0, 2, 0, 2, 7, 5, 4,  // STARTLE
+    7, 9, 7, 11, 0, 2, 4,  // WITHDRAWAL
+    4, 11, 9, 0, 2, 5, 7,  // BLINDSPOT
+    7, 2, 4, 2, 7, 5, 7,  // GLIDEPATH
+    7, 0, 2, 4, 2, 0, 4,  // HARDLINE
+    4, 11, 9, 5, 7, 2, 4,  // WARNING
+    7, 0, 2, 9, 11, 9, 4,  // CRYWOLF
+    7, 5, 7, 2, 4, 5, 7,  // BRISTLE
+    7, 9, 7, 9, 7, 11, 4,  // SIGKILL
+    4, 2, 0, 2, 7, 5, 7,  // HOARDING
+    4, 2, 0, 0, 5, 4, 7,  // DRIVE
+    3, 8, 7, 3, 3, 5, 7,  // CUNNING
+    0, 7, 5, 4, 9, 7, 4,  // COMFORT
+    7, 0, 2, 4, 11, 0, 4,  // CRAVING
+    0, 3, 5, 2, 3, 0, 3,  // SIMMER
+    7, 10, 0, 10, 2, 5, 3,  // CALLOUS
     0, 4, 2, 4, 9, 7, 4,  // INSTINCT
-    7, 11, 0, 2, 7, 5, 4,  // IMPULSE
-    4, 2, 0, 5, 4, 0, 7,  // OLDBRANCH
-    0, 2, 0, 4, 7, 4, 7,  // ATTACHMENT
-    7, 9, 7, 9, 11, 0, 4,  // CLINGING
-    0, 4, 2, 5, 4, 5, 7,  // REPAY
-    0, 2, 5, 7, 7, 9, 7,  // BUOYANCY
+    4, 7, 0, 2, 7, 5, 7,  // IMPULSE
+    0, 2, 4, 9, 7, 5, 7,  // OLDBRANCH
+    0, 2, 0, 4, 0, 4, 7,  // ATTACHMENT
+    0, 11, 0, 0, 11, 2, 7,  // CLINGING
+    4, 7, 9, 7, 5, 5, 7,  // REPAY
+    0, 2, 7, 5, 4, 5, 7,  // BUOYANCY
     0, 7, 5, 5, 9, 11, 7,  // ARMOURING
-    0, 5, 3, 2, 3, 2, 3,  // FIXATION
-    7, 0, 10, 0, 3, 5, 3,  // OBSESSION
-    7, 5, 7, 7, 9, 0, 7,  // TURBULENCE
-    0, 5, 4, 4, 9, 7, 4,  // RECALL
-    7, 0, 11, 9, 0, 0, 7,  // ENGRAM
-    7, 0, 2, 0, 4, 5, 4,  // OVERLAY
-    0, 7, 5, 7, 5, 7, 4,  // ILLUSION
-    0, 7, 5, 7, 9, 5, 4,  // IMITATION
+    0, 5, 3, 2, 0, 2, 7,  // FIXATION
+    0, 7, 8, 7, 8, 7, 3,  // OBSESSION
+    0, 11, 11, 0, 4, 5, 7,  // TURBULENCE
+    7, 2, 4, 0, 2, 0, 7,  // RECALL
+    7, 2, 4, 2, 0, 11, 7,  // ENGRAM
+    7, 0, 2, 0, 4, 7, 4,  // OVERLAY
+    0, 7, 5, 7, 5, 4, 7,  // ILLUSION
+    7, 2, 0, 2, 9, 11, 7,  // IMITATION
     7, 8, 10, 7, 2, 3, 7,  // PREMISE
-    7, 8, 7, 0, 10, 0, 3,  // CIRCULAR
-    0, 4, 5, 4, 7, 9, 7,  // TELL
+    7, 8, 7, 8, 0, 3, 7,  // CIRCULAR
+    4, 7, 2, 4, 5, 7, 4,  // TELL
     0, 0, 2, 4, 5, 7, 4,  // CRANK
-    0, 3, 3, 7, 8, 7, 3,  // CINDER
-    0, 7, 5, 5, 4, 2, 7,  // CACHE
-    7, 0, 2, 0, 2, 5, 4,  // HEARTBEAT
+    0, 3, 7, 0, 10, 8, 7,  // CINDER
+    0, 7, 5, 9, 11, 9, 4,  // CACHE
+    7, 0, 2, 11, 11, 5, 4,  // HEARTBEAT
     7, 7, 5, 7, 9, 7, 4,  // BRONTES
-    0, 3, 5, 3, 7, 8, 7,  // TYPHON
-    0, 2, 0, 4, 5, 4, 7,  // BOREAS
-    7, 3, 2, 2, 7, 5, 7,  // RUMINATE
-    3, 0, 2, 2, 5, 8, 7,  // BROODING
-    0, 8, 10, 0, 2, 5, 3,  // GRIEVANCE
-    0, 5, 3, 0, 0, 2, 7,  // TRITON
-    0, 3, 7, 8, 7, 8, 7,  // PHOENIX
-    0, 5, 3, 3, 5, 3, 7,  // KAIROS
+    7, 10, 8, 10, 10, 8, 3,  // TYPHON
+    7, 5, 4, 2, 0, 4, 7,  // BOREAS
+    3, 0, 3, 7, 5, 3, 7,  // RUMINATE
+    7, 10, 8, 10, 10, 0, 3,  // BROODING
+    0, 8, 7, 5, 7, 2, 3,  // GRIEVANCE
+    0, 5, 3, 0, 7, 5, 7,  // TRITON
+    3, 7, 8, 0, 10, 8, 7,  // PHOENIX
+    7, 0, 10, 0, 2, 5, 7,  // KAIROS
     0, 2, 3, 8, 7, 8, 7,  // MISSINGNO
     0, 5, 3, 5, 7, 5, 3,  // REFLECTION
-    0, 7, 5, 7, 11, 9, 7,  // LODESTAR
+    0, 7, 5, 7, 9, 11, 7,  // LODESTAR
     0, 0, 2, 4, 11, 9, 7,  // PERIHELION
     0, 3, 0, 2, 3, 2, 7,  // LYUBOV
     0, 2, 0, 4, 7, 9, 7,  // MULTIMAL
-    7, 9, 11, 4, 2, 5, 4,  // ILLUMINED
-    4, 11, 9, 11, 0, 2, 7,  // LYNX
+    7, 9, 7, 9, 0, 11, 4,  // ILLUMINED
+    4, 11, 9, 0, 2, 0, 4,  // LYNX
     7, 0, 2, 5, 7, 5, 7,  // BASTET
     4, 4, 5, 4, 4, 2, 7,  // HANDSHAKE
     0, 0, 2, 5, 0, 2, 4,  // TETHERING
     7, 7, 5, 11, 9, 5, 7,  // COROUTINE
-    7, 7, 5, 7, 2, 4, 7,  // SONGMUSAI
-    7, 2, 0, 0, 3, 5, 7,  // LANGMUSAI
+    7, 7, 9, 7, 11, 7, 4,  // SONGMUSAI
+    7, 0, 2, 10, 2, 0, 7,  // LANGMUSAI
     4, 5, 2, 0, 5, 4, 7,  // STUMP
     7, 9, 7, 11, 4, 2, 7,  // BOOSTING
     7, 9, 9, 11, 5, 7, 4,  // CANOPY
-    0, 3, 2, 0, 2, 3, 7,  // COINFLIP
-    7, 10, 8, 10, 0, 0, 7,  // MONTECARLO
-    7, 10, 0, 0, 10, 7, 3,  // LASVEGAS
-    0, 2, 4, 7, 11, 0, 7,  // RUNOFF
-    7, 9, 11, 0, 11, 0, 4,  // ALLUVIUM
-    7, 5, 7, 4, 7, 11, 7,  // DELTA
-    0, 5, 3, 8, 7, 7, 3,  // SMUDGE
-    0, 7, 8, 7, 7, 8, 3,  // ECLIPSE
-    0, 7, 5, 7, 0, 11, 7,  // DETOUR
-    0, 7, 5, 5, 4, 0, 4,  // UNBRANCHED
+    0, 3, 7, 5, 7, 5, 3,  // COINFLIP
+    7, 10, 0, 10, 0, 8, 3,  // MONTECARLO
+    7, 10, 8, 5, 2, 0, 7,  // LASVEGAS
+    0, 2, 4, 9, 7, 5, 4,  // RUNOFF
+    4, 2, 0, 11, 2, 0, 4,  // ALLUVIUM
+    4, 2, 0, 0, 4, 4, 7,  // DELTA
+    0, 5, 3, 3, 2, 5, 7,  // SMUDGE
+    7, 0, 10, 8, 7, 8, 3,  // ECLIPSE
+    0, 7, 5, 7, 9, 11, 4,  // DETOUR
+    7, 0, 2, 7, 5, 5, 4,  // UNBRANCHED
     0, 2, 4, 9, 7, 4, 7,  // HASHSEED
-    7, 9, 7, 0, 11, 0, 4,  // IFTRUE
-    0, 11, 9, 7, 9, 0, 7,  // THENCASE
-    7, 5, 4, 2, 7, 5, 7,  // IFFALSE
-    4, 2, 4, 0, 7, 9, 7,  // OTHERWISE
-    0, 2, 0, 4, 11, 9, 7,  // TEMPO
-    7, 9, 0, 4, 2, 4, 7,  // CADENCE
-    0, 11, 9, 4, 5, 2, 7,  // CYCLICAL
+    7, 9, 11, 7, 9, 0, 4,  // IFTRUE
+    7, 5, 9, 2, 4, 2, 7,  // THENCASE
+    4, 2, 2, 7, 9, 0, 4,  // IFFALSE
+    4, 2, 4, 9, 11, 0, 7,  // OTHERWISE
+    0, 2, 5, 7, 9, 2, 4,  // TEMPO
+    7, 9, 11, 0, 2, 0, 7,  // CADENCE
+    7, 5, 4, 4, 0, 11, 7,  // CYCLICAL
     0, 2, 5, 5, 7, 5, 4,  // WARMUP
     0, 2, 4, 4, 5, 7, 4,  // SHAPING
     7, 9, 7, 7, 5, 7, 4,  // POLICY
-    7, 5, 4, 4, 5, 9, 7,  // PREFORK
-    7, 9, 11, 0, 11, 9, 7,  // BURSTMODE
-    7, 9, 7, 0, 11, 0, 7,  // DEFUNCT
-    0, 7, 5, 7, 4, 5, 7,  // SHORTJUMP
-    7, 0, 2, 4, 4, 2, 4,  // LONGJUMP
+    0, 2, 4, 7, 4, 4, 7,  // PREFORK
+    4, 2, 4, 7, 9, 5, 7,  // BURSTMODE
+    7, 9, 7, 0, 11, 0, 4,  // DEFUNCT
+    0, 7, 5, 4, 7, 5, 7,  // SHORTJUMP
+    7, 2, 0, 2, 4, 5, 7,  // LONGJUMP
     0, 2, 0, 4, 2, 5, 7,  // SPARRING
     7, 9, 0, 11, 0, 0, 4,  // CHECKMATE
-    0, 7, 5, 7, 5, 4, 7,  // HASHCODE
+    0, 7, 5, 7, 5, 2, 7,  // HASHCODE
     0, 2, 0, 2, 4, 0, 7,  // TANGENT
-    4, 2, 0, 11, 2, 0, 4,  // JACOBIAN
-    0, 2, 4, 7, 9, 4, 7,  // PARTICLE
-    7, 9, 11, 0, 7, 5, 7,  // FLOCKING
+    7, 9, 7, 11, 9, 9, 4,  // JACOBIAN
+    4, 2, 0, 4, 2, 4, 7,  // PARTICLE
+    7, 9, 7, 7, 9, 0, 4,  // FLOCKING
     7, 0, 11, 2, 2, 4, 7,  // DOLPHIN
-    7, 0, 10, 2, 0, 10, 7,  // PENPHIN
-    0, 7, 5, 7, 11, 7, 4,  // LOOPBACK
-    7, 0, 2, 0, 4, 2, 4,  // QUINE
-    0, 7, 5, 7, 7, 11, 4,  // UNNOTICED
-    0, 5, 4, 5, 5, 2, 7,  // LIKELIHOOD
+    7, 2, 3, 5, 5, 3, 7,  // PENPHIN
+    0, 7, 5, 0, 2, 2, 7,  // LOOPBACK
+    7, 0, 2, 0, 11, 9, 4,  // QUINE
+    0, 7, 5, 4, 4, 7, 4,  // UNNOTICED
+    0, 5, 4, 0, 2, 0, 7,  // LIKELIHOOD
     4, 11, 0, 9, 0, 2, 7,  // POSTERIOR
     0, 3, 2, 5, 7, 8, 7,  // GRADIENT
-    0, 3, 2, 5, 0, 2, 7,  // SLOWBURN
-    0, 5, 3, 5, 7, 8, 7,  // BACKDOOR
-    0, 2, 4, 5, 7, 9, 7,  // SEEPAGE
-    4, 2, 0, 0, 4, 5, 7,  // AQUIFER
-    0, 2, 0, 4, 9, 7, 4,  // CONFLUENCE
-    4, 2, 0, 0, 4, 7, 4,  // BACKFLOW
-    7, 9, 7, 9, 11, 2, 4,  // BLACKWATER
-    4, 2, 0, 4, 5, 4, 7,  // SADDLE
-    7, 9, 0, 11, 2, 9, 7,  // OPTIMUM
-    4, 2, 4, 2, 5, 7, 4,  // UNDERTOW
-    4, 2, 0, 4, 5, 7, 4,  // RIPTIDE
-    7, 2, 4, 2, 2, 11, 7,  // SINKHOLE
-    0, 7, 9, 11, 9, 0, 4,  // SHIMMER
-    7, 2, 4, 5, 4, 5, 7,  // DUSTDEVIL
-    3, 5, 2, 5, 7, 5, 7,  // POSTULATE
-    7, 8, 8, 0, 2, 3, 7,  // DEDUCTION
+    0, 3, 5, 3, 5, 5, 7,  // SLOWBURN
+    0, 5, 3, 2, 3, 3, 7,  // BACKDOOR
+    4, 2, 0, 2, 0, 4, 7,  // SEEPAGE
+    7, 5, 4, 5, 0, 2, 4,  // AQUIFER
+    4, 2, 4, 7, 11, 0, 7,  // CONFLUENCE
+    4, 2, 0, 4, 2, 5, 7,  // BACKFLOW
+    0, 11, 0, 9, 0, 2, 7,  // BLACKWATER
+    0, 2, 0, 4, 5, 4, 7,  // SADDLE
+    7, 9, 11, 0, 4, 2, 4,  // OPTIMUM
+    7, 5, 0, 2, 0, 2, 7,  // UNDERTOW
+    7, 9, 11, 0, 7, 9, 4,  // RIPTIDE
+    0, 5, 4, 0, 2, 0, 4,  // SINKHOLE
+    7, 2, 4, 2, 0, 2, 4,  // SHIMMER
+    5, 0, 2, 7, 9, 9, 7,  // DUSTDEVIL
+    3, 5, 7, 8, 3, 5, 7,  // POSTULATE
+    3, 5, 3, 10, 0, 2, 3,  // DEDUCTION
     0, 0, 2, 0, 4, 0, 7,  // CRACKLE
     7, 7, 9, 0, 4, 2, 4,  // ARCFLASH
-    0, 3, 5, 8, 2, 0, 7,  // PIXELBYTE
-    7, 10, 0, 2, 10, 0, 3,  // REFORGE
-    0, 2, 0, 5, 4, 0, 4,  // PENGUIN
-    0, 4, 5, 7, 9, 0, 4,  // STOPGRAD
-    7, 11, 0, 2, 5, 7, 4,  // PERMAFROST
+    0, 3, 5, 3, 7, 8, 7,  // PIXELBYTE
+    3, 7, 5, 7, 0, 2, 3,  // REFORGE
+    4, 2, 4, 0, 2, 5, 7,  // PENGUIN
+    0, 4, 5, 7, 4, 5, 4,  // STOPGRAD
+    4, 7, 5, 7, 5, 11, 7,  // PERMAFROST
     0, 2, 4, 2, 9, 7, 4,  // FEWSHOT
     0, 2, 0, 9, 2, 0, 4,  // ZEROSHOT
-    0, 4, 4, 2, 0, 2, 7,  // LOCKFILE
-    4, 7, 5, 9, 7, 5, 4,  // STALEMATE
-    0, 3, 8, 7, 8, 10, 7,  // LILENDIAN
-    0, 3, 5, 7, 8, 10, 7,  // BIGENDIAN
-    0, 7, 5, 4, 5, 2, 4,  // VALENCE
-    0, 5, 3, 2, 5, 5, 7,  // BREATHING
-    7, 0, 10, 10, 0, 2, 3,  // GUTFEEL
+    4, 7, 9, 7, 7, 11, 7,  // LOCKFILE
+    7, 11, 9, 11, 2, 0, 7,  // STALEMATE
+    7, 3, 5, 2, 3, 2, 3,  // LILENDIAN
+    3, 0, 2, 3, 3, 5, 7,  // BIGENDIAN
+    0, 7, 5, 7, 7, 9, 7,  // VALENCE
+    0, 5, 3, 5, 3, 2, 3,  // BREATHING
+    0, 5, 3, 2, 5, 3, 7,  // GUTFEEL
     0, 0, 2, 4, 7, 4, 7,  // ANODE
     0, 0, 2, 0, 2, 5, 7,  // CATHODE
-    0, 7, 5, 4, 2, 5, 4,  // HONEYTRAP
-    0, 2, 0, 2, 3, 2, 7,  // WITNESS
-    7, 8, 7, 8, 2, 0, 7,  // MINDSIGHT
-    0, 7, 5, 7, 7, 9, 7,  // DATAGRAM
-    7, 2, 0, 3, 5, 7, 3,  // TRADEWIND
-    3, 8, 7, 8, 8, 10, 7,  // RANKLE
+    4, 11, 9, 7, 7, 9, 4,  // HONEYTRAP
+    0, 2, 0, 2, 7, 5, 7,  // WITNESS
+    7, 8, 7, 2, 0, 2, 3,  // MINDSIGHT
+    0, 7, 5, 4, 7, 9, 4,  // DATAGRAM
+    7, 0, 2, 8, 10, 0, 7,  // TRADEWIND
+    3, 8, 7, 5, 2, 0, 7,  // RANKLE
     0, 3, 2, 3, 3, 0, 7,  // FADING
     0, 3, 2, 8, 10, 0, 3,  // FORGETTING
-    0, 2, 0, 2, 7, 5, 4,  // LACED
-    4, 11, 9, 0, 0, 2, 4,  // DAYDREAM
-    7, 2, 0, 2, 7, 5, 4,  // RESTLESS
-    0, 5, 7, 11, 0, 2, 4,  // MINDWANDER
+    7, 9, 7, 11, 7, 5, 4,  // LACED
+    4, 11, 9, 4, 5, 7, 4,  // DAYDREAM
+    7, 0, 2, 9, 11, 5, 4,  // RESTLESS
+    0, 5, 7, 9, 0, 2, 4,  // MINDWANDER
     0, 2, 0, 2, 5, 5, 7,  // GREEDY
-    0, 2, 10, 7, 8, 7, 3,  // BLOATWARE
-    0, 2, 4, 2, 0, 4, 7,  // TRANSFER
-    0, 7, 5, 7, 2, 4, 7,  // LOWBIT
+    7, 8, 10, 7, 8, 0, 3,  // BLOATWARE
+    4, 5, 4, 5, 11, 9, 4,  // TRANSFER
+    0, 7, 5, 4, 2, 0, 4,  // LOWBIT
     7, 2, 0, 11, 11, 0, 4,  // SHIFTLEFT
-    4, 9, 11, 0, 2, 5, 4,  // WRAPAROUND
-    0, 2, 4, 4, 9, 7, 4,  // BIFURCATE
-    0, 11, 0, 0, 9, 0, 4,  // DEEPWELL
-    7, 9, 0, 2, 4, 7, 4,  // SHALLOWS
+    4, 9, 11, 7, 5, 9, 4,  // WRAPAROUND
+    7, 5, 0, 2, 4, 5, 4,  // BIFURCATE
+    7, 9, 9, 0, 2, 0, 7,  // DEEPWELL
+    7, 9, 11, 0, 2, 4, 7,  // SHALLOWS
     3, 8, 7, 8, 8, 0, 7,  // REDACTED
     7, 10, 8, 10, 0, 5, 7,  // UNSPOKEN
     0, 3, 5, 7, 3, 2, 7,  // SUBTEXT
-    0, 2, 3, 2, 5, 7, 3,  // FORGERY
-    4, 11, 9, 7, 7, 9, 7,  // PRISTINE
-    0, 2, 4, 4, 7, 5, 7,  // STILLRUN
+    7, 8, 7, 3, 5, 2, 7,  // FORGERY
+    4, 11, 9, 11, 7, 9, 4,  // PRISTINE
+    0, 2, 4, 5, 5, 0, 4,  // STILLRUN
     0, 7, 5, 4, 5, 7, 4,  // BOOTROM
-    7, 2, 0, 2, 0, 11, 7,  // FIRMWARE
+    7, 0, 2, 0, 11, 0, 4,  // FIRMWARE
     0, 5, 7, 2, 4, 5, 7,  // BIGIRON
-    0, 7, 5, 5, 9, 0, 4,  // OVERLOADED
+    0, 7, 5, 5, 2, 0, 4,  // OVERLOADED
     0, 2, 4, 4, 7, 9, 4,  // SYN
-    4, 2, 2, 4, 5, 4, 7,  // ACK
-    3, 0, 0, 2, 5, 3, 7,  // SAVESTATE
-    7, 3, 5, 2, 10, 0, 3,  // WARMSTART
-    7, 3, 2, 3, 5, 3, 7,  // TOKENRING
-    7, 3, 2, 2, 10, 0, 3,  // TRUNKLINE
-    0, 5, 3, 5, 5, 7, 3,  // GUESSWORK
-    0, 5, 3, 5, 2, 3, 7,  // ATTUNE
-    7, 0, 10, 8, 5, 5, 7,  // MENTALIZE
+    4, 2, 0, 4, 5, 7, 4,  // ACK
+    7, 3, 0, 0, 7, 5, 3,  // SAVESTATE
+    7, 3, 0, 10, 0, 2, 7,  // WARMSTART
+    7, 3, 0, 5, 3, 5, 7,  // TOKENRING
+    3, 0, 10, 8, 10, 0, 7,  // TRUNKLINE
+    3, 8, 7, 3, 0, 2, 3,  // GUESSWORK
+    7, 0, 10, 7, 8, 7, 3,  // ATTUNE
+    3, 10, 0, 10, 3, 2, 7,  // MENTALIZE
     0, 7, 5, 7, 5, 10, 7,  // INKLING
     7, 2, 0, 2, 3, 0, 3,  // GESTALT
-    7, 2, 0, 10, 8, 5, 7,  // EPIPHANY
-    4, 11, 9, 9, 11, 0, 7,  // SINGLETON
-    7, 2, 0, 7, 9, 7, 4,  // PAIRWISE
-    0, 5, 7, 9, 0, 2, 4,  // FEDERATED
-    0, 3, 5, 5, 3, 7, 3,  // DEUCALION
-    0, 4, 2, 5, 2, 5, 7,  // KHIONE
-    0, 7, 5, 5, 7, 9, 7,  // TALOS
-    4, 2, 5, 9, 9, 11, 4,  // PONTUS
-    0, 5, 4, 5, 9, 5, 4,  // GAIA
-    0, 7, 5, 3, 5, 5, 7,  // OURANOS
-    0, 7, 5, 7, 8, 5, 7,  // POLYDEUCES
-    0, 7, 5, 7, 0, 2, 7,  // CASTOR
-    0, 7, 5, 2, 7, 5, 7,  // ELPIS
-    0, 5, 3, 7, 7, 8, 7,  // PROTEUS
-    0, 5, 3, 0, 2, 2, 7,  // OVERTONE
+    3, 8, 10, 0, 8, 8, 3,  // EPIPHANY
+    0, 7, 5, 4, 5, 5, 7,  // SINGLETON
+    7, 2, 0, 2, 0, 11, 4,  // PAIRWISE
+    0, 5, 7, 4, 7, 5, 4,  // FEDERATED
+    3, 0, 5, 3, 2, 3, 7,  // DEUCALION
+    7, 11, 9, 7, 5, 4, 7,  // KHIONE
+    4, 11, 9, 5, 2, 4, 7,  // TALOS
+    4, 2, 4, 2, 7, 5, 7,  // PONTUS
+    4, 9, 7, 5, 4, 5, 7,  // GAIA
+    3, 10, 8, 7, 2, 3, 7,  // OURANOS
+    0, 7, 5, 2, 3, 5, 3,  // POLYDEUCES
+    0, 7, 5, 2, 5, 5, 7,  // CASTOR
+    0, 7, 5, 2, 4, 4, 7,  // ELPIS
+    3, 8, 7, 5, 3, 2, 3,  // PROTEUS
+    0, 5, 3, 5, 2, 0, 7,  // OVERTONE
 };
 
 // a daemon that comes to its opening: its species, where its notes start, how many, and its key's wheel
