@@ -854,6 +854,7 @@ Nexus_EventScript_PhoenixFlew::
 @ after it are two objects on one tile, the bright one the next local id: swapped here, the first time.
 EventScript_SingingFir::
 	lock
+	call EventScript_FirCarving
 	goto_if_set FLAG_FIR_IN_KEY, EventScript_SingingFir_InKey
 	msgbox Text_SingingFir_Hums
 	setvar VAR_0x8004, FALSE

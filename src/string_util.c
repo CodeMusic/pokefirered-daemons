@@ -631,6 +631,7 @@ u8 GetExtCtrlCodeLength(u8 code)
         1,
         1,
         1,
+        2, // EXT_CTRL_CODE_EMOJI (T-657): the glyph's id
     };
 
     u8 length = 0;

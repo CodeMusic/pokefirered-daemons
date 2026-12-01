@@ -1,17 +1,15 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_EmberSpa_Text_WaterWarmsMeToCore::
-    .string "Hm!\n"
-    .string "Haaaaaaaaaaah!\p"
-    .string "Aaaah! This is heavenly!\n"
-    .string "The water warms me to my core!\p"
-    .string "You should jump in, too.\p"
-    .string "Go to the middle, relax, and get\n"
-    .string "good and warm!$"
+    .string "! {E_MOUTH}{E_MOUTH}{E_MOUTH}\p"
+    .string "{E_WATER}{E_HOT} {E_ME}{E_HEART}{E_HOT}\p"
+    .string "{E_YOU} {E_WATER}{E_ARROW_DOWN}\p"
+    .string "{E_WATER}{E_WATER}{E_YOU}{E_WATER}{E_WATER}\n"
+    .string "{E_SLEEP}{E_HOT}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_EmberSpa_Text_EnjoyBowlOfChowder::
-    .string "My favorite part of bathing comes\n"
-    .string "up right after this.\p"
-    .string "I enjoy a bowl of chowder to\n"
-    .string "warm me from the inside, too!$"
+    .string "{E_WATER}{E_HOT} {E_TIME_FUTURE}{E_FOOD}{E_HOT}\n"
+    .string "{E_HEART}{E_SMILE}$"
 
 OneIsland_KindleRoad_EmberSpa_Text_WaterExquisiteFullyRefreshed::
     .string "The water is perfectly warm. It\n"
@@ -19,35 +17,33 @@ OneIsland_KindleRoad_EmberSpa_Text_WaterExquisiteFullyRefreshed::
     .string "{PLAYER} and the DAEMONS were\n"
     .string "fully refreshed!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_EmberSpa_Text_HotSpringIsTherapeutic::
-    .string "Soaking in a hot spring pool is\n"
-    .string "therapeutic, people say.$"
+    .string "{E_WATER}{E_HOT} {E_HEART}{E_GOOD}\n"
+    .string "{E_PEOPLE}{E_MOUTH}{E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_EmberSpa_Text_SeeHowSmoothMySkinIs::
-    .string "Have a look at my face.\n"
-    .string "See how smooth my skin is?\p"
-    .string "The hot spring's water keeps my\n"
-    .string "skin younger than my age.$"
+    .string "{E_EYE}{E_ME} {E_SMILE}\p"
+    .string "{E_WATER}{E_HOT} {E_ELDER}{E_NO}\n"
+    .string "{E_CHILD}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_EmberSpa_Text_BrunoVisitsSpaOnOccasion::
-	.string "After a day of training, nothing\n"
-	.string "beats a soak in the hot spring.\p"
-	.string "CHOLERIC rehabs injuries here, his\n"
-	.string "own and his DAEMON's.\p"
-	.string "He works out how long each will\n"
-	.string "take. He never waits that long.$"
+	.string "{E_STRONG}{E_STRONG} {E_WATER}{E_HOT}{E_GOOD}\p"
+	.string "CHOLERIC {E_PERSON}{E_DAEMON}{E_BREAK}\n"
+	.string "{E_WATER}{E_HOT}{E_ARROW_DOWN}\p"
+	.string "{E_MIND} {E_WAIT}{E_WAIT}{E_WAIT}\n"
+	.string "CHOLERIC {E_WAIT}{E_NO} {E_WALK}{E_ARROW_RIGHT}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_EmberSpa_Text_UsedThisToMakeEmberSpa::
-    .string "Hot springs go hand-in-hand with\n"
-    .string "volcanoes.\p"
-    .string "KETTLE SPRING here, well, I made\n"
-    .string "it years ago.\p"
-    .string "I hewed the pool right out of a\n"
-    .string "gigantic boulder by hand.\p"
-    .string "I was using this at the time. I\n"
-    .string "suppose I can part with it.$"
+    .string "{E_MOUNTAIN}{E_FIRE} {E_WATER}{E_HOT}{E_TOGETHER}\p"
+    .string "{E_TIME_PAST}{E_TIME_PAST} {E_ME}{E_HAND}\n"
+    .string "{E_ROCK}{E_BIG}{E_BREAK} {E_WATER}{E_HOT}\p"
+    .string "{E_GIFT} {E_YOU}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_EmberSpa_Text_ExplainHM06::
-    .string "That shatters boulders as if they\n"
-    .string "were made of crackers.$"
+    .string "{E_ROCK}{E_BIG} {E_FOOD} {E_BREAK}!$"
 

@@ -14,35 +14,28 @@ Text_WhereDoYouWantToSail::
     .string "Ahoy, there!\n"
     .string "Where do you want to sail?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_Text_LuckyToHaveCelioHere::
-    .string "Here we are on an island smack in\n"
-    .string "the middle of nowhere.\p"
-    .string "We're lucky to have an upstanding\n"
-    .string "young man like CELIO here.\p"
-    .string "My granddaughter was in a tizzy\n"
-    .string "over CELIO's friend.\p"
-    .string "Something about a famous\n"
-    .string "ARCHIVIST?\p"
-    .string "I'm not sure what that means, but\n"
-    .string "CELIO is quite the man!$"
+    .string "{E_ISLAND} {E_SEA}{E_SEA}{E_SEA}\p"
+    .string "CELIO {E_PERSON}{E_GOOD} {E_SMILE}\p"
+    .string "{E_FAMILY}{E_CHILD} {E_HEART}{E_HEART}!\n"
+    .string "CELIO{E_TOGETHER} {E_BOOK}{E_PERSON}{E_STAR}\p"
+    .string "{E_ME}{E_MIND}? CELIO{E_GOOD}{E_GOOD}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_Text_HavePCLinkageWithKanto::
-    .string "My granddaughter was in a tizzy\n"
-    .string "over a new breakthrough.\p"
-    .string "She said we now have PORT linkage\n"
-    .string "with people in GAMUT.\p"
-    .string "I'm not sure what that means, but\n"
-    .string "CELIO is quite the man!$"
+    .string "{E_FAMILY}{E_CHILD} {E_HEART}!\p"
+    .string "{E_MACHINE}{E_LINK} {E_SEA}{E_ARROW_RIGHT}{E_MANY}{E_HOME}\p"
+    .string "{E_ME}{E_MIND}? CELIO{E_GOOD}{E_GOOD}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_Text_HavePCLinkageWithHoenn::
-    .string "My granddaughter was in a tizzy\n"
-    .string "over a new breakthrough.\p"
-    .string "She said we finally have PORT\n"
-    .string "linkage with people in HOENN.\p"
-    .string "I'm not sure what that means, but\n"
-    .string "CELIO is quite the man.\p"
-    .string "He would make a fine husband for\n"
-    .string "my granddaughter!$"
+    .string "{E_FAMILY}{E_CHILD} {E_HEART}!\p"
+    .string "{E_MACHINE}{E_LINK} {E_SEA}{E_SEA}{E_SEA}{E_ARROW_RIGHT}{E_PEOPLE}\n"
+    .string "{E_TIME_NOW}{E_YES}\p"
+    .string "{E_ME}{E_MIND}? CELIO{E_GOOD}{E_GOOD}\p"
+    .string "CELIO {E_FAMILY}{E_CHILD}\n"
+    .string "{E_HEART}{E_TOGETHER}{E_SMILE}$"
 
 OneIsland_Text_IslandSign::
     .string "ONE ISLAND\n"
@@ -57,7 +50,8 @@ OneIsland_Text_PokemonNetCenterSign::
 OneIsland_Text_ReturnToCinnabar::
     .string "グレンタウンに　もどりますか？$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_Text_IsntWarmClimateHereGreat::
-    .string "Hi, sight-seeing, are you?\n"
-    .string "Isn't the warm climate here great?$"
+    .string "{E_HAND}{E_SMILE} {E_YOU}{E_EYE}{E_ISLAND}?\n"
+    .string "{E_SUN}{E_HOT} {E_GOOD}$"
 

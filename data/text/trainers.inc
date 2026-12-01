@@ -706,63 +706,68 @@ Route24_Text_CaleRematchIntro::
 	.string "…But, you're welcome to battle with\n"
 	.string "us again.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_TreasureBeach_Text_AmaraRematchIntro::
-	.string "Lying back, rocked by the waves…\n"
-	.string "I don't notice time slipping by…$"
+	.string "{E_SEA}{E_ME}{E_SLEEP} {E_SMILE}\n"
+	.string "{E_TIME_PAST}{E_TIME_NOW}{E_TIME_FUTURE} {E_EYE}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_MariaRematchIntro::
-	.string "The weather's gorgeous!\n"
-	.string "I'll try not to spoil it.$"
+	.string "{E_SUN}{E_SUN}{E_GOOD} {E_ME}{E_BREAK}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_AbigailRematchIntro::
-	.string "My sunburn is starting to hurt…$"
+	.string "{E_SUN} {E_ME}{E_HOT}{E_BREAK} {E_TEAR}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_FinnRematchIntro::
-	.string "The fire bird's mountain casts\n"
-	.string "a huge shadow…$"
+	.string "{E_BIRD}{E_FIRE} {E_MOUNTAIN}\n"
+	.string "{E_SUN}{E_NO} {E_BIG}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_GarrettRematchIntro::
-	.string "I have this strong feeling that\n"
-	.string "I can win this time!$"
+	.string "{E_ME}{E_STRONG} {E_TIME_NOW}{E_WIN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_TommyRematchIntro::
-	.string "Wait! Wait a second!\n"
-	.string "I'm sure I've hooked a big one!$"
+	.string "{E_WAIT}{E_WAIT}! {E_FISH}{E_BIG}{E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_SharonRematchIntro::
-	.string "You'll help me out with my\n"
-	.string "training again?$"
+	.string "{E_YOU}{E_HAND}{E_ME} {E_STRONG}{E_AGAIN}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_TanyaRematchIntro::
-	.string "We haven't missed a single day of\n"
-	.string "training yet!$"
+	.string "{E_SUN}{E_SUN}{E_SUN}{E_SUN} {E_STRONG}{E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_SheaRematchIntro::
-	.string "Every morning, before breakfast,\n"
-	.string "I swim around this island…\l"
-	.string "Three times!$"
+	.string "{E_SUN}{E_ARROW_UP} {E_FOOD}{E_NO}\n"
+	.string "{E_SWIM}{E_ISLAND} {E_AGAIN}{E_AGAIN}{E_AGAIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_HughRematchIntro::
-	.string "Dress appropriately for battle!\n"
-	.string "Lose that frivolous outfit, I said!$"
+	.string "{E_FIGHT} {E_CLOTHES}{E_GOOD}\n"
+	.string "{E_YOU}{E_CLOTHES}{E_NO} {E_AGAIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_BryceRematchIntro::
-	.string "You know, everything tastes great\n"
-	.string "when you're out in the wild.$"
+	.string "{E_TREE}{E_SEA}{E_SUN} {E_FOOD}{E_GOOD}{E_GOOD}\n"
+	.string "{E_AGAIN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_ClaireRematchIntro::
-	.string "I ate too much again, so will you\n"
-	.string "battle us for some exercise?$"
+	.string "{E_FOOD}{E_FOOD}{E_FOOD}{E_AGAIN} {E_FIGHT}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_KiaRematchIntro::
-	.string "KIA: My big brother and I make\n"
-	.string "an awesome combination!\p"
-	.string "We won't lose this time!$"
+	.string "KIA: {E_FAMILY}{E_BIG}{E_ME} {E_TOGETHER}{E_GOOD}\p"
+	.string "{E_TIME_NOW} {E_LOSE}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_KindleRoad_Text_MikRematchIntro::
-	.string "MIK: Together with KIA, we're\n"
-	.string "afraid of nothing!\p"
-	.string "We'll prove it to you this time!$"
+	.string "MIK: {E_FAMILY}{E_TOGETHER} {E_STRONG}!\p"
+	.string "{E_TIME_NOW} {E_WIN}$"
 
 ThreeIsland_BondBridge_Text_NikkiRematchIntro::
 	.string "Are we to battle again?$"

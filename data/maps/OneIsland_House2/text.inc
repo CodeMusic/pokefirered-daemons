@@ -1,7 +1,8 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_House2_Text_IWantToStayHereForever::
-    .string "Young people all want to go off to\n"
-    .string "big cities.\p"
-    .string "But I want to stay here forever!$"
+    .string "{E_CHILD}{E_PEOPLE} {E_BOAT}{E_ARROW_RIGHT} {E_MANY}{E_HOME}{E_BIG}\p"
+    .string "{E_ME} {E_ISLAND}{E_ARROW_DOWN}\n"
+    .string "{E_TIME_FUTURE}{E_TIME_FUTURE}{E_TIME_FUTURE} {E_HEART}$"
 
 
 @ DRAFT (T-300, 2026-09-25): finding the Guide. Awaiting the user's approval.

@@ -5,6 +5,7 @@
 #include "graphics.h"
 #include "dynamic_placeholder_text_util.h"
 #include "constants/songs.h"
+#include "data/text/emoji_font_widths.h"
 
 #define TAG_CURSOR 0x8000
 
@@ -18,6 +19,7 @@ static void DecompressGlyph_NormalCopy1(u16 glyphId, bool32 isJapanese);
 static void DecompressGlyph_NormalCopy2(u16 glyphId, bool32 isJapanese);
 static void DecompressGlyph_Male(u16 glyphId, bool32 isJapanese);
 static void DecompressGlyph_Bold(u16 glyphId);
+static void DecompressGlyph_Emoji(u8 glyphId);
 static s32 GetGlyphWidth_Small(u16 glyphId, bool32 isJapanese);
 static s32 GetGlyphWidth_NormalCopy1(u16 glyphId, bool32 isJapanese);
 static s32 GetGlyphWidth_Normal(u16 glyphId, bool32 isJapanese);
@@ -382,6 +384,10 @@ static const u8 sFontFemaleJapaneseGlyphWidths[] =
 };
 
 static const u16 sFontBoldJapaneseGlyphs[] = INCBIN_U16("graphics/fonts/japanese_bold.fwjpnfont");
+
+// T-657 (DAEMONS, DRAFT): the island glyphs, latin_normal's format (DAEMONS tools/genemojifont.py). A string reaches
+// one as EXT_CTRL_CODE_EMOJI and its id ({E_SUN} in charmap.txt); it prints in the text's own colours, 14 rows tall.
+static const u16 sFontEmojiGlyphs[] = INCBIN_U16("graphics/fonts/emoji_font.fwlatfont");
 
 u16 FontFunc_Small(struct TextPrinter *textPrinter)
 {
@@ -791,6 +797,15 @@ u16 RenderText(struct TextPrinter *textPrinter)
             case EXT_CTRL_CODE_ENG:
                 textPrinter->japanese = FALSE;
                 return RENDER_REPEAT;
+            case EXT_CTRL_CODE_EMOJI:   // T-657: a glyph of the island font, then on by its advance
+                currChar = *textPrinter->printerTemplate.currentChar;
+                textPrinter->printerTemplate.currentChar++;
+                if (currChar >= EMOJI_GLYPH_COUNT)
+                    return RENDER_REPEAT;
+                DecompressGlyph_Emoji(currChar);
+                CopyGlyphToWindow(textPrinter);
+                textPrinter->printerTemplate.currentX += gGlyphInfo.width;
+                return RENDER_PRINT;
             }
             break;
         case CHAR_PROMPT_CLEAR:
@@ -969,6 +984,10 @@ static s32 GetStringWidthFixedWidthFont(const u8 *str, u8 fontId, u8 letterSpaci
             case EXT_CTRL_CODE_MIN_LETTER_SPACING:
                 ++strPos;
                 break;
+            case EXT_CTRL_CODE_EMOJI:   // T-657: one glyph wide
+                ++strPos;
+                ++width;
+                break;
             case EXT_CTRL_CODE_RESET_FONT:
             case EXT_CTRL_CODE_PAUSE_UNTIL_PRESS:
             case EXT_CTRL_CODE_WAIT_SE:
@@ -1132,6 +1151,11 @@ s32 GetStringWidth(u8 fontId, const u8 *str, s16 letterSpacing)
                 break;
             case EXT_CTRL_CODE_ENG:
                 isJapanese = FALSE;
+                break;
+            case EXT_CTRL_CODE_EMOJI:   // T-657: the glyph's own advance, whatever the font
+                if (*++str < EMOJI_GLYPH_COUNT)
+                    lineWidth += sFontEmojiGlyphWidths[*str];
+                break;
             default:
                 break;
             }
@@ -1241,6 +1265,7 @@ u8 RenderTextHandleBold(u8 *pixels, u8 fontId, u8 *str, int a3, int a4, int a5, 
             case EXT_CTRL_CODE_SKIP:
             case EXT_CTRL_CODE_CLEAR_TO:
             case EXT_CTRL_CODE_MIN_LETTER_SPACING:
+            case EXT_CTRL_CODE_EMOJI:   // T-657: not drawn in bold; its byte skipped
                 ++strPos;
                 break;
             case EXT_CTRL_CODE_RESET_FONT:
@@ -1692,4 +1717,17 @@ static void DecompressGlyph_Bold(u16 glyphId)
     DecompressGlyphTile(glyphs + 0x80, (u16 *)(gGlyphInfo.pixels + 0x40));
     gGlyphInfo.width = 8;
     gGlyphInfo.height = 12;
+}
+
+// T-657: one glyph of the island font, as DecompressGlyph_Normal draws a latin letter (16x16, 14 rows printed).
+static void DecompressGlyph_Emoji(u8 glyphId)
+{
+    const u16 *glyphs = sFontEmojiGlyphs + (0x20 * glyphId);
+
+    DecompressGlyphTile(glyphs, (u16 *)gGlyphInfo.pixels);
+    DecompressGlyphTile(glyphs + 0x8, (u16 *)(gGlyphInfo.pixels + 0x20));
+    DecompressGlyphTile(glyphs + 0x10, (u16 *)(gGlyphInfo.pixels + 0x40));
+    DecompressGlyphTile(glyphs + 0x18, (u16 *)(gGlyphInfo.pixels + 0x60));
+    gGlyphInfo.width = sFontEmojiGlyphWidths[glyphId];
+    gGlyphInfo.height = 14;
 }

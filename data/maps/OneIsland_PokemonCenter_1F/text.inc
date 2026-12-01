@@ -1,9 +1,10 @@
 OneIsland_PokemonCenter_1F_Text_BillHeyThereCelio::
     .string "HOLT: Hey, there! CELIO!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_CelioCantBelieveYouCameOut::
-    .string "CELIO: HOLT! I can't believe you\n"
-    .string "came out here.$"
+    .string "CELIO: HOLT!\p"
+    .string "{E_YOU}{E_BOAT}{E_ISLAND} !!$"
 
 OneIsland_PokemonCenter_1F_Text_BillHowsYourResearchComing::
     .string "HOLT: Well, absolutely! How's your\n"
@@ -22,21 +23,21 @@ OneIsland_PokemonCenter_1F_Text_PlayerIsReigningPokemonChamp::
     .string "CELIO, this is {PLAYER}, the\n"
     .string "reigning DAEMON CHAMP!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_CelioThatsReallyImpressive::
-    .string "CELIO: That's really impressive.\p"
-    .string "I hate to say it, but I have zero\n"
-    .string "aptitude for battling.\p"
-    .string "Anyways, I'm glad to meet you.$"
+    .string "CELIO: {E_STAR}!\p"
+    .string "{E_ME}{E_FIGHT} {E_NO}{E_NO} {E_SMILE}\p"
+    .string "{E_YOU}{E_ME} {E_HAND}{E_HAND}{E_SMILE}$"
 
 OneIsland_PokemonCenter_1F_Text_BillBringMeUpToSpeed::
     .string "HOLT: So, bring me up to speed.\n"
     .string "How's your machine running?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_CelioPCsCantLinkWithYours::
-    .string "CELIO: It's running fine, but we're\n"
-    .string "too remote out here.\p"
-    .string "The PORT on this island just can't\n"
-    .string "link with your PORT, HOLT.$"
+    .string "CELIO: {E_MACHINE}{E_GOOD}\p"
+    .string "{E_ISLAND} {E_SEA}{E_SEA}{E_SEA} {E_MANY}{E_HOME}\p"
+    .string "{E_MACHINE}{E_LINK}{E_NO} {E_MACHINE}$"
 
 OneIsland_PokemonCenter_1F_Text_BillLetMeHelpYou::
     .string "HOLT: Oh, yeah? Okay, let me take\n"
@@ -64,16 +65,16 @@ OneIsland_PokemonCenter_1F_Text_AcceptedMeteoriteFromBill::
     .string "{PLAYER} accepted the METEORITE\n"
     .string "from HOLT.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_CelioPleaseTakeThis::
-    .string "CELIO: {PLAYER}, if you are going\n"
-    .string "to TWO ISLAND, please take this.$"
+    .string "CELIO: {PLAYER} {E_BOAT}{E_ISLAND}{E_ISLAND}?\n"
+    .string "{E_GIFT}{E_YOU}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_PassLetsYouTravelBetweenIslands::
-    .string "It's a PASS for the ferry service\n"
-    .string "serving the local islands.\p"
-    .string "It will let you travel between the\n"
-    .string "ISLANDS ONE, TWO, and THREE.\p"
-    .string "Oh, you should have this, too.$"
+    .string "{E_TICKET} {E_BOAT}\p"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND} {E_YES}\p"
+    .string "! {E_GIFT}{E_AGAIN}$"
 
 OneIsland_PokemonCenter_1F_Text_ReceivedExtraPageForTownMap::
     .string "{PLAYER} received an extra page for\n"
@@ -99,11 +100,12 @@ OneIsland_PokemonCenter_1F_Text_GotPCWorkingStrollAWhileMore::
     .string "Can you go out on a stroll or\n"
     .string "something for a while more?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_SorryForBeingPoorHost::
-    .string "I'm sorry for taking up so much of\n"
-    .string "HOLT's time.\p"
-    .string "I'm also sorry for being such a\n"
-    .string "poor host on your visit here.$"
+    .string "{E_ME}HOLT {E_MACHINE}{E_WAIT}\n"
+    .string "{E_FROWN}{E_HAND}\p"
+    .string "{E_YOU}{E_ISLAND} {E_PERSON}{E_NO}\n"
+    .string "{E_FROWN}{E_HAND}$"
 
 OneIsland_PokemonCenter_1F_Text_UsualPCServicesUnavailable::
     .string "The usual PORT services aren't\n"
@@ -118,10 +120,10 @@ OneIsland_PokemonCenter_1F_Text_BillWeGotItDone::
     .string "We got it done. The PORT are up\n"
     .string "and running!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_CelioJobWentQuick::
-    .string "CELIO: The job went incredibly\n"
-    .string "quick.\p"
-    .string "HOLT is one amazing guy…$"
+    .string "CELIO: {E_MACHINE}{E_GOOD} {E_TIME_NOW}!\p"
+    .string "HOLT {E_STAR}{E_STAR}$"
 
 OneIsland_PokemonCenter_1F_Text_BillYouveLearnedALot::
     .string "HOLT: No, no! There was almost\n"
@@ -129,9 +131,9 @@ OneIsland_PokemonCenter_1F_Text_BillYouveLearnedALot::
     .string "CELIO, I have to hand it to you.\n"
     .string "You've learned a lot.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_CelioOhReallyEhehe::
-    .string "CELIO: Oh, really?\n"
-    .string "Ehehe…$"
+    .string "CELIO: ? {E_SMILE}{E_SMILE}$"
 
 OneIsland_PokemonCenter_1F_Text_BillWeShouldHeadBackToKanto::
     .string "HOLT: Well, there you have it. I'm\n"
@@ -139,87 +141,78 @@ OneIsland_PokemonCenter_1F_Text_BillWeShouldHeadBackToKanto::
     .string "head back to GAMUT.\p"
     .string "CELIO, I'll be seeing you again.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_CelioPromiseIllShowYouAroundSometime::
-    .string "CELIO: {PLAYER}, I'm really sorry\n"
-    .string "that we sent you off alone today.\p"
-    .string "I promise, I will show you around\n"
-    .string "these islands sometime.$"
+    .string "CELIO: {PLAYER} {E_YOU}{E_PERSON}{E_NO}\n"
+    .string "{E_FROWN}{E_HAND}\p"
+    .string "{E_TIME_FUTURE} {E_ME}{E_YOU}{E_TOGETHER}\n"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND}{E_EYE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_CelioImModifyingMyNetworkMachine::
-    .string "CELIO: Hello!\n"
-    .string "You look awfully busy as always.\p"
-    .string "How am I doing?\p"
-    .string "Well, I'm modifying my Network\n"
-    .string "Machine.\p"
-    .string "When I get done with the machine,\n"
-    .string "I hope you'll be first to use it,\l"
-    .string "{PLAYER}.$"
+    .string "CELIO: {E_HAND}{E_SMILE} {E_YOU}{E_WALK}{E_WALK}\p"
+    .string "{E_ME}? {E_MACHINE}{E_HAND}\p"
+    .string "{E_TIME_FUTURE} {E_MACHINE} {E_YOU}{E_STAR}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_CelioCaughtMoreMonMaybeICanBeUseful::
-    .string "CELIO: {PLAYER}, how have things\n"
-    .string "been for you?\p"
-    .string "Oh, is that right? You've bound\n"
-    .string "more DAEMONS.\p"
-    .string "Do you know what? Maybe I can be\n"
-    .string "useful to you.$"
+    .string "CELIO: {PLAYER} ?\p"
+    .string "{E_YOU}{E_DAEMON}{E_MANY} !{E_SMILE}\p"
+    .string "{E_ME}{E_HAND}{E_YOU}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_YoullBeTradingFromTrainersFarAway::
-    .string "I'm modifying the Network Machine\n"
-    .string "right now.\p"
-    .string "I'm changing it so it can handle\n"
-    .string "trades over long distances.\p"
-    .string "When I get finished, you'll be\n"
-    .string "trading for exotic DAEMON from\l"
-    .string "USERS far away.$"
+    .string "{E_TIME_NOW} {E_MACHINE}{E_HAND}\p"
+    .string "{E_DAEMON}{E_ARROW_RIGHT}{E_SEA}{E_SEA}{E_SEA}\n"
+    .string "{E_DAEMON}{E_ARROW_LEFT}\p"
+    .string "{E_TIME_FUTURE} {E_YOU}{E_DAEMON}{E_GIFT}\n"
+    .string "{E_PEOPLE}{E_SEA}{E_SEA}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_NeedsSpecialGemstone::
-    .string "But, there is a slight bind.\p"
-    .string "For the link to work, the Machine\n"
-    .string "needs a special gemstone.\p"
-    .string "It's supposed to be on ONE ISLAND,\n"
-    .string "but I haven't found one yet.\p"
-    .string "Who knows where it could be.$"
+    .string "{E_MACHINE}{E_LINK} {E_GEM}?\p"
+    .string "{E_GEM} {E_ISLAND}{E_ARROW_DOWN}\n"
+    .string "{E_ME}{E_SEARCH} {E_NO}\p"
+    .string "{E_GEM} ??$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_TryingToFindGem::
-    .string "I was trying to find the gem even\n"
-    .string "while I was studying.\p"
-    .string "As a result, I've made no headway\n"
-    .string "in both my search and studies…\p"
-    .string "If I relied on HOLT, I'm sure my\n"
-    .string "research would progress.\p"
-    .string "But this time, I want to try to do\n"
-    .string "things by myself.$"
+    .string "{E_GEM}{E_SEARCH} {E_BOOK}{E_BOOK}\p"
+    .string "{E_NO}{E_NO} {E_FROWN}\p"
+    .string "HOLT{E_HAND} {E_GOOD}{E_YES}\p"
+    .string "{E_TIME_NOW} {E_ME}{E_STRONG}\n"
+    .string "HOLT{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_OhThats::
-    .string "Oh!\n"
-    .string "Th-that's…$"
+    .string "!! {E_GEM}?$"
 
 OneIsland_PokemonCenter_1F_Text_HandedRubyToCelio::
     .string "{PLAYER} handed the PUBLIC KEY to\n"
     .string "CELIO.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_MayIAskOneMoreFavor::
-    .string "Thank you!\n"
-    .string "{PLAYER}, you're simply amazing.\p"
-    .string "… … …  … … …\p"
-    .string "Um… May I ask one more giant favor\n"
-    .string "of you?$"
+    .string "{E_HEART}{E_HAND} {PLAYER}{E_STAR}\p"
+    .string "………\p"
+    .string "{E_ME}{E_HAND} {E_YOU}\n"
+    .string "{E_BIG}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_PleaseINeedYourHelp::
-    .string "It… It's not anything weird.\n"
-    .string "Please, I need your help.$"
+    .string "{E_NO}{E_NO}…\n"
+    .string "{E_YOU}{E_HAND}{E_ME}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_AnotherGemstoneInSeviiIslands::
-    .string "While I was studying gemstones, I\n"
-    .string "discovered something important.\p"
-    .string "There is another gem that forms a\n"
-    .string "pair with this PUBLIC KEY.\p"
-    .string "That other gemstone is supposed to\n"
-    .string "be in THE MARGINS.\p"
-    .string "{PLAYER}, please, I need you to go\n"
-    .string "find the other gem.\p"
-    .string "{PLAYER}, may I have your ferry\n"
-    .string "PASS and the SITEMAP?$"
+    .string "{E_BOOK}{E_GEM} {E_MIND}!\p"
+    .string "{E_GEM}{E_LINK}{E_GEM} {E_KEY}\p"
+    .string "{E_GEM} {E_SEA}{E_ARROW_RIGHT}\n"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND}{E_ISLAND}\p"
+    .string "{PLAYER} {E_SEARCH}{E_GEM}\n"
+    .string "{E_HAND}{E_HEART}\p"
+    .string "{E_YOU}{E_TICKET}{E_MAP}\n"
+    .string "{E_ME}{E_HAND}?$"
 
 OneIsland_PokemonCenter_1F_Text_ReturnedTriPassForRainbowPass::
     .string "{PLAYER} returned the TRI-PASS and\n"
@@ -229,95 +222,100 @@ OneIsland_PokemonCenter_1F_Text_ObtainedExtraMapPage::
     .string "Obtained an extra page for the\n"
     .string "SITEMAP!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_PassLetYouGetToAllIslands::
-    .string "This is my own ferry PASS.\p"
-    .string "It will let you get to all THE\n"
-    .string "MARGINS.\p"
-    .string "{PLAYER}, please, I can't do\n"
-    .string "it without your help.$"
+    .string "{E_ME}{E_TICKET} {E_BOAT}\p"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND}{E_ISLAND}\n"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND} {E_YES}\p"
+    .string "{PLAYER} {E_YOU}{E_HAND}{E_ME}\n"
+    .string "{E_HEART}$"
 
 OneIsland_PokemonCenter_1F_Text_HandedSapphireToCelio::
     .string "{PLAYER} handed the PRIVATE KEY to\n"
     .string "CELIO.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_ThankYouGiveMeTime::
-    .string "CELIO: So this is the gem that\n"
-    .string "forms a pair with the PUBLIC KEY…\p"
-    .string "{PLAYER}, you've gone through a lot\n"
-    .string "to get this, didn't you?\p"
-    .string "You don't have to tell me. I know\n"
-    .string "it wasn't easy.\p"
-    .string "Thank you so much!\p"
-    .string "Now it's my turn to work for you!\n"
-    .string "Please give me a little time.$"
+    .string "CELIO: {E_GEM}{E_LINK}{E_KEY} !\p"
+    .string "{E_YOU}{E_WALK}{E_WALK}{E_WALK} {E_FIGHT}{E_FIGHT}\p"
+    .string "{E_MOUTH}{E_NO} {E_ME}{E_MIND}{E_YES}\p"
+    .string "{E_HEART}{E_HAND} {E_HEART}{E_HAND}\p"
+    .string "{E_TIME_NOW} {E_ME}{E_MACHINE}{E_HAND}\n"
+    .string "{E_YOU}{E_WAIT}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_OkayThisIsGood::
-    .string "Okay, this is good…$"
+    .string "{E_GOOD}…{E_GOOD}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_LinkedUpWithLanette::
-    .string "I did it!\n"
-    .string "I linked up with LANETTE!$"
+    .string "! {E_MACHINE}{E_LINK}\n"
+    .string "{E_SEA}{E_SEA}{E_SEA}{E_PERSON}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_ManagedToLinkWithHoennThankYou::
-    .string "{PLAYER}… {PLAYER}, I did it!\p"
-    .string "I've managed to link up with USERS\n"
-    .string "in the HOENN region!\p"
-    .string "Finally, the Network Machine is\n"
-    .string "fully operational!\p"
-    .string "{PLAYER}, I owe it all to you!\p"
-    .string "Thanks to you, my dream came true…$"
+    .string "{PLAYER}…{PLAYER} !\p"
+    .string "{E_MACHINE}{E_LINK} {E_SEA}{E_SEA}{E_SEA}{E_PEOPLE}\p"
+    .string "{E_MACHINE} {E_GOOD}{E_GOOD}{E_GOOD}\p"
+    .string "{E_YOU} {E_HEART}{E_HAND}\p"
+    .string "{E_SLEEP}{E_STAR} {E_TIME_NOW}{E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_WishYouBestOfLuck::
-    .string "I… I'm not crying.\p"
-    .string "That's enough about me!\p"
-    .string "{PLAYER}, you're going to keep\n"
-    .string "looking for exotic DAEMON, right?\p"
-    .string "I wish you the best of luck!$"
+    .string "{E_ME}…{E_TEAR}{E_NO}\p"
+    .string "{E_ME} {E_NO}{E_NO}!\p"
+    .string "{PLAYER} {E_SEARCH}{E_DAEMON}\n"
+    .string "{E_TIME_FUTURE}?\p"
+    .string "{E_STAR}{E_STAR} {E_YOU}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_CelioHearingRumorsAboutYou::
-    .string "CELIO: Hello!\p"
-    .string "{PLAYER}, I've been hearing rumors\n"
-    .string "about you.$"
+    .string "CELIO: {E_HAND}{E_SMILE}\p"
+    .string "{PLAYER} {E_PEOPLE}{E_MOUTH}\n"
+    .string "{E_ME}{E_EAR}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_BillsFirstMonWasAbra::
-	.string "HOLT is an ARCHIVIST, so he loves\n"
-	.string "every kind.\p"
-	.string "The first one he bound is still\n"
-	.string "in his party.\p"
-	.string "He has never said which.$"
+	.string "HOLT{E_BOOK} {E_DAEMON}{E_MANY}{E_HEART}\p"
+	.string "{E_TIME_PAST}{E_DAEMON} {E_TIME_NOW}{E_TOGETHER}\p"
+	.string "? {E_MOUTH}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_BillsHometownInGoldenrod::
-	.string "HOLT works alone at DEADSTACK's\n"
-	.string "far end.\p"
-	.string "People visit. He is always glad.\n"
-	.string "Nobody stays long.$"
+	.string "HOLT {E_MACHINE}{E_HOME}\n"
+	.string "{E_SEA}{E_ARROW_RIGHT}\p"
+	.string "{E_PEOPLE}{E_WALK}{E_ARROW_RIGHT} HOLT{E_SMILE}\n"
+	.string "{E_PEOPLE}{E_WALK}{E_ARROW_LEFT}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_BillCantStomachMilk::
-	.string "They say the machine could not\n"
-	.string "tell which one to send back.\p"
-	.string "He does not discuss it.$"
+	.string "{E_PEOPLE}{E_MOUTH} {E_MACHINE}\n"
+	.string "{E_PERSON}{E_DAEMON}{E_ARROW_LEFT}?\p"
+	.string "HOLT {E_MOUTH}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_CameFromPalletDontKnowIt::
-    .string "Oh, you're a stranger here! Hi!\n"
-    .string "Where did you come from?\p"
-    .string "…BLANCHE TOWN? I don't know it!$"
+    .string "! {E_YOU}{E_ISLAND}{E_NO} {E_HAND}{E_SMILE}\p"
+    .string "{E_YOU}{E_HOME}?\p"
+    .string "…{E_HOME} {E_MIND}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_EnormousVolcanoOnIsland::
-    .string "On this island, there's an enormous\n"
-    .string "volcano.\p"
-    .string "It hasn't erupted lately, so why\n"
-    .string "not enjoy a hike?$"
+    .string "{E_ISLAND} {E_MOUNTAIN}{E_FIRE}{E_BIG}\p"
+    .string "{E_FIRE} {E_TIME_NOW}{E_NO}\n"
+    .string "{E_WALK}{E_ARROW_UP}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_WishICouldTradeWithBoyfriend::
-    .string "I wish I could trade DAEMONS with\n"
-    .string "my boyfriend who lives far away…$"
+    .string "{E_ME}{E_DAEMON} {E_SEA}{E_SEA} {E_HEART}{E_PERSON}\n"
+    .string "{E_LINK}{E_NO} {E_STAR}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_TradedWithFarAwayBoyfriend::
-    .string "I traded DAEMON with my boyfriend\n"
-    .string "far away!\p"
-    .string "Everyone's saying that we can thank\n"
-    .string "you and CELIO.\p"
-    .string "So, thank you!$"
+    .string "{E_DAEMON}{E_LINK} {E_SEA}{E_SEA} {E_HEART}{E_PERSON}!\p"
+    .string "{E_PEOPLE}{E_MOUTH} {E_YOU}CELIO\n"
+    .string "{E_HEART}\p"
+    .string "{E_HEART}{E_HAND}{E_YOU}$"
 
 OneIsland_PokemonCenter_1F_Text_MachineUnderAdjustment::
     .string "Network Machine Link Level 0\p"
@@ -344,16 +342,15 @@ OneIsland_PokemonCenter_1F_Text_ObtainedTriPass::
     .string "Obtained the TRI-PASS!$"
 
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 OneIsland_PokemonCenter_1F_Text_SomethingElseAnswered::
-    .string "…Hm. That is odd.\p"
-    .string "Two ends, one handshake. Exactly\n"
-    .string "as designed.\p"
-    .string "But there is a third thing on the\n"
-    .string "line and I did not put it there.\p"
-    .string "By the log it has been listening\n"
-    .string "a very long time. And it is not\l"
-    .string "on any of these islands.\p"
-    .string "The log gives one word. DOLDRUM.$"
+    .string "…?\p"
+    .string "{E_LINK} {E_HAND}{E_HAND} {E_GOOD}\p"
+    .string "{E_LINK} {E_HAND}{E_HAND}{E_EAR}?\n"
+    .string "{E_ME}{E_NO}\p"
+    .string "{E_EAR} {E_TIME_PAST}{E_TIME_PAST}{E_TIME_PAST}{E_TIME_NOW}\p"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND} {E_NO}\p"
+    .string "{E_MACHINE} DOLDRUM$"
 
 @  T-457 (the user's words, approved 2026-10-27): the notice beside CELIO's machine, before its two halves have met.
 OneIsland_PokemonCenter_1F_Text_NetworkNoticeWaiting::
