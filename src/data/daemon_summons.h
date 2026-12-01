@@ -30,13 +30,13 @@ static const u8 sSummonNotes[] = {
     7, 2, 0, 0, 11, 9, 4,  // OVERFLOW
     0, 7, 5, 5, 0, 2, 7,  // PING
     7, 0, 2, 2, 7, 5, 4,  // FLOOD
-    0, 2, 3, 2, 3, 0, 7,  // WORM
+    0, 2, 3, 3, 8, 7, 3,  // WORM
     0, 2, 0, 3, 8, 7, 3,  // OUTBREAK
     0, 0, 11, 2, 0, 4, 7,  // SPIKE
-    7, 7, 9, 11, 0, 4, 7,  // SURGE
+    7, 7, 9, 11, 11, 7, 4,  // SURGE
     7, 2, 4, 5, 7, 4, 7,  // SECTOR
     7, 0, 11, 0, 11, 0, 4,  // PARTITION
-    0, 2, 0, 3, 5, 7, 3,  // FORK
+    0, 2, 2, 5, 3, 3, 7,  // FORK
     0, 2, 0, 0, 10, 2, 7,  // THREAD
     7, 8, 7, 10, 10, 2, 3,  // SCHEDULER
     3, 5, 2, 3, 5, 5, 7,  // BRANCH
@@ -51,8 +51,8 @@ static const u8 sSummonNotes[] = {
     0, 2, 3, 7, 8, 7, 3,  // ECHO
     0, 2, 0, 7, 5, 8, 7,  // TRACER
     0, 2, 0, 2, 5, 4, 7,  // SPRAWL
-    7, 9, 11, 2, 0, 11, 4,  // SKEW
-    0, 2, 0, 5, 7, 5, 7,  // BADSEED
+    4, 5, 7, 4, 2, 7, 4,  // SKEW
+    0, 2, 4, 0, 11, 0, 4,  // BADSEED
     4, 2, 4, 7, 9, 7, 4,  // PAYLOAD
     7, 9, 11, 11, 2, 0, 7,  // ROOTKIT
     7, 5, 4, 4, 0, 2, 4,  // RESIDENT
@@ -76,9 +76,9 @@ static const u8 sSummonNotes[] = {
     3, 5, 3, 5, 0, 2, 7,  // PROOF
     7, 8, 0, 5, 3, 7, 3,  // THEOREM
     7, 8, 0, 8, 0, 2, 3,  // LEMMA MIND
-    0, 2, 4, 5, 4, 4, 7,  // SNARE
-    7, 9, 0, 5, 4, 5, 7,  // HONEYPOT
-    0, 2, 0, 9, 2, 0, 4,  // TARPIT
+    0, 2, 4, 4, 5, 4, 7,  // SNARE
+    7, 9, 11, 9, 11, 2, 4,  // HONEYPOT
+    0, 2, 0, 5, 7, 7, 4,  // TARPIT
     0, 2, 4, 2, 5, 4, 7,  // DRIFTNET
     0, 11, 0, 0, 2, 4, 7,  // DRAGNET
     3, 0, 2, 5, 7, 5, 7,  // HEAP
@@ -88,8 +88,8 @@ static const u8 sSummonNotes[] = {
     7, 10, 8, 5, 3, 5, 3,  // OVERDRIVE
     0, 2, 4, 2, 4, 0, 7,  // LATENCY
     7, 9, 11, 2, 5, 7, 4,  // SHELL
-    0, 0, 7, 5, 9, 5, 4,  // SENTINEL
-    7, 7, 11, 7, 9, 7, 4,  // QUORUM
+    0, 0, 4, 0, 2, 0, 7,  // SENTINEL
+    7, 7, 9, 7, 11, 0, 4,  // QUORUM
     0, 7, 5, 7, 9, 7, 4,  // EDGECASE
     0, 7, 5, 5, 9, 7, 4,  // DUALCORE
     7, 0, 2, 0, 7, 5, 7,  // TRIPLECORE
@@ -99,18 +99,18 @@ static const u8 sSummonNotes[] = {
     0, 2, 0, 10, 3, 2, 3,  // LANDFILL
     4, 2, 0, 0, 5, 4, 7,  // CAPSULE
     7, 9, 7, 9, 11, 9, 4,  // COLDVAULT
-    0, 3, 2, 3, 5, 3, 7,  // DANGLING
-    0, 3, 3, 5, 7, 0, 3,  // RESPAWN
+    0, 3, 2, 3, 8, 7, 3,  // DANGLING
+    7, 10, 7, 10, 3, 2, 3,  // RESPAWN
     0, 3, 8, 10, 8, 8, 3,  // HAUNTPROC
     0, 3, 2, 3, 2, 3, 7,  // BACKBONE
     0, 5, 3, 5, 8, 10, 3,  // LULL
     7, 0, 10, 8, 0, 5, 3,  // BUSYWAIT
     7, 5, 2, 0, 2, 5, 4,  // ACQUIRE
     7, 9, 7, 0, 11, 9, 4,  // LOCKUP
-    4, 4, 5, 4, 0, 2, 7,  // FUSE
-    7, 7, 9, 2, 0, 0, 7,  // BREAKER
-    0, 2, 0, 5, 4, 5, 7,  // BOOTSTRAP
-    7, 9, 0, 0, 4, 0, 4,  // ENSEMBLE
+    4, 4, 2, 5, 9, 11, 7,  // FUSE
+    4, 4, 5, 9, 11, 7, 4,  // BREAKER
+    0, 2, 5, 4, 5, 9, 7,  // BOOTSTRAP
+    7, 9, 7, 11, 9, 11, 4,  // ENSEMBLE
     0, 5, 4, 9, 7, 4, 7,  // ARTEFACT
     4, 11, 0, 4, 2, 0, 4,  // COREFILE
     7, 8, 8, 0, 3, 5, 7,  // AXIOMKICK
@@ -121,7 +121,7 @@ static const u8 sSummonNotes[] = {
     4, 9, 7, 9, 11, 0, 7,  // HARDCODE
     7, 0, 11, 0, 4, 5, 4,  // MIGRATE
     0, 7, 5, 0, 2, 5, 7,  // UPTIME
-    4, 5, 2, 5, 2, 5, 7,  // SPAGHETTI
+    4, 5, 7, 5, 7, 11, 7,  // SPAGHETTI
     0, 7, 5, 4, 2, 4, 7,  // KEEPER
     0, 2, 0, 0, 7, 5, 4,  // BOTTLENECK
     0, 11, 9, 4, 2, 0, 4,  // BACKPRESS
@@ -132,7 +132,7 @@ static const u8 sSummonNotes[] = {
     0, 5, 3, 5, 0, 2, 7,  // MIME
     4, 2, 0, 2, 4, 2, 7,  // REAPER
     7, 11, 9, 0, 4, 2, 4,  // COLDREAD
-    0, 0, 2, 0, 4, 4, 7,  // DYNAMO
+    7, 7, 9, 2, 0, 2, 7,  // DYNAMO
     7, 10, 0, 8, 10, 0, 3,  // FORGE
     4, 2, 0, 4, 11, 9, 7,  // BLOCKING
     0, 7, 5, 4, 5, 9, 4,  // STAMPEDE
@@ -152,16 +152,16 @@ static const u8 sSummonNotes[] = {
     7, 3, 2, 3, 7, 5, 7,  // FOSSILNET
     0, 7, 5, 7, 2, 0, 7,  // DEADLOCK
     0, 4, 7, 4, 7, 5, 7,  // ORPHEUS
-    4, 4, 0, 2, 0, 4, 7,  // ASCLEPIUS
+    7, 7, 5, 4, 0, 2, 4,  // ASCLEPIUS
     3, 7, 3, 3, 2, 0, 3,  // PROMETHEUS
     0, 7, 5, 7, 8, 10, 7,  // CANARY
     7, 0, 2, 3, 3, 7, 7,  // EMERGENCE
     0, 5, 7, 2, 0, 2, 7,  // SINGULAR
     3, 8, 7, 8, 10, 0, 7,  // STARR
     0, 5, 3, 8, 7, 5, 7,  // ARTSAI
-    7, 9, 7, 5, 7, 9, 4,  // PRIMER
-    7, 9, 11, 0, 4, 5, 7,  // SYLLABUS
-    7, 9, 5, 9, 2, 0, 4,  // CURRICULUM
+    0, 2, 0, 7, 5, 4, 7,  // PRIMER
+    7, 9, 7, 11, 0, 2, 7,  // SYLLABUS
+    7, 9, 9, 11, 9, 11, 4,  // CURRICULUM
     7, 10, 8, 0, 8, 8, 7,  // TEPID
     0, 3, 2, 3, 2, 0, 7,  // SEETHE
     3, 0, 10, 0, 7, 8, 3,  // HEATDEATH
@@ -179,27 +179,27 @@ static const u8 sSummonNotes[] = {
     7, 8, 7, 0, 10, 0, 7,  // MULTICAST
     0, 2, 2, 4, 0, 2, 7,  // PILOT
     7, 9, 7, 11, 2, 4, 4,  // SOUNDING
-    7, 7, 5, 7, 5, 9, 4,  // STATIC
+    0, 0, 2, 5, 4, 5, 7,  // STATIC
     0, 7, 5, 7, 9, 11, 7,  // RESIDUAL
     0, 7, 5, 7, 4, 5, 4,  // STANDBY
     0, 7, 5, 7, 9, 0, 4,  // TRUST
     7, 0, 2, 0, 7, 9, 4,  // HOPE
     0, 5, 3, 5, 8, 7, 3,  // VIGILANCE
     7, 0, 10, 0, 2, 3, 7,  // PRESCIENCE
-    4, 4, 2, 0, 0, 2, 7,  // TENSION
-    0, 0, 5, 4, 5, 7, 4,  // BUILDUP
-    7, 7, 0, 11, 0, 5, 4,  // RELEASE
-    7, 9, 11, 0, 4, 2, 4,  // GOLDSET
+    4, 4, 5, 5, 7, 2, 4,  // TENSION
+    7, 7, 9, 7, 9, 0, 4,  // BUILDUP
+    7, 7, 9, 7, 4, 2, 7,  // RELEASE
+    7, 9, 5, 5, 2, 4, 7,  // GOLDSET
     0, 11, 0, 2, 4, 11, 7,  // MOOD
     7, 5, 4, 5, 5, 9, 4,  // ELATION
     3, 0, 2, 3, 5, 2, 7,  // FAKEROOT
     0, 11, 9, 5, 0, 11, 4,  // SEMAPHORE
-    0, 2, 5, 4, 9, 7, 4,  // WHIM
-    7, 9, 7, 9, 11, 0, 4,  // CAPRICE
-    7, 9, 9, 7, 11, 0, 4,  // ABANDON
+    4, 5, 4, 0, 0, 4, 7,  // WHIM
+    7, 9, 11, 2, 5, 2, 4,  // CAPRICE
+    7, 9, 7, 9, 7, 4, 7,  // ABANDON
     0, 7, 5, 9, 11, 2, 4,  // GRASP
-    4, 5, 2, 5, 11, 9, 7,  // STARVED
-    7, 9, 11, 0, 11, 0, 7,  // QUOTA
+    0, 2, 0, 5, 4, 2, 7,  // STARVED
+    0, 2, 4, 7, 7, 2, 4,  // QUOTA
     0, 2, 0, 2, 5, 5, 7,  // PERIPHERY
     4, 2, 0, 4, 4, 7, 4,  // APATHY
     7, 9, 9, 4, 2, 7, 4,  // TORPOR
@@ -207,7 +207,7 @@ static const u8 sSummonNotes[] = {
     3, 10, 0, 0, 10, 7, 3,  // MASKMUSAI
     0, 5, 3, 5, 8, 5, 3,  // OMEN
     7, 9, 0, 2, 5, 7, 4,  // KERNEL
-    0, 3, 5, 3, 2, 2, 7,  // DREAD
+    0, 3, 2, 3, 7, 7, 3,  // DREAD
     3, 8, 7, 5, 7, 8, 7,  // SYMBOL
     7, 0, 10, 0, 7, 5, 3,  // RESENTMENT
     0, 7, 5, 4, 5, 9, 7,  // DUPLEX
@@ -219,7 +219,7 @@ static const u8 sSummonNotes[] = {
     4, 11, 9, 7, 0, 2, 4,  // WARNING
     7, 2, 0, 11, 0, 0, 4,  // CRYWOLF
     7, 5, 2, 4, 0, 2, 7,  // BRISTLE
-    7, 9, 11, 9, 0, 11, 4,  // SIGKILL
+    7, 9, 11, 2, 0, 11, 4,  // SIGKILL
     7, 5, 4, 4, 7, 9, 7,  // HOARDING
     0, 2, 5, 4, 5, 7, 4,  // DRIVE
     7, 2, 3, 5, 5, 2, 7,  // CUNNING
@@ -231,7 +231,7 @@ static const u8 sSummonNotes[] = {
     7, 11, 0, 2, 7, 5, 4,  // IMPULSE
     4, 2, 0, 5, 4, 0, 7,  // OLDBRANCH
     0, 2, 0, 4, 7, 4, 7,  // ATTACHMENT
-    0, 11, 2, 2, 4, 2, 7,  // CLINGING
+    7, 9, 7, 9, 11, 0, 4,  // CLINGING
     0, 4, 2, 5, 4, 5, 7,  // REPAY
     0, 2, 5, 7, 7, 9, 7,  // BUOYANCY
     0, 7, 5, 5, 9, 11, 7,  // ARMOURING
@@ -250,7 +250,7 @@ static const u8 sSummonNotes[] = {
     0, 3, 3, 7, 8, 7, 3,  // CINDER
     0, 7, 5, 5, 4, 2, 7,  // CACHE
     7, 0, 2, 0, 2, 5, 4,  // HEARTBEAT
-    7, 7, 5, 0, 2, 4, 7,  // BRONTES
+    7, 7, 5, 7, 9, 7, 4,  // BRONTES
     0, 3, 5, 3, 7, 8, 7,  // TYPHON
     0, 2, 0, 4, 5, 4, 7,  // BOREAS
     7, 3, 2, 2, 7, 5, 7,  // RUMINATE
@@ -268,14 +268,14 @@ static const u8 sSummonNotes[] = {
     7, 9, 11, 4, 2, 5, 4,  // ILLUMINED
     4, 11, 9, 11, 0, 2, 7,  // LYNX
     7, 0, 2, 5, 7, 5, 7,  // BASTET
-    7, 7, 5, 5, 2, 0, 7,  // HANDSHAKE
-    7, 7, 9, 4, 2, 5, 7,  // TETHERING
-    7, 7, 5, 7, 2, 4, 7,  // COROUTINE
-    4, 4, 2, 11, 0, 0, 4,  // SONGMUSAI
+    4, 4, 5, 4, 4, 2, 7,  // HANDSHAKE
+    0, 0, 2, 5, 0, 2, 4,  // TETHERING
+    7, 7, 5, 11, 9, 5, 7,  // COROUTINE
+    7, 7, 5, 7, 2, 4, 7,  // SONGMUSAI
     7, 2, 0, 0, 3, 5, 7,  // LANGMUSAI
-    0, 2, 0, 5, 4, 4, 7,  // STUMP
-    7, 9, 7, 11, 0, 9, 4,  // BOOSTING
-    7, 9, 7, 9, 11, 11, 4,  // CANOPY
+    4, 5, 2, 0, 5, 4, 7,  // STUMP
+    7, 9, 7, 11, 4, 2, 7,  // BOOSTING
+    7, 9, 9, 11, 5, 7, 4,  // CANOPY
     0, 3, 2, 0, 2, 3, 7,  // COINFLIP
     7, 10, 8, 10, 0, 0, 7,  // MONTECARLO
     7, 10, 0, 0, 10, 7, 3,  // LASVEGAS
@@ -294,16 +294,16 @@ static const u8 sSummonNotes[] = {
     0, 2, 0, 4, 11, 9, 7,  // TEMPO
     7, 9, 0, 4, 2, 4, 7,  // CADENCE
     0, 11, 9, 4, 5, 2, 7,  // CYCLICAL
-    4, 5, 4, 9, 7, 9, 7,  // WARMUP
-    7, 9, 0, 2, 0, 2, 4,  // SHAPING
-    7, 9, 0, 2, 7, 9, 4,  // POLICY
+    0, 2, 5, 5, 7, 5, 4,  // WARMUP
+    0, 2, 4, 4, 5, 7, 4,  // SHAPING
+    7, 9, 7, 7, 5, 7, 4,  // POLICY
     7, 5, 4, 4, 5, 9, 7,  // PREFORK
     7, 9, 11, 0, 11, 9, 7,  // BURSTMODE
     7, 9, 7, 0, 11, 0, 7,  // DEFUNCT
     0, 7, 5, 7, 4, 5, 7,  // SHORTJUMP
     7, 0, 2, 4, 4, 2, 4,  // LONGJUMP
-    0, 2, 4, 5, 4, 9, 7,  // SPARRING
-    4, 5, 2, 4, 2, 4, 7,  // CHECKMATE
+    0, 2, 0, 4, 2, 5, 7,  // SPARRING
+    7, 9, 0, 11, 0, 0, 4,  // CHECKMATE
     0, 7, 5, 7, 5, 4, 7,  // HASHCODE
     0, 2, 0, 2, 4, 0, 7,  // TANGENT
     4, 2, 0, 11, 2, 0, 4,  // JACOBIAN
@@ -333,15 +333,15 @@ static const u8 sSummonNotes[] = {
     7, 2, 4, 5, 4, 5, 7,  // DUSTDEVIL
     3, 5, 2, 5, 7, 5, 7,  // POSTULATE
     7, 8, 8, 0, 2, 3, 7,  // DEDUCTION
-    4, 4, 7, 9, 11, 0, 4,  // CRACKLE
+    0, 0, 2, 0, 4, 0, 7,  // CRACKLE
     7, 7, 9, 0, 4, 2, 4,  // ARCFLASH
     0, 3, 5, 8, 2, 0, 7,  // PIXELBYTE
     7, 10, 0, 2, 10, 0, 3,  // REFORGE
     0, 2, 0, 5, 4, 0, 4,  // PENGUIN
     0, 4, 5, 7, 9, 0, 4,  // STOPGRAD
     7, 11, 0, 2, 5, 7, 4,  // PERMAFROST
-    4, 5, 4, 0, 2, 5, 7,  // FEWSHOT
-    7, 9, 0, 11, 9, 11, 4,  // ZEROSHOT
+    0, 2, 4, 2, 9, 7, 4,  // FEWSHOT
+    0, 2, 0, 9, 2, 0, 4,  // ZEROSHOT
     0, 4, 4, 2, 0, 2, 7,  // LOCKFILE
     4, 7, 5, 9, 7, 5, 4,  // STALEMATE
     0, 3, 8, 7, 8, 10, 7,  // LILENDIAN
@@ -349,23 +349,23 @@ static const u8 sSummonNotes[] = {
     0, 7, 5, 4, 5, 2, 4,  // VALENCE
     0, 5, 3, 2, 5, 5, 7,  // BREATHING
     7, 0, 10, 10, 0, 2, 3,  // GUTFEEL
-    4, 4, 2, 7, 5, 11, 7,  // ANODE
-    7, 7, 4, 2, 4, 5, 7,  // CATHODE
+    0, 0, 2, 4, 7, 4, 7,  // ANODE
+    0, 0, 2, 0, 2, 5, 7,  // CATHODE
     0, 7, 5, 4, 2, 5, 4,  // HONEYTRAP
     0, 2, 0, 2, 3, 2, 7,  // WITNESS
     7, 8, 7, 8, 2, 0, 7,  // MINDSIGHT
     0, 7, 5, 7, 7, 9, 7,  // DATAGRAM
     7, 2, 0, 3, 5, 7, 3,  // TRADEWIND
     3, 8, 7, 8, 8, 10, 7,  // RANKLE
-    0, 3, 2, 0, 5, 3, 7,  // FADING
+    0, 3, 2, 3, 3, 0, 7,  // FADING
     0, 3, 2, 8, 10, 0, 3,  // FORGETTING
-    0, 2, 4, 5, 9, 11, 4,  // LACED
+    0, 2, 0, 2, 7, 5, 4,  // LACED
     4, 11, 9, 0, 0, 2, 4,  // DAYDREAM
     7, 2, 0, 2, 7, 5, 4,  // RESTLESS
     0, 5, 7, 11, 0, 2, 4,  // MINDWANDER
-    7, 8, 10, 2, 10, 8, 7,  // GREEDY
+    0, 2, 0, 2, 5, 5, 7,  // GREEDY
     0, 2, 10, 7, 8, 7, 3,  // BLOATWARE
-    4, 5, 4, 5, 2, 5, 7,  // TRANSFER
+    0, 2, 4, 2, 0, 4, 7,  // TRANSFER
     0, 7, 5, 7, 2, 4, 7,  // LOWBIT
     7, 2, 0, 11, 11, 0, 4,  // SHIFTLEFT
     4, 9, 11, 0, 2, 5, 4,  // WRAPAROUND
@@ -374,7 +374,7 @@ static const u8 sSummonNotes[] = {
     7, 9, 0, 2, 4, 7, 4,  // SHALLOWS
     3, 8, 7, 8, 8, 0, 7,  // REDACTED
     7, 10, 8, 10, 0, 5, 7,  // UNSPOKEN
-    7, 10, 0, 10, 8, 7, 3,  // SUBTEXT
+    0, 3, 5, 7, 3, 2, 7,  // SUBTEXT
     0, 2, 3, 2, 5, 7, 3,  // FORGERY
     4, 11, 9, 7, 7, 9, 7,  // PRISTINE
     0, 2, 4, 4, 7, 5, 7,  // STILLRUN
