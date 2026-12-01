@@ -42,44 +42,52 @@ TwoIsland_Text_BringingItemsFromDistantLands::
     .string "I've got some rare items in, too.\n"
     .string "Please have a look!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_Text_FellowMovedFromCeladonCity::
-    .string "That fellow there, he moved here\n"
-    .string "from VERDIGRIS CITY.\p"
-    .string "He started up a shop with his\n"
-    .string "younger brother.\p"
-    .string "You have to wonder if he knew what\n"
-    .string "he was getting into.$"
+    .string "{E_PERSON}{E_ARROW_LEFT} {E_MANY}{E_HOME}\n"
+    .string "{E_SEA} {E_ISLAND}{E_ARROW_DOWN}\p"
+    .string "{E_PERSON} {E_FAMILY}{E_CHILD}\n"
+    .string "{E_HOME}{E_GIFT}{E_GIFT}\p"
+    .string "{E_PERSON}{E_MIND} {E_ISLAND}?\n"
+    .string "{E_ME}…{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_Text_ShopkeepersBrotherWorksGameCorner::
-    .string "The shopkeeper's brother took\n"
-    .string "a job at the GAME CORNER.\p"
-    .string "He's trying to pull together money\n"
-    .string "so they can buy more merchandise.$"
+    .string "{E_FAMILY}{E_CHILD} {E_GAME}{E_HOME}\n"
+    .string "{E_HAND}{E_HAND}\p"
+    .string "{E_TIME_FUTURE} {E_HOME}{E_GIFT}{E_MANY}\n"
+    .string "{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_Text_BrunoCameToIslandWhileBack::
-	.string "Listen, listen. Did you know?\p"
-	.string "CHOLERIC of the REVIEW BOARD came\n"
-	.string "here a while back.\p"
-	.string "He argued with the ferryman\n"
-	.string "about the tide.\p"
-	.string "The tide came in anyway.\n"
-	.string "He apologised to it.$"
+	.string "{E_EAR}{E_EAR} ?\p"
+	.string "CHOLERIC{E_STAR} {E_TIME_PAST}\n"
+	.string "{E_ISLAND}{E_ARROW_DOWN}\p"
+	.string "CHOLERIC {E_BOAT}{E_PERSON}\n"
+	.string "{E_MOUTH}{E_FIGHT} {E_SEA}?\p"
+	.string "{E_SEA}{E_ARROW_UP} {E_EAR}{E_NO}\n"
+	.string "CHOLERIC {E_FROWN}{E_HAND}{E_SEA}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_Text_BuyRareItemsHere::
-    .string "The discerning USER knows to buy\n"
-    .string "rare items here!$"
+    .string "{E_MIND}{E_GOOD}{E_PERSON} {E_ARROW_DOWN}\n"
+    .string "{E_GIFT}{E_STAR} {E_GIFT}{E_STAR}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_Text_OldWomanLivesOutOnCape::
-    .string "There's an old woman who lives in a\n"
-    .string "cottage out on the cape.\p"
-    .string "She gives the eye to DAEMON. It's a\n"
-    .string "bit unnerving.$"
+    .string "{E_ELDER} {E_HOME}\n"
+    .string "{E_ARROW_UP} {E_ROCK}{E_SEA}\p"
+    .string "{E_ELDER}{E_EYE}{E_EYE} {E_DAEMON}\n"
+    .string "{E_ME}…{E_FROWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_Text_HaveYouTriedJumpingGame::
-    .string "Boing! Boing! Have you tried the\n"
-    .string "jumping game?\p"
-    .string "The DAEMON you can enter… Boing!\p"
-    .string "Some go boing!\p"
-    .string "And some go boooooooing!\p"
-    .string "Did you know that? Boing!$"
+    .string "{E_ARROW_UP}{E_ARROW_UP}!\n"
+    .string "{E_YOU}{E_GAME} {E_ARROW_UP}?\p"
+    .string "{E_DAEMON}{E_YES} {E_DAEMON}{E_NO}…\n"
+    .string "{E_ARROW_UP}!\p"
+    .string "{E_DAEMON} {E_ARROW_UP}!\p"
+    .string "{E_DAEMON} {E_ARROW_UP}{E_ARROW_UP}{E_ARROW_UP}\n"
+    .string "{E_ARROW_UP}{E_ARROW_UP}!\p"
+    .string "{E_YOU}{E_MIND}? {E_ARROW_UP}!$"
 

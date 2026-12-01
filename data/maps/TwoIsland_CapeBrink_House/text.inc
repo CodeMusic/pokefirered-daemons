@@ -1,53 +1,62 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_UltimateMoveThatMon::
-    .string "I perfected the ultimate ROUTINE\n"
-    .string "of its type…\p"
-    .string "But will no one take it for\n"
-    .string "future use?\p"
-    .string "…Hm? Hmmm!\p"
-    .string "Y-you…\n"
-    .string "Th-that {STR_VAR_1}…$"
+    .string "{E_ME}{E_MIND} {E_FIGHT}{E_STAR}\p"
+    .string "{E_PERSON}{E_NO} {E_TIME_FUTURE}\n"
+    .string "{E_FIGHT}{E_STAR} {E_FROWN}\p"
+    .string "…? !!\p"
+    .string "{E_YOU}…\n"
+    .string "{STR_VAR_1}…!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_JustMistaken::
-    .string "…No…\n"
-    .string "I was just mistaken.$"
+    .string "…{E_NO}…\n"
+    .string "{E_ME}{E_EYE} {E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_AllowMeToTeachMonUltimateMove::
-    .string "Oh! This is the one! This is the\n"
-    .string "DAEMON!\p"
-    .string "This {STR_VAR_1} is worthy of learning\n"
-    .string "my ultimate ROUTINE!\p"
-    .string "Will you allow it?\p"
-    .string "Will you allow your {STR_VAR_1} to\n"
-    .string "learn my {STR_VAR_2}?$"
+    .string "! {E_YES}{E_YES}!\n"
+    .string "{E_DAEMON}!\p"
+    .string "{STR_VAR_1} {E_GOOD}\n"
+    .string "{E_ME}{E_FIGHT}{E_STAR} {E_YES}\p"
+    .string "{E_YOU}{E_YES}?\p"
+    .string "{E_ME}{STR_VAR_2}{E_ARROW_RIGHT}\n"
+    .string "{STR_VAR_1} {E_YOU}{E_YES}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_YouRejectIt::
-    .string "Gaah! You reject it?\n"
-    .string "No, I won't be dissuaded!$"
+    .string "! {E_YOU}{E_NO}?\n"
+    .string "{E_ME}{E_STRONG} {E_AGAIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_LetMeConferUltimateMove::
-    .string "You will allow it?\p"
-    .string "Then, let me confer my ultimate\n"
-    .string "{STR_VAR_2} on your {STR_VAR_1}.\p"
-    .string "Ggggrah-awooo!$"
+    .string "{E_YOU}{E_YES}?\p"
+    .string "{E_ME}{STR_VAR_2}{E_ARROW_RIGHT}\n"
+    .string "{STR_VAR_1}\p"
+    .string "!!!\n"
+    .string "{E_MOUTH}{E_MOUTH}{E_MOUTH}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_TaughtMove::
-    .string "Gasp, gasp, gasp…\p"
-    .string "I didn't think I could teach that\n"
-    .string "ROUTINE while I still lived…$"
+    .string "{E_MOUTH}…{E_MOUTH}…{E_MOUTH}…\p"
+    .string "{E_ME}{E_ELDER} {E_TIME_NOW}\n"
+    .string "{E_FIGHT}{E_STAR}{E_ARROW_RIGHT} {E_YES}…{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_MakeBestUseOfMove::
-    .string "I implore you to make the best use\n"
-    .string "of that ROUTINE and gain power!$"
+    .string "{E_FIGHT}{E_STAR} {E_YOU}{E_HAND}\n"
+    .string "{E_STRONG}{E_STRONG}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_PassedOnEverythingIKnow::
-    .string "Gasp, gasp, gasp…\p"
-    .string "I have no regrets now.\n"
-    .string "I've passed on everything I know.\p"
-    .string "Now I can live out my life knowing\n"
-    .string "my work is done.$"
+    .string "{E_MOUTH}…{E_MOUTH}…\p"
+    .string "{E_ME}{E_FROWN}{E_NO}\n"
+    .string "{E_ME}{E_MIND}{E_ARROW_RIGHT} {E_YOU}{E_MANY}\p"
+    .string "{E_ME}{E_HAND} {E_YES}{E_YES}\n"
+    .string "{E_TIME_FUTURE} {E_SUN}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_FeelRejuvenated::
-    .string "After I passed on my knowledge to\n"
-    .string "you, I felt so much relief.\p"
-    .string "In fact, I feel rejuvenated,\n"
-    .string "as if I were younger again!$"
+    .string "{E_ME}{E_MIND}{E_ARROW_RIGHT}{E_YOU}\n"
+    .string "{E_ME}{E_HEART} {E_GOOD}\p"
+    .string "{E_ELDER}{E_ARROW_RIGHT}{E_CHILD} !\n"
+    .string "{E_SMILE}{E_SMILE}$"

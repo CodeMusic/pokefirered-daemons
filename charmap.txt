@@ -514,6 +514,7 @@ E_ARROW_UP       = FC 19 44
 E_ARROW_DOWN     = FC 19 45
 E_ARROW_LEFT     = FC 19 46
 E_ARROW_RIGHT    = FC 19 47
+E_MUSHROOM       = FC 19 48
 @ END genemojifont
 
 @ fonts

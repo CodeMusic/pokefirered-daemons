@@ -150,38 +150,51 @@ EventScript_Garden_MoleHears::
 
 @ ---- the words (DRAFT, every one; docs/garden-of-echoes-draft.md A) ----
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_Garden_HareThanks::
-	.string "Oh. Thank you.$"
+	.string "… {E_HEART}{E_HAND}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_Garden_MagpieWarm::
-	.string "It was warm, the day I found it.$"
+	.string "{E_TIME_PAST}{E_SUN} {E_ME}{E_EYE}{E_ROCK}\n"
+	.string "{E_ROCK}{E_HOT} {E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_Garden_MagpieKeep::
-	.string "I keep it here so it stays.$"
+	.string "{E_ME} {E_ROCK}{E_ARROW_DOWN}\n"
+	.string "{E_SUN}{E_HOT} {E_TIME_FUTURE}{E_TIME_FUTURE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_Garden_MagpieTouch::
-	.string "Touch it, if you like. Gently.$"
+	.string "{E_ROCK} {E_YOU}{E_HAND}?\n"
+	.string "…{E_HAND}{E_HEART}$"
 
 Text_Garden_StoneCold::
 	.string "The stone is cold.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_Garden_MoleLeaf::
-	.string "Leaf, leaf, leaf.\n"
-	.string "North wind, two knots.$"
+	.string "{E_TREE}{E_TREE}{E_TREE}\n"
+	.string "{E_ARROW_UP}{E_WIND} {E_LINK}{E_LINK}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_Garden_MoleNearly::
-	.string "I have nearly all of it.$"
+	.string "{E_ME}{E_HAND}{E_BOOK} {E_TREE}{E_WIND}{E_SUN}\n"
+	.string "{E_YES}{E_YES}{E_YES}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_Garden_MoleLight::
-	.string "The light was here.\n"
-	.string "I have it down.$"
+	.string "{E_TIME_PAST} {E_SUN}{E_ARROW_DOWN}\n"
+	.string "{E_ME}{E_HAND}{E_BOOK} {E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_Garden_MoleBeautiful::
-	.string "I hear it is beautiful.\n"
-	.string "I have that down too.$"
+	.string "{E_ME}{E_EAR} {E_EYE}{E_HEART}\n"
+	.string "{E_ME}{E_HAND}{E_BOOK} {E_YES}{E_AGAIN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 Text_Garden_MoleDots::
-	.string "...$"
+	.string "…$"
 
 Text_Garden_MoleWhere::
 	.string "Where was that? I had it written.$"

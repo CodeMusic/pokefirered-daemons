@@ -1,21 +1,22 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_JoyfulGameCorner_Text_WhereHasLostelleGottenTo::
-    .string "Now, where's LOSTELLE gotten to\n"
-    .string "today?\p"
-    .string "She always brings me lunch every\n"
-    .string "day right about now…$"
+    .string "LOSTELLE ?\p"
+    .string "{E_SUN}{E_SUN}{E_SUN} LOSTELLE\n"
+    .string "{E_FOOD}{E_ARROW_RIGHT}{E_ME}\p"
+    .string "{E_TIME_NOW}…?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_JoyfulGameCorner_Text_PleaseHelpFindLostelle::
-    .string "Hm? You, there!\n"
-    .string "Are you a friend of LOSTELLE's?\p"
-    .string "Have you seen LOSTELLE around?\n"
-    .string "I don't know where she might be.\l"
-    .string "She should've been here long ago.\p"
-    .string "LOSTELLE's a cutie - she got my\n"
-    .string "looks - so what if someone…\p"
-    .string "What if something's happened to\n"
-    .string "my LOSTELLE?!\p"
-    .string "Please, help me find her!\n"
-    .string "Please go search THREE ISLAND!$"
+    .string "? {E_YOU}!\n"
+    .string "{E_YOU}LOSTELLE{E_TOGETHER}?\p"
+    .string "LOSTELLE {E_YOU}{E_EYE}?\n"
+    .string "{E_ME}{E_MIND}{E_NO}\l"
+    .string "{E_TIME_PAST}{E_ARROW_DOWN} {E_TIME_NOW}{E_NO}\p"
+    .string "LOSTELLE{E_SMILE}{E_STAR}\n"
+    .string "{E_ME}{E_SMILE}{E_STAR} {E_PERSON}…\p"
+    .string "LOSTELLE {E_BREAK}?!\p"
+    .string "{E_YOU}{E_HAND}{E_ME} {E_SEARCH}!\n"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND} {E_ARROW_RIGHT}!$"
 
 TwoIsland_JoyfulGameCorner_Text_IsThisOnlyThreeIsland::
     .string "Hah? What is this GAME CORNER?\n"
@@ -26,12 +27,12 @@ TwoIsland_JoyfulGameCorner_Text_IsThisOnlyThreeIsland::
     .string "Hey, you! Is this the only THREE\n"
     .string "ISLAND around here?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_JoyfulGameCorner_Text_ThisIsTwoIslandMoveIt::
-    .string "Try waking up before you crawl out\n"
-    .string "of bed, you punk.\p"
-    .string "This is TWO ISLAND!\p"
-    .string "Move it! Get your filthy motorbike\n"
-    .string "out of my place!$"
+    .string "{E_YOU} {E_SLEEP}{E_SLEEP}!\p"
+    .string "{E_ISLAND}{E_ISLAND} {E_ARROW_DOWN}!\p"
+    .string "{E_YOU}{E_MACHINE} {E_ARROW_RIGHT}!\n"
+    .string "{E_ME}{E_HOME} {E_NO}{E_NO}$"
 
 TwoIsland_JoyfulGameCorner_Text_TheseIslandsAreConfusing::
     .string "Huh…\n"
@@ -39,21 +40,21 @@ TwoIsland_JoyfulGameCorner_Text_TheseIslandsAreConfusing::
     .string "Tch…\n"
     .string "These islands are confusing…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_JoyfulGameCorner_Text_PunkScuffedUpMyFloor::
-    .string "Would you look at that?\n"
-    .string "That punk scuffed up my floor.$"
+    .string "{E_EYE}!\n"
+    .string "{E_PERSON} {E_ME}{E_HOME}{E_BREAK}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_JoyfulGameCorner_Text_PleaseGoToThreeIsland::
-    .string "Hey, but listen! I'm begging you,\n"
-    .string "you have to go to THREE ISLAND.\p"
-    .string "If anything were to happen to my\n"
-    .string "LOSTELLE…\p"
-    .string "My place is the house with the red\n"
-    .string "roof on THREE ISLAND.\p"
-    .string "She may just show up late here,\n"
-    .string "so I can't run off anywhere.\p"
-    .string "That's why I have to get you to do\n"
-    .string "me this big favor.$"
+    .string "{E_EAR}{E_EAR}!\n"
+    .string "{E_YOU} {E_ISLAND}{E_ISLAND}{E_ISLAND}{E_ARROW_RIGHT}\p"
+    .string "LOSTELLE {E_BREAK}?…\p"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND} {E_ME}{E_HOME}\p"
+    .string "LOSTELLE {E_ARROW_DOWN}?\n"
+    .string "{E_ME} {E_WAIT}{E_ARROW_DOWN}\p"
+    .string "{E_YOU}{E_HAND}{E_ME} {E_BIG}\n"
+    .string "{E_HEART}{E_HAND}$"
 
 TwoIsland_JoyfulGameCorner_Text_NotRunningAnyGamesToday::
     .string "I'm sorry.\n"
@@ -63,34 +64,39 @@ TwoIsland_JoyfulGameCorner_Text_GetGamesGoingSoon::
     .string "We'll get the games going soon\n"
     .string "for you!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_JoyfulGameCorner_Text_YouRescuedLostelle::
-    .string "So you rescued LOSTELLE?\n"
-    .string "How can I thank you?\p"
-    .string "LOSTELLE, darling, forgive me!\p"
-    .string "Daddy didn't know you were scared\n"
-    .string "and in trouble!$"
+    .string "{E_YOU}{E_HAND} LOSTELLE?\n"
+    .string "{E_HEART}{E_HAND}{E_HEART}{E_HAND}\p"
+    .string "LOSTELLE {E_HEART}\n"
+    .string "{E_FROWN}{E_HAND}{E_FROWN}{E_HAND}\p"
+    .string "{E_ME}{E_EYE}{E_NO} {E_YOU}{E_TEAR}\n"
+    .string "{E_YOU}{E_BREAK}…{E_FROWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_JoyfulGameCorner_Text_LostelleItsOkayDaddy::
-    .string "LOSTELLE: It's okay, Daddy.\n"
-    .string "I got to be friends with {PLAYER}!$"
+    .string "LOSTELLE: {E_GOOD} {E_FAMILY}{E_SMILE}\n"
+    .string "{E_ME}{PLAYER} {E_TOGETHER}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_JoyfulGameCorner_Text_ThisIsForMe::
-    .string "Oh, what's that?\n"
-    .string "You're saying that this is for me?\p"
-    .string "How did you know that I love rare\n"
-    .string "rocks and gems?\p"
-    .string "You sure know how to make a guy\n"
-    .string "happy.$"
+    .string "? {E_ROCK}{E_STAR}\n"
+    .string "{E_ME}?\p"
+    .string "{E_ROCK}{E_GEM} {E_ME}{E_HEART}{E_HEART}\n"
+    .string "{E_YOU}{E_MIND}?\p"
+    .string "{E_YOU} {E_ME}{E_SMILE}{E_SMILE}$"
 
 TwoIsland_JoyfulGameCorner_Text_HandedMeteoriteToLostellesDaddy::
     .string "{PLAYER} handed the METEORITE\n"
     .string "to LOSTELLE's daddy.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_JoyfulGameCorner_Text_OhThisIsFromBill::
-    .string "Oh, I see, this is from HOLT! You\n"
-    .string "have to thank him for me!\p"
-    .string "You know, you've been fantastic. I\n"
-    .string "want you to have this.$"
+    .string "! HOLT{E_GIFT}\n"
+    .string "{E_YOU}{E_ARROW_RIGHT}HOLT\l"
+    .string "{E_HEART}{E_HAND}\p"
+    .string "{E_YOU}{E_STAR}\n"
+    .string "{E_GIFT} {E_YOU}$"
 
 TwoIsland_JoyfulGameCorner_Text_ReceivedMoonStoneFromLostellesDaddy::
     .string "{PLAYER} received a REFLECTION\n"
@@ -100,14 +106,16 @@ TwoIsland_JoyfulGameCorner_Text_NotGoingToFitInBag::
     .string "Your POOL's not going to fit another\n"
     .string "thing…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_JoyfulGameCorner_Text_IllGetGameCornerRunning::
-    .string "All right, I'll get the GAME CORNER\n"
-    .string "running right away.\p"
-    .string "You have to come visit with a\n"
-    .string "friend.$"
+    .string "{E_GOOD} {E_ME}{E_GAME}{E_HOME}\n"
+    .string "{E_TIME_NOW}!\p"
+    .string "{E_YOU}{E_PERSON}{E_TOGETHER}\n"
+    .string "{E_GAME} {E_AGAIN}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech.json)
 TwoIsland_JoyfulGameCorner_Text_PleaseShowMeYouBeingCool::
-    .string "Listen, listen!\p"
-    .string "Please show me you being cool\n"
-    .string "again!$"
+    .string "{E_EAR}{E_EAR}!\p"
+    .string "{E_YOU}{E_STAR} {E_ME}{E_EYE}\n"
+    .string "{E_AGAIN}!$"
 
