@@ -754,6 +754,39 @@ bool8 DaemonSong_Heard(u16 *serial, s16 *heard, s16 *truePitch, s16 *near)
     return TRUE;
 }
 
+// T-610: what is being sung, for its words to appear with it
+bool8 DaemonSong_Singing(struct DaemonSongSinging *now)
+{
+    u8 taskId = FindTaskIdByFunc(Task_DaemonSong);
+    const struct DaemonSongPart *p;
+    s16 *data;
+
+    if (taskId == TASK_NONE)
+        return FALSE;
+    data = gTasks[taskId].data;
+    if (data[tShare] & SHARE_HUM)
+        return FALSE;
+    p = Part(data);
+    now->notes = &sSongNotes[p->note];
+    now->noteCount = PartNotes(data);
+    now->begun = data[tNote];
+    now->share = PartShare(data);
+    now->tonic = p->tonic;
+    now->minor = p->minor;
+    now->run = data[tPart];
+    if (InChorus(data))
+    {
+        now->species = data[tPart0 + data[tParts] - 1];
+        now->chorusRun = ChorusOf(now->species) + data[tPart] / 2;
+    }
+    else
+    {
+        now->species = VerseSpecies(data);
+        now->chorusRun = -1;
+    }
+    return TRUE;
+}
+
 #if DAEMONS_DEBUG
 u32 DaemonSong_ExpAtShare(u16 species, u8 share)
 {

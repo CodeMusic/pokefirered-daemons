@@ -53,6 +53,19 @@ const u8 *DaemonSong_Listen(u8 key, const s8 *ring, u8 count);
 // T-613: a summoned daemon sings its whole song, as a held one knows it (one nobody holds: its own verse unlearned)
 bool8 DaemonSong_StartSummoned(u16 species);
 void DaemonSong_SingAlmost(void);                  // special: VAR_0x8004's hook, flat (waitstate)
+// T-610: what a song (not a hum) is singing, for its words (src/daemon_song_words.c). FALSE when nothing is sung.
+struct DaemonSongSinging
+{
+    const u8 (*notes)[3];   // its part's notes: [MIDI key, half beats, the share at which it is learned]
+    u16 species;            // the verse's form, or in a chorus the final form whose chorus it is
+    s16 chorusRun;          // a chorus: its run in the chorus table; a verse: -1
+    s16 run;                // which part of the song: new with each verse and chorus
+    u8 noteCount;
+    u8 begun;               // its notes begun so far
+    u8 share;               // how much of the part is learned (SONG_SHARE_WHOLE: all of it)
+    u8 tonic, minor;
+};
+bool8 DaemonSong_Singing(struct DaemonSongSinging *now);
 const u8 *DaemonSong_Quotation(u16 species);        // T-599's QUOTATION, or NULL (every one, until it lands)
 const u8 *DaemonSong_IndexQuotation(u16 species);   // ...only once it has come to its song: the INDEX's
 #if DAEMONS_DEBUG

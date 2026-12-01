@@ -43,6 +43,7 @@
 #include "constants/maps.h"
 #include "constants/metatile_behaviors.h"
 #include "daemon_song.h"        // T-596: the wish to sing
+#include "daemon_song_words.h"  // T-610: its words as it sings them
 #include "play.h"               // T-596: PLAY's own note colours, and not over PLAY
 #include "random.h"
 #include "task.h"
@@ -2096,6 +2097,7 @@ void Follower_DebugAskToSing(void)
 #define SUMMON_FADE   48       // frames it flickers in, and out
 #define SUMMON_LOOK   20       // frames it looks at the player before it sings, and after
 #define SUMMON_HOP    6        // frames it lifts a pixel at each note
+#define SUMMON_LINGER 90       // T-610: frames its words stay after it has sung (A or B: no longer)
 
 static EWRAM_DATA struct
 {
@@ -2262,12 +2264,17 @@ static void Task_SummonArrive(u8 taskId)
             PlayCry_Normal(sSummon.species, 0);
             tCried = TRUE;
         }
+        else
+        {
+            DaemonSongWords_Open();   // T-610: its words appear as it sings them
+        }
         tPhase++;
         tTimer = 0;
         break;
     case 2:   // its song, its notes rising from it; B cuts it short
         if (JOY_NEW(B_BUTTON))
             DaemonSong_Stop();
+        DaemonSongWords_Update();
         if (DaemonSong_Heard(&serial, &heard, &truePitch, &near) && serial != sSummon.heardSerial)
         {
             sSummon.heardSerial = serial;
@@ -2284,9 +2291,12 @@ static void Task_SummonArrive(u8 taskId)
         tPhase++;
         tTimer = 0;
         break;
-    default:   // a breath, and the script says its QUOTATION, if it has one
+    default:   // a breath (its words left a while to be read), and the script says its QUOTATION, if it has one
         if (tTimer < SUMMON_LOOK)
             break;
+        if (DaemonSongWords_Shown() && tTimer < SUMMON_LOOK + SUMMON_LINGER && !JOY_NEW(A_BUTTON | B_BUTTON))
+            break;
+        DaemonSongWords_Close();
         quotation = DaemonSong_Quotation(sSummon.species);
         gSpecialVar_Result = quotation != NULL;
         if (quotation != NULL)
