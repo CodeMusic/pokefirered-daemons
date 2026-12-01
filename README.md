@@ -26,8 +26,8 @@ branched, and why it is said *DAY-mons*.
 written out as a university textbook -- seven floors, Language to Error.
 
 **No ROM is distributed.** Releases are BPS patches for a cartridge you own,
-published on the [DAEMONS releases page][releases] (latest: **v11.422.1**,
-2026-12-01; the newest thing in it that can be told about: every daemon's song is set to its own quotation now, and a daemon summoned by its song shows those words as it sings them; a note it has not learned yet sounds as a chord slightly out of tune), four to a release: CONTENT for *FireRed* 1.0 and Rev 1, CONTEXT
+published on the [DAEMONS releases page][releases] (latest: **v11.422.2**,
+2026-12-01; the newest thing in it that can be told about: on the islands people answer in pictures now, grouped as ideas and never put back into words, and a line is carved at each island grove's fir in letters that will not hold still; DRAFT), four to a release: CONTENT for *FireRed* 1.0 and Rev 1, CONTEXT
 for *LeafGreen* 1.0 and Rev 1. The game also plays in a browser on
 the playground in [**daemons-eudaimonia**][eudaimonia] (a private network only), and in the
 companion's [one app][oneapp] on an iPhone or iPad, which patches the player's
