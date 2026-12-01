@@ -1,25 +1,27 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_DunsparceTunnel_Text_ProspectingForGold::
-    .string "Hey, there!\n"
-    .string "How's it going?\p"
-    .string "What am I doing here, you ask?\n"
-    .string "Why, I'm prospecting for gold!\p"
-    .string "When I strike it rich, I'm buying\n"
-    .string "a house in GAMUT.$"
+    .string "{E_HAND} {E_SMILE}?\p"
+    .string "{E_ME}? {E_ROCK}{E_SEARCH}\n"
+    .string "{E_GEM}{E_GEM}!\p"
+    .string "{E_GEM}{E_MANY} {E_TIME_FUTURE}\n"
+    .string "{E_SEA}{E_ARROW_RIGHT}{E_MANY}{E_HOME}\l"
+    .string "{E_ME}{E_HOME}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_DunsparceTunnel_Text_StruckGoldThisIsForYou::
-    .string "Hey, there! How's it going?\n"
-    .string "Did you hear? I've struck gold!\p"
-    .string "You remembered that I was\n"
-    .string "prospecting, didn't you?\p"
-    .string "You can't begin to imagine just\n"
-    .string "how happy I am.\p"
-    .string "So, I'll show you!\n"
-    .string "This is for you!$"
+    .string "{E_HAND} {E_SMILE}?\n"
+    .string "{E_YOU}{E_EAR}? {E_GEM}!\p"
+    .string "{E_YOU}{E_MIND} {E_ME}{E_ROCK}{E_SEARCH}\n"
+    .string "{E_YES}?\p"
+    .string "{E_ME} {E_SMILE}{E_SMILE}{E_SMILE}\n"
+    .string "{E_HEART}{E_BIG}!\p"
+    .string "{E_YOU}{E_EYE} {E_GIFT}{E_YOU}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_DunsparceTunnel_Text_ThatsANugget::
-    .string "That's a NUGGET!\p"
-    .string "I can't give you any nuggets of\n"
-    .string "wisdom, so that'll have to do!$"
+    .string "{E_GEM}!\p"
+    .string "{E_MIND}{E_GEM} {E_ME}{E_NO}…\n"
+    .string "{E_GEM} {E_GOOD}{E_SMILE}$"
 
 ThreeIsland_DunsparceTunnel_Text_WhoopsBagCrammedFull::
     .string "Whoops, your POOL is crammed full!\n"

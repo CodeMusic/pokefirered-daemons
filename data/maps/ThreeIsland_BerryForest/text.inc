@@ -1,32 +1,37 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BerryForest_Text_HelpScaryPokemon::
-    .string "LOSTELLE: Whimper… Sniff… Oh!\n"
-    .string "Please, help!\p"
-    .string "A scary DAEMON appeared there a\n"
-    .string "little while ago.\p"
-    .string "It kept scaring. It made LOSTELLE\n"
-    .string "scared.\p"
-    .string "I'm too scared to move! But I want\n"
-    .string "to go home…$"
+    .string "LOSTELLE: {E_TEAR}…{E_MOUTH}…!\n"
+    .string "{E_HAND}!\p"
+    .string "{E_TIME_PAST} {E_DAEMON}{E_ARROW_DOWN}\n"
+    .string "{E_FROWN}{E_FROWN}\p"
+    .string "{E_DAEMON} {E_AGAIN}{E_AGAIN}\n"
+    .string "LOSTELLE {E_TEAR}\p"
+    .string "{E_ME}{E_WALK}{E_NO} {E_TEAR}\n"
+    .string "{E_HOME}{E_ARROW_RIGHT} {E_HEART}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BerryForest_Text_HereItComesAgain::
-    .string "Oh! Here it comes again!\n"
-    .string "No! Go away! It's scaring me!\p"
-    .string "Waaaaaaah!\n"
-    .string "I want my daddy!$"
+    .string "! {E_DAEMON}{E_AGAIN}!\n"
+    .string "{E_NO}{E_NO} {E_YOU}{E_ARROW_RIGHT}!\p"
+    .string "{E_TEAR}{E_TEAR}{E_TEAR}!\n"
+    .string "{E_ME}{E_FAMILY} {E_ARROW_DOWN}?!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BerryForest_Text_ThankYouHaveThis::
-    .string "Ohh! That was so scary!\n"
-    .string "Thank you!\p"
-    .string "LOSTELLE came to pick some\n"
-    .string "BERRIES.\p"
-    .string "You can have this!$"
+    .string "!…{E_FROWN}\n"
+    .string "{E_HEART}{E_HAND}!\p"
+    .string "LOSTELLE {E_TREE}{E_FOOD}\n"
+    .string "{E_HAND}{E_HAND}\p"
+    .string "{E_GIFT} {E_YOU}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BerryForest_Text_LetsGoHome::
-    .string "What's your name?\p"
-    .string "LOSTELLE's scared, so can I go\n"
-    .string "with you to my daddy's house?\p"
-    .string "Okay!\n"
-    .string "Let's go home!$"
+    .string "{E_YOU} ?\p"
+    .string "LOSTELLE {E_FROWN}…\n"
+    .string "{E_YOU}{E_ME}{E_TOGETHER}\l"
+    .string "{E_ME}{E_FAMILY}{E_HOME}?\p"
+    .string "{E_YES}!\n"
+    .string "{E_HOME}{E_ARROW_RIGHT} {E_SMILE}!$"
 
 ThreeIsland_BerryForest_Text_BerryPouchIsFull::
     .string "Your TRAP TABLE is full. I guess\n"

@@ -5,7 +5,7 @@
 #ifndef GUARD_DATA_TEXT_EMOJI_FONT_WIDTHS_H
 #define GUARD_DATA_TEXT_EMOJI_FONT_WIDTHS_H
 
-#define EMOJI_GLYPH_COUNT 73
+#define EMOJI_GLYPH_COUNT 74
 
 static const u8 sFontEmojiGlyphWidths[EMOJI_GLYPH_COUNT] =
 {
@@ -82,6 +82,7 @@ static const u8 sFontEmojiGlyphWidths[EMOJI_GLYPH_COUNT] =
     13,  // 46 ARROW_LEFT
     13,  // 47 ARROW_RIGHT
     13,  // 48 MUSHROOM
+    10,  // 49 SPOON
 };
 
 #endif // GUARD_DATA_TEXT_EMOJI_FONT_WIDTHS_H

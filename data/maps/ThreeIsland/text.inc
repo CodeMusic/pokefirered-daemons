@@ -8,11 +8,12 @@ ThreeIsland_Text_IslandBelongsToUs::
     .string "From this day on, this island\n"
     .string "belongs to us!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_Text_GoBackToKanto::
-    .string "We don't need you people bringing\n"
-    .string "your noise and trouble here!\p"
-    .string "We're asking you to go back to\n"
-    .string "GAMUT!$"
+    .string "{E_YOU}{E_PEOPLE} {E_MOUTH}{E_MOUTH}{E_BREAK}\n"
+    .string "{E_ARROW_DOWN}{E_NO}!\p"
+    .string "{E_YOU} {E_SEA}{E_ARROW_RIGHT}\n"
+    .string "{E_MANY}{E_HOME}!$"
 
 ThreeIsland_Text_BossIsOnHisWay::
     .string "Hey, go cry somewhere else.\n"
@@ -21,16 +22,19 @@ ThreeIsland_Text_BossIsOnHisWay::
     .string "a k-rad motorbike show you won't\l"
     .string "soon forget!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_Text_GetOffIslandNow::
-    .string "W-what!? Not on your life!\n"
-    .string "Get off the island now!$"
+    .string "?! {E_NO}{E_NO}!\n"
+    .string "{E_YOU} {E_ISLAND}{E_ARROW_RIGHT} {E_TIME_NOW}!$"
 
 ThreeIsland_Text_WhosGonnaMakeMe::
     .string "Who's gonna make me?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_Text_AreYouBossGoBackToKanto::
-    .string "Are you the boss?\n"
-    .string "Go back to GAMUT right now!$"
+    .string "{E_YOU} {E_PERSON}{E_BIG}?\n"
+    .string "{E_YOU} {E_SEA}{E_ARROW_RIGHT}{E_MANY}{E_HOME}\l"
+    .string "{E_TIME_NOW}!$"
 
 ThreeIsland_Text_JustGotHerePal::
     .string "Hah?\p"
@@ -38,12 +42,12 @@ ThreeIsland_Text_JustGotHerePal::
     .string "What's with the hostile attitude?\n"
     .string "It's mighty cold of you!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_Text_FollowersRaisingHavoc::
-    .string "Your gang of followers have been\n"
-    .string "raising havoc on their bikes.\p"
-    .string "Do you have any idea how much\n"
-    .string "trouble they've caused us on the\l"
-    .string "island?$"
+    .string "{E_YOU}{E_PEOPLE} {E_MACHINE}{E_MACHINE}\n"
+    .string "{E_MOUTH}{E_MOUTH}{E_BREAK}\p"
+    .string "{E_ISLAND}{E_PEOPLE} {E_FROWN}{E_FROWN}\n"
+    .string "{E_YOU}{E_MIND}?$"
 
 ThreeIsland_Text_OughtToBeThankingUs::
     .string "No, man, I don't get it at all.\p"
@@ -54,9 +58,11 @@ ThreeIsland_Text_OughtToBeThankingUs::
     .string "But hey, if you insist, you can try\n"
     .string "making us leave.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_Text_YouCowardsToughInPack::
-    .string "Grr… You cowards…\n"
-    .string "So tough in a pack…$"
+    .string "{E_FROWN}…{E_YOU}…\n"
+    .string "{E_PEOPLE}{E_MANY} {E_STRONG}\l"
+    .string "{E_PERSON} {E_STRONG}{E_NO}…$"
 
 ThreeIsland_Text_WannaMakeSomethingOfYourStaring::
     .string "You, what are you staring at?\n"
@@ -122,11 +128,12 @@ ThreeIsland_Text_PaxtonPostBattle::
     .string "Humph! Yeah, go right on hanging\n"
     .string "around with these hayseeds!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_Text_ThankYouOhYourMonGotHurt::
-    .string "Thank you! Those goons were\n"
-    .string "nothing but bad trouble.\p"
-    .string "Oh, look, your DAEMON got hurt on\n"
-    .string "my account.$"
+    .string "{E_HEART}{E_HAND}!\n"
+    .string "{E_PEOPLE}{E_MACHINE} {E_BREAK}{E_BREAK}\p"
+    .string "! {E_YOU}{E_DAEMON}{E_BREAK}\n"
+    .string "{E_ME}…{E_FROWN}{E_HAND}$"
 
 ThreeIsland_Text_GivenFullRestore::
     .string "{PLAYER} was given a SNAPSHOT.$"
@@ -134,32 +141,36 @@ ThreeIsland_Text_GivenFullRestore::
 ThreeIsland_Text_OhYourBagIsFull::
     .string "Oh? Your POOL is full.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_Text_YouveGotImpressiveMons::
-    .string "You've got seriously impressive\n"
-    .string "DAEMON with you.$"
+    .string "{E_YOU}{E_DAEMON} {E_STRONG}{E_STRONG}\n"
+    .string "{E_GOOD}{E_GOOD}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_Text_LostelleWentOffTowardsBondBridge::
-    .string "It'd be fantastic if someone as\n"
-    .string "strong as you lived here.\p"
-    .string "I hope you'll at least stay here\n"
-    .string "a while.\p"
-    .string "…I beg your pardon?\n"
-    .string "You're looking for LOSTELLE?\p"
-    .string "LOSTELLE went off towards\n"
-    .string "LONGCROSS a while ago.$"
+    .string "{E_YOU}{E_STRONG} {E_ISLAND}{E_HOME}\n"
+    .string "{E_STAR}{E_STAR}\p"
+    .string "{E_YOU} {E_ARROW_DOWN}{E_WAIT}\n"
+    .string "{E_SMILE}?\p"
+    .string "…?\n"
+    .string "{E_YOU}{E_SEARCH} LOSTELLE?\p"
+    .string "LOSTELLE {E_TIME_PAST}\n"
+    .string "{E_WALK}{E_ARROW_LEFT} {E_SEA}{E_LINK}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_Text_WouldntWantToSeeBikersHereAgain::
-    .string "THREE ISLAND is actually the most\n"
-    .string "populous of the islands here.\p"
-    .string "Still, it could be less sleepy.\p"
-    .string "But I wouldn't want to see goons\n"
-    .string "like those COURIER here again.$"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND} {E_PEOPLE}{E_MANY}\n"
+    .string "{E_STAR}\p"
+    .string "{E_ISLAND} {E_SLEEP}{E_SLEEP}…\p"
+    .string "{E_PEOPLE}{E_MACHINE} {E_AGAIN}\n"
+    .string "{E_NO}{E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_Text_WhenDodouEvolvesGoingToPlayGame::
-    .string "I'm going to train my DUALCORE in\n"
-    .string "the DENSE WOOD.\p"
-    .string "When it evolves, I'm going to play\n"
-    .string "a game on TWO ISLAND.$"
+    .string "{E_ME}DUALCORE {E_TREE}{E_TREE}{E_TREE}\n"
+    .string "{E_STRONG}{E_STRONG}\p"
+    .string "DUALCORE{E_ARROW_RIGHT}{E_BIG} {E_TIME_FUTURE}\n"
+    .string "{E_ISLAND}{E_ISLAND} {E_GAME}{E_SMILE}$"
 
 ThreeIsland_Text_Doduo::
     .string "DUALCORE: Gigiih!$"

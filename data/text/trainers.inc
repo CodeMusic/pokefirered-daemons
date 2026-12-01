@@ -769,30 +769,38 @@ OneIsland_KindleRoad_Text_MikRematchIntro::
 	.string "MIK: {E_FAMILY}{E_TOGETHER} {E_STRONG}!\p"
 	.string "{E_TIME_NOW} {E_WIN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_NikkiRematchIntro::
-	.string "Are we to battle again?$"
+	.string "{E_FIGHT}{E_AGAIN}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_VioletRematchIntro::
-	.string "From where have you come, and\n"
-	.string "where are you bound?$"
+	.string "{E_YOU} {E_ARROW_LEFT}?\n"
+	.string "{E_ARROW_RIGHT}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_AmiraRematchIntro::
-	.string "I want to swim without my float\n"
-	.string "ring soon.$"
+	.string "{E_ME}{E_SWIM} {E_TIME_FUTURE}\n"
+	.string "{E_STRONG}{E_STRONG}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_AlexisRematchIntro::
-	.string "Yay, yay! DAEMON!$"
+	.string "{E_SMILE}{E_SMILE}!\n"
+	.string "{E_DAEMON}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_TishaRematchIntro::
-	.string "Oh, no, didn't I tell you already?\n"
-	.string "Please, stay away from me!$"
+	.string "{E_NO}{E_NO} {E_ME}{E_MOUTH}{E_TIME_PAST}\n"
+	.string "{E_YOU}{E_WALK}{E_ARROW_DOWN} {E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_JoyRematchIntro::
-	.string "JOY: We've gotten stronger!\n"
-	.string "Lots and lots!$"
+	.string "JOY: {E_ME}{E_FAMILY} {E_STRONG}!\n"
+	.string "{E_MANY}{E_MANY}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_MegRematchIntro::
-	.string "MEG: You can't beat us today!$"
+	.string "MEG: {E_TIME_NOW} {E_YOU}{E_WIN}{E_NO}!$"
 
 FiveIsland_WaterLabyrinth_Text_AlizeRematchIntro::
 	.string "Oh, hello!\p"

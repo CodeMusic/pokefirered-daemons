@@ -1,12 +1,14 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_House5_Text_ImNotLostelle::
-    .string "Me?\n"
-    .string "I'm not LOSTELLE.\p"
-    .string "She's probably gone to the\n"
-    .string "DENSE WOOD, I think.\p"
-    .string "She picks BERRIES there for making\n"
-    .string "lunch.$"
+    .string "{E_ME}?\n"
+    .string "LOSTELLE {E_NO}\p"
+    .string "LOSTELLE {E_TREE}{E_TREE}{E_TREE}\n"
+    .string "{E_ARROW_RIGHT}?\p"
+    .string "{E_TREE}{E_FOOD} {E_HAND}{E_HAND}\n"
+    .string "{E_FOOD}{E_ARROW_RIGHT}{E_FAMILY}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_House5_Text_IllGoPlayWithLostelle::
-    .string "I think I'll go play with LOSTELLE\n"
-    .string "today.$"
+    .string "{E_TIME_NOW} {E_ME}LOSTELLE\n"
+    .string "{E_GAME}{E_TOGETHER}{E_SMILE}$"
 

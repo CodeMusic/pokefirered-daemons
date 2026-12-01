@@ -1,93 +1,119 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_NikkiIntro::
-    .string "The salty tang of the sea…\n"
-    .string "It tickles my heart.$"
+    .string "{E_SEA}…\n"
+    .string "{E_HEART}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_NikkiDefeat::
-    .string "…Sniff, sniff…\n"
-    .string "Something smells unpleasant…$"
+    .string "{E_MOUTH}…{E_MOUTH}…\n"
+    .string "{E_FROWN}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_NikkiPostBattle::
-    .string "Perhaps that reek is your sweaty\n"
-    .string "DAEMON's body odor…$"
+    .string "{E_YOU}{E_DAEMON} {E_HOT}{E_HOT}\n"
+    .string "{E_FROWN}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_VioletIntro::
-    .string "Where are you off to in such\n"
-    .string "a hurry?$"
+    .string "{E_YOU} {E_WALK}{E_WALK}{E_WALK}\n"
+    .string "{E_ARROW_RIGHT}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_VioletDefeat::
-    .string "You're raising some wonderful\n"
-    .string "DAEMON.$"
+    .string "{E_YOU}{E_DAEMON} {E_GOOD}{E_GOOD}\n"
+    .string "{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_VioletPostBattle::
-    .string "If you keep going this way, you'll\n"
-    .string "eventually reach DENSE WOOD.$"
+    .string "{E_YOU}{E_WALK}{E_ARROW_LEFT}…\n"
+    .string "{E_TREE}{E_TREE}{E_TREE} {E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_AmiraIntro::
-    .string "My mommy said that I can't swim\n"
-    .string "without my float ring.$"
+    .string "{E_FAMILY}{E_MOUTH}!\n"
+    .string "{E_ME}{E_SWIM} {E_NO}…{E_FROWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_AmiraDefeat::
-    .string "Waaah!\n"
-    .string "Waaah!$"
+    .string "{E_TEAR}!\n"
+    .string "{E_TEAR}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_AmiraPostBattle::
-    .string "This year, I'm going to finally\n"
-    .string "learn how to swim!$"
+    .string "{E_TIME_FUTURE} {E_ME}{E_SWIM}\n"
+    .string "{E_YES}{E_STRONG}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_AlexisIntro::
-    .string "Yay, yay! DAEMON!$"
+    .string "{E_SMILE}{E_SMILE}!\n"
+    .string "{E_DAEMON}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_AlexisDefeat::
-    .string "What happens now?$"
+    .string "{E_TIME_NOW}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_AlexisPostBattle::
-    .string "Did I just win?\n"
-    .string "Or did I lose?$"
+    .string "{E_ME}{E_WIN}?\n"
+    .string "{E_ME}{E_LOSE}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_TishaIntro::
-    .string "Oh, no, don't come here!\n"
-    .string "Please, stay away from me!$"
+    .string "{E_NO}{E_NO}!\n"
+    .string "{E_YOU}{E_WALK}{E_ARROW_DOWN} {E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_TishaDefeat::
-    .string "Okay, you've won!\n"
-    .string "Now will you please go away?$"
+    .string "{E_YOU}{E_WIN}!\n"
+    .string "{E_YOU}{E_ARROW_RIGHT} ?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_TishaPostBattle::
-    .string "A DAEMON bit through my swimsuit.\p"
-    .string "I can't get out of the water!$"
+    .string "{E_DAEMON} {E_ME}{E_CLOTHES}{E_BREAK}\p"
+    .string "{E_ME} {E_WATER}{E_ARROW_UP}{E_NO}\n"
+    .string "{E_FROWN}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_JoyIntro::
-    .string "JOY: We'll teach you what our\n"
-    .string "favorite DAEMON is!$"
+    .string "JOY: {E_ME}{E_FAMILY} {E_DAEMON}{E_HEART}\n"
+    .string "{E_YOU}{E_EYE}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_JoyDefeat::
-    .string "JOY: Ohh…\n"
+    .string "JOY: …\n"
     .string "MEG!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_JoyPostBattle::
-    .string "JOY: Wasn't that fun?\n"
-    .string "I hope we can battle again!$"
+    .string "JOY: {E_SMILE}?\n"
+    .string "{E_FIGHT}{E_AGAIN} {E_YES}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_JoyNotEnoughMons::
-    .string "JOY: I really want to engage with\n"
-    .string "MEG.\p"
-    .string "One DAEMON isn't enough.$"
+    .string "JOY: {E_ME}{E_FAMILY}{E_TOGETHER} {E_FIGHT}\n"
+    .string "{E_HEART}\p"
+    .string "{E_DAEMON}{E_DAEMON} {E_YES}\n"
+    .string "{E_DAEMON} {E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_MegIntro::
-    .string "MEG: We'll show you our favorite\n"
-    .string "DAEMON.$"
+    .string "MEG: {E_ME}{E_FAMILY} {E_DAEMON}{E_HEART}\n"
+    .string "{E_YOU}{E_EYE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_MegDefeat::
-    .string "MEG: Ohh…\n"
+    .string "MEG: …\n"
     .string "JOY!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_MegPostBattle::
-    .string "MEG: JOY, wasn't that fun?$"
+    .string "MEG: JOY {E_SMILE}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech3.json)
 ThreeIsland_BondBridge_Text_MegNotEnoughMons::
-    .string "MEG: I want to engage together\n"
-    .string "with JOY.\p"
-    .string "One DAEMON isn't enough.$"
+    .string "MEG: {E_ME}{E_FAMILY}{E_TOGETHER} {E_FIGHT}\p"
+    .string "{E_DAEMON}{E_DAEMON} {E_YES}\n"
+    .string "{E_DAEMON} {E_NO}$"
 
 ThreeIsland_BondBridge_Text_BerryForestAhead::
     .string "DENSE WOOD AHEAD$"
