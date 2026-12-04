@@ -1207,26 +1207,66 @@ static const struct DaemonSongWords sSongWords[] = {
     [411] = {sSongWordsText_411, sSongWordsAt_411, 12},   // OVERTONE
 };
 
-static const u8 sSongChorusText_3[] = _("From the arms, to the window, to the door.");   // ROVERBYTE's chorus
-static const u8 sSongChorusAt_3[] = {0, 1, 2, 3, 4, 5, 7, 8, 9};
+static const u8 sSongChorusText_3[] = _("Carried, then the window, the door.");   // ROVERBYTE's chorus
+static const u8 sSongChorusAt_3[] = {0, 2, 3, 4, 6, 7};
+static const u8 sSongChorusText_45[] = _("It grows the way it was fed.");   // BADSEED's chorus
+static const u8 sSongChorusAt_45[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_71[] = _("What opens can hold fast.");   // TARPIT's chorus
+static const u8 sSongChorusAt_71[] = {0, 1, 3, 4, 5};
+static const u8 sSongChorusText_103[] = _("Many gardens walked, then one hedge.");   // ENSEMBLE's chorus
+static const u8 sSongChorusAt_103[] = {0, 2, 4, 5, 6, 7};
+static const u8 sSongChorusText_154[] = _("A little more, in order.");   // CURRICULUM's chorus
+static const u8 sSongChorusAt_154[] = {0, 1, 3, 4, 5};
+static const u8 sSongChorusText_182[] = _("Measure the measuring stick.");   // GOLDSET's chorus
+static const u8 sSongChorusAt_182[] = {0, 2, 3, 6};
+static const u8 sSongChorusText_189[] = _("Land, listen, close the gate.");   // ABANDON's chorus
+static const u8 sSongChorusAt_189[] = {0, 1, 3, 4, 5};
+static const u8 sSongChorusText_192[] = _("Turn the pot. Turn it in time.");   // QUOTA's chorus
+static const u8 sSongChorusAt_192[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_279[] = _("One tree, then all the wood.");   // CANOPY's chorus
+static const u8 sSongChorusAt_279[] = {0, 1, 2, 3, 4, 5};
 static const u8 sSongChorusText_292[] = _("Pale silk, and what follows.");   // THENCASE's chorus
 static const u8 sSongChorusAt_292[] = {0, 2, 3, 4, 5};
 static const u8 sSongChorusText_294[] = _("Dark silk, and what follows anyway.");   // OTHERWISE's chorus
 static const u8 sSongChorusAt_294[] = {0, 1, 2, 3, 4, 6};
+static const u8 sSongChorusText_300[] = _("Practise it, then ask it why.");   // POLICY's chorus
+static const u8 sSongChorusAt_300[] = {0, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_307[] = _("Lose it early, prune it early.");   // CHECKMATE's chorus
+static const u8 sSongChorusAt_307[] = {0, 1, 2, 4, 5, 6};
 static const u8 sSongChorusText_314[] = _("Count the waves, then count to two.");   // PENPHIN's chorus
 static const u8 sSongChorusAt_314[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_345[] = _("One cup, then none, still it grows.");   // ZEROSHOT's chorus
+static const u8 sSongChorusAt_345[] = {0, 1, 2, 3, 4, 5, 6};
 static const u8 sSongChorusText_384[] = _("The same, the same, and running still.");   // BIGIRON's chorus
 static const u8 sSongChorusAt_384[] = {0, 1, 2, 3, 4, 5, 7};
 
 // a chorus run's words, in sSongChorusParts' order (every gap of a line sings the same words)
 static const struct DaemonSongWords sSongChorusWords[] = {
-    {sSongChorusText_3, sSongChorusAt_3, 9},   // ROVERBYTE, gap 1
-    {sSongChorusText_3, sSongChorusAt_3, 9},   // ROVERBYTE, gap 2
+    {sSongChorusText_3, sSongChorusAt_3, 6},   // ROVERBYTE, gap 1
+    {sSongChorusText_3, sSongChorusAt_3, 6},   // ROVERBYTE, gap 2
+    {sSongChorusText_45, sSongChorusAt_45, 7},   // BADSEED, gap 1
+    {sSongChorusText_45, sSongChorusAt_45, 7},   // BADSEED, gap 2
+    {sSongChorusText_71, sSongChorusAt_71, 5},   // TARPIT, gap 1
+    {sSongChorusText_71, sSongChorusAt_71, 5},   // TARPIT, gap 2
+    {sSongChorusText_103, sSongChorusAt_103, 6},   // ENSEMBLE, gap 1
+    {sSongChorusText_154, sSongChorusAt_154, 5},   // CURRICULUM, gap 1
+    {sSongChorusText_154, sSongChorusAt_154, 5},   // CURRICULUM, gap 2
+    {sSongChorusText_182, sSongChorusAt_182, 4},   // GOLDSET, gap 1
+    {sSongChorusText_182, sSongChorusAt_182, 4},   // GOLDSET, gap 2
+    {sSongChorusText_189, sSongChorusAt_189, 5},   // ABANDON, gap 1
+    {sSongChorusText_189, sSongChorusAt_189, 5},   // ABANDON, gap 2
+    {sSongChorusText_192, sSongChorusAt_192, 7},   // QUOTA, gap 1
+    {sSongChorusText_279, sSongChorusAt_279, 6},   // CANOPY, gap 1
+    {sSongChorusText_279, sSongChorusAt_279, 6},   // CANOPY, gap 2
     {sSongChorusText_292, sSongChorusAt_292, 5},   // THENCASE, gap 1
     {sSongChorusText_292, sSongChorusAt_292, 5},   // THENCASE, gap 2
     {sSongChorusText_294, sSongChorusAt_294, 6},   // OTHERWISE, gap 1
     {sSongChorusText_294, sSongChorusAt_294, 6},   // OTHERWISE, gap 2
+    {sSongChorusText_300, sSongChorusAt_300, 6},   // POLICY, gap 1
+    {sSongChorusText_300, sSongChorusAt_300, 6},   // POLICY, gap 2
+    {sSongChorusText_307, sSongChorusAt_307, 6},   // CHECKMATE, gap 1
     {sSongChorusText_314, sSongChorusAt_314, 7},   // PENPHIN, gap 1
+    {sSongChorusText_345, sSongChorusAt_345, 7},   // ZEROSHOT, gap 1
     {sSongChorusText_384, sSongChorusAt_384, 7},   // BIGIRON, gap 1
     {sSongChorusText_384, sSongChorusAt_384, 7},   // BIGIRON, gap 2
 };
