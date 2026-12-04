@@ -395,7 +395,7 @@ PalletTown_ProfessorOaksLab_Text_CrystalsNote::
 @  nobody is being corrected. He is not worried, because on the face of it
 @  there is nothing to be worried about.
 PalletTown_ProfessorOaksLab_Text_AideCrystalIsAway::
-	.string "PROF. CRYSTAL is away. She asked\n"
+	.string "CRYSTAL CLEAR is away. She asked\n"
 	.string "me to keep the units running.\p"
 	.string "There is a note pinned to that one.\n"
 	.string "I read it. It is about the entries.$"
@@ -408,7 +408,7 @@ PalletTown_ProfessorOaksLab_Text_AideCrystalIsAway::
 @  administrative oddity. She gave an instruction that anticipated not being
 @  here to collect it, and the man carrying it out has not wondered why.
 PalletTown_ProfessorOaksLab_Text_AideSheLeftThisForYou::
-	.string "PROF. CRYSTAL left this for you.\n"
+	.string "CRYSTAL CLEAR left this for you.\n"
 	.string "She did not say when she is back.\p"
 	.string "She was clear it was to be given\n"
 	.string "to you and not held for her.$"
