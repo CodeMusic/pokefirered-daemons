@@ -3,15 +3,16 @@ FiveIsland_Text_IslandSign::
     .string "Grazing, mostly.\l"
     .string "Some of it built on now$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_Text_WeirdBuildingInMeadow::
-    .string "Oh, this stinks. I wanted to play in\n"
-    .string "the MEADOW.\p"
-    .string "But they put up a weird building\n"
-    .string "on it, so I can't play there.$"
+    .string "{E_FROWN} {E_ME}{E_GAME} {E_ISLAND}{E_SUN}{E_ARROW_RIGHT}\p"
+    .string "{E_TIME_NOW} {E_HOME}{E_BIG}?\n"
+    .string "{E_ME}{E_GAME}{E_NO}…{E_FROWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_Text_BeenGettingBusierAroundHere::
-    .string "It's been getting busier around\n"
-    .string "these parts lately.\p"
-    .string "I haven't been binding many good\n"
-    .string "fish lately, either.$"
+    .string "{E_PEOPLE}{E_PEOPLE}{E_PEOPLE} {E_ARROW_DOWN}\n"
+    .string "{E_TIME_NOW} {E_MANY}\p"
+    .string "{E_SEA} {E_FISH}{E_GOOD}\n"
+    .string "{E_MANY}{E_NO}…$"
 

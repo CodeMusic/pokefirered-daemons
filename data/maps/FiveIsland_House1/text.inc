@@ -6,11 +6,13 @@ FiveIsland_House1_JPText_HusbandWentOffFishing::
     .string "しんじて　いいのかねえ$"
 
 @  DRAFT (T-310): the Guide's CASE 2, as an islander. The process, never the name of it.
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_House1_Text_HusbandWentOffFishing::
-    .string "I drew this whole island once.\n"
-    .string "Every house and every rock.\p"
-    .string "Nobody has seen it. Something reads\n"
-    .string "over my shoulder while I work.\p"
-    .string "It says the same three words about\n"
-    .string "every page. It sounds just like me.$"
+    .string "{E_TIME_PAST} {E_ME}{E_HAND}{E_EYE} {E_ISLAND}\n"
+    .string "{E_HOME}{E_HOME}{E_HOME} {E_ROCK}{E_ROCK}{E_ROCK}\p"
+    .string "{E_PEOPLE} {E_EYE}{E_NO}\p"
+    .string "{E_ME}{E_HAND}{E_EYE}\n"
+    .string "… {E_ARROW_UP}{E_EYE}\p"
+    .string "{E_MOUTH}{E_MOUTH}{E_MOUTH} {E_AGAIN}{E_AGAIN}\n"
+    .string "{E_MOUTH} {E_ME}$"
 

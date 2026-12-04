@@ -1,16 +1,19 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_LostCave_Room10_Text_SelphyIntro::
-    .string "W-what do you intend to do with\n"
-    .string "me?$"
+    .string "…{E_YOU}…\n"
+    .string "{E_YOU}{E_HAND} {E_ME}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_LostCave_Room10_Text_SelphyDefeat::
-    .string "Oh… I was afraid that you meant to\n"
-    .string "harm me.$"
+    .string "…\p"
+    .string "{E_ME}{E_MIND} {E_YOU}{E_HAND}{E_ME}{E_BREAK}\n"
+    .string "…{E_NO} {E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_LostCave_Room10_Text_MayIAskYouToTakeMeHome::
-    .string "I am so glad that you happened\n"
-    .string "here.\p"
-    .string "I grew rather bored of walking,\n"
-    .string "and I am feeling fatigued.\p"
-    .string "May I ask you to take me home\n"
-    .string "from here?$"
+    .string "{E_SMILE} {E_YOU}{E_ARROW_DOWN}\p"
+    .string "{E_ME}{E_WALK}{E_WALK}{E_WALK}\n"
+    .string "…{E_SLEEP}\p"
+    .string "{E_YOU}{E_ME} {E_HOME}{E_ARROW_RIGHT}\n"
+    .string "?$"
 

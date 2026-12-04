@@ -1,68 +1,82 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_House_Text_PleaseHearMyWish::
-    .string "SELPHY: Oh?\n"
-    .string "Do I know you from somewhere?\p"
-    .string "Oh, but that doesn't matter.\p"
-    .string "I am exquisitely bored.\n"
-    .string "Please, hear my wish.$"
+    .string "SELPHY: ?\n"
+    .string "{E_YOU} {E_TIME_PAST}?\p"
+    .string "…{E_NO}\p"
+    .string "{E_ME} {E_WAIT}{E_WAIT}{E_WAIT}…\p"
+    .string "{E_YOU}{E_EAR} {E_ME}{E_STAR}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_House_Text_WishToSeeMonPlease::
-    .string "I wish to see a DAEMON. A darling\n"
-    .string "{STR_VAR_1}.\p"
-    .string "I want to see one right away.\n"
-    .string "Please, make my wish come true.$"
+    .string "{E_ME}{E_STAR} {E_EYE}{E_DAEMON}\n"
+    .string "{STR_VAR_1}{E_HEART}\p"
+    .string "{E_TIME_NOW}!\p"
+    .string "{E_YOU}{E_HAND} {E_ME}{E_STAR}\n"
+    .string "{E_YES}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_House_Text_OhImTiredOfWaiting::
-    .string "SELPHY: Oh, I'm tired of this.\n"
-    .string "I'm tired of waiting for you.\p"
-    .string "I'll forgive you this time, but\n"
-    .string "please don't fail me next time.$"
+    .string "SELPHY: {E_FROWN}\n"
+    .string "{E_WAIT}{E_WAIT}{E_WAIT} {E_SLEEP}\p"
+    .string "{E_TIME_NOW} {E_GOOD}…\n"
+    .string "{E_TIME_FUTURE} {E_NO}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_House_Text_MonYouCaughtForMeThankYou::
-    .string "SELPHY: Oh, hello, there.\p"
-    .string "Oh, my gracious. That must be the\n"
-    .string "{STR_VAR_1} you bound for me.\p"
-    .string "Giggle… I see a resemblance to\n"
-    .string "you.\p"
-    .string "Thank you so kindly.\p"
-    .string "… … … … … … Is something the\n"
-    .string "matter?\p"
-    .string "You may leave.\p"
-    .string "… … … … … … Oh, fine. I understand\n"
-    .string "now.\p"
-    .string "SEBASTIAN! I need you here this\n"
-    .string "instant!$"
+    .string "SELPHY: {E_HAND}\p"
+    .string "!\n"
+    .string "{STR_VAR_1} {E_YOU}{E_HAND}\l"
+    .string "{E_ME}{E_STAR}{E_YES}\p"
+    .string "{E_SMILE}…\n"
+    .string "{STR_VAR_1} {E_YOU}\l"
+    .string "{E_YOU} {STR_VAR_1}\p"
+    .string "{E_HEART}{E_HAND} {E_BIG}\p"
+    .string "………?\p"
+    .string "{E_YOU}{E_WALK}{E_ARROW_RIGHT}\p"
+    .string "………\n"
+    .string "…{E_MIND}{E_YES}\p"
+    .string "SEBASTIAN!\n"
+    .string "{E_ARROW_DOWN} {E_TIME_NOW}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_House_Text_ButlerYesMyLady::
-    .string "Butler: Yes, my lady.$"
+    .string "Butler: {E_YES} {E_PERSON}{E_GEM}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_House_Text_SelphyGiveTokenOfAppreciation::
-    .string "SELPHY: See to it that this person\n"
-    .string "is given a token of appreciation.$"
+    .string "SELPHY: {E_PERSON}{E_ARROW_DOWN}\n"
+    .string "{E_GIFT}{E_ARROW_RIGHT} {E_HEART}{E_HAND}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_House_Text_ButlerIShallDoAsYouBid::
-    .string "Butler: I shall do as you bid,\n"
-    .string "my lady.$"
+    .string "Butler: {E_YES}\n"
+    .string "{E_ME}{E_HAND} {E_PERSON}{E_GEM}{E_MOUTH}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_House_Text_ButlerPleaseAcceptThisAsHerThanks::
-    .string "Butler: I sincerely thank you for\n"
-    .string "pleasing Lady SELPHY.\p"
-    .string "Please accept this as her thanks…$"
+    .string "Butler: {E_HEART}{E_HAND}\n"
+    .string "{E_YOU} SELPHY{E_SMILE}\p"
+    .string "{E_GIFT}{E_ARROW_RIGHT}{E_YOU}\n"
+    .string "SELPHY {E_HEART}{E_HAND}…$"
 
 FiveIsland_ResortGorgeous_House_Text_ButlerBagAppearsToBeFull::
     .string "Butler: Your POOL appears to be\n"
     .string "unfortunately full.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_House_Text_OhHowDisappointing::
-    .string "Oh…\n"
-    .string "How disappointing.$"
+    .string "…\n"
+    .string "{E_FROWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_House_Text_SelphyWishYouBestOfLuck::
-    .string "SELPHY: I wish you the best of\n"
-    .string "luck.$"
+    .string "SELPHY: {E_STAR} {E_YOU}\n"
+    .string "{E_GOOD}{E_GOOD}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_House_Text_LadySelphySmileHasBrillianceOfSun::
-    .string "Butler: The smile of Lady SELPHY\n"
-    .string "has the brilliance of the sun.\p"
-    .string "Please, I beg you to bring joy\n"
-    .string "to Lady SELPHY.$"
+    .string "Butler: SELPHY{E_SMILE}\n"
+    .string "{E_SUN}!\p"
+    .string "{E_YOU}{E_HAND} {E_HAND}{E_HAND}\n"
+    .string "SELPHY {E_SMILE}{E_AGAIN}$"
 

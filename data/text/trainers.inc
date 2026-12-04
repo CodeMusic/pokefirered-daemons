@@ -802,58 +802,69 @@ ThreeIsland_BondBridge_Text_JoyRematchIntro::
 ThreeIsland_BondBridge_Text_MegRematchIntro::
 	.string "MEG: {E_TIME_NOW} {E_YOU}{E_WIN}{E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_WaterLabyrinth_Text_AlizeRematchIntro::
-	.string "Oh, hello!\p"
-	.string "Are you raising your DAEMON in a\n"
-	.string "good environment?$"
+	.string "{E_HAND}!\p"
+	.string "{E_YOU}{E_DAEMON} {E_HOME}{E_GOOD}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_DaisyRematchIntro::
-	.string "With these hands, I will create\n"
-	.string "my victory today.$"
+	.string "{E_HAND}{E_HAND} {E_WIN}\n"
+	.string "{E_TIME_NOW}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_CelinaRematchIntro::
-	.string "Must I repeat myself?\n"
-	.string "I'm trying to paint.\l"
-	.string "Please keep out of my sight!$"
+	.string "{E_MOUTH}{E_AGAIN}?\n"
+	.string "{E_ME}{E_HAND}{E_EYE}…\l"
+	.string "{E_ME}{E_EYE} {E_YOU}{E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_RaynaRematchIntro::
-	.string "I haven't made any progress…\n"
-	.string "I still can't get the right angle…$"
+	.string "{E_ME}{E_HAND}{E_EYE} {E_ARROW_RIGHT}{E_NO}…\n"
+	.string "{E_EYE}{E_GOOD} {E_TIME_NOW}{E_NO}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_JackiRematchIntro::
-	.string "Oh, you will give me another\n"
-	.string "opportunity to match wits with you?$"
+	.string "{E_YOU} {E_FIGHT}{E_AGAIN}?\n"
+	.string "{E_MIND}{E_MIND} {E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_GillianRematchIntro::
-	.string "They're almost finished making the\n"
-	.string "pool for my DAEMONS.\p"
-	.string "You must drop in for a visit.$"
+	.string "{E_DAEMON}{E_WATER}{E_HOME}\n"
+	.string "{E_TIME_NOW} {E_YES}…\p"
+	.string "{E_YOU}{E_WALK} {E_ARROW_DOWN}\n"
+	.string "{E_TIME_FUTURE}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_DestinRematchIntro::
-	.string "I'm a good runner.\n"
-	.string "I've gotten even faster!$"
+	.string "{E_ME}{E_WALK}{E_WALK}{E_WALK}\n"
+	.string "{E_TIME_NOW} {E_WIND}{E_WIND}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_TobyRematchIntro::
-	.string "I say, friend!\n"
-	.string "Let us enjoy our time together!$"
+	.string "{E_TOGETHER}{E_PERSON}!\n"
+	.string "{E_TIME_NOW} {E_TOGETHER}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_MiloRematchIntro::
-	.string "I'm the eldest of the BIRD\n"
-	.string "BROTHERS. Remember me?\p"
-	.string "That's right, I'm the one who loves\n"
-	.string "birds for their beaks!$"
+	.string "{E_ME} {E_BIG}\n"
+	.string "{E_BIRD}{E_FAMILY} {E_MIND}?\p"
+	.string "{E_YES}!\n"
+	.string "{E_BIRD}{E_MOUTH} {E_HEART}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_ChazRematchIntro::
-	.string "I'm the middle kid of the BIRD\n"
-	.string "BROTHERS.\p"
-	.string "I'm the one that loves wings.\n"
-	.string "Let's battle again!$"
+	.string "{E_ME} {E_BIG}…{E_CHILD}\n"
+	.string "{E_BIRD}{E_FAMILY}\p"
+	.string "{E_BIRD}{E_ARROW_UP} {E_HEART}\n"
+	.string "{E_FIGHT}{E_AGAIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_HaroldRematchIntro::
-	.string "I'm the youngest of the BIRD\n"
-	.string "BROTHERS.\p"
-	.string "I love birds for their down.\n"
-	.string "I didn't think I'd see you again!$"
+	.string "{E_ME} {E_CHILD}\n"
+	.string "{E_BIRD}{E_FAMILY}\p"
+	.string "{E_BIRD}{E_SLEEP} {E_HEART}\n"
+	.string "{E_YOU} {E_AGAIN}{E_SMILE}$"
 
 SixIsland_OutcastIsland_Text_TylorRematchIntro::
 	.string "I'm still having no luck at all.\n"

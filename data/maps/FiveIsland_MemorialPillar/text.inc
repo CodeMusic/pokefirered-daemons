@@ -1,52 +1,66 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_MiloIntro::
-    .string "I'm the eldest of the BIRD\n"
-    .string "BROTHERS.\p"
-    .string "The best thing about birds…\n"
-    .string "It has to be the beak.$"
+    .string "{E_ME} {E_BIG}\n"
+    .string "{E_BIRD}{E_FAMILY} {E_PERSON}{E_PERSON}{E_PERSON}\p"
+    .string "{E_BIRD} {E_GOOD}{E_GOOD}?\n"
+    .string "{E_BIRD}{E_MOUTH}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_MiloDefeat::
-    .string "Oh, so sharp!$"
+    .string "{E_BIRD}{E_MOUTH} {E_BREAK}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_MiloPostBattle::
-    .string "You can fly to FOUR ISLAND from\n"
-    .string "here.$"
+    .string "{E_ARROW_DOWN} {E_BIRD}{E_ARROW_RIGHT}\n"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND}{E_ISLAND}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_ChazIntro::
-    .string "I'm the middle kid of the BIRD\n"
-    .string "BROTHERS.\p"
-    .string "The best thing about birds…\n"
-    .string "It has to be the wings.$"
+    .string "{E_ME} {E_BIG}…{E_CHILD}\n"
+    .string "{E_BIRD}{E_FAMILY} {E_PERSON}{E_PERSON}{E_PERSON}\p"
+    .string "{E_BIRD} {E_GOOD}{E_GOOD}?\n"
+    .string "{E_BIRD}{E_ARROW_UP}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_ChazDefeat::
-    .string "Flap, flap!$"
+    .string "{E_BIRD}{E_ARROW_UP} {E_BIRD}{E_ARROW_UP}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_ChazPostBattle::
-    .string "There was a really somber guy\n"
-    .string "over that way.$"
+    .string "{E_PERSON} {E_TEAR}{E_FROWN}\n"
+    .string "{E_ARROW_RIGHT}{E_ARROW_RIGHT}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_HaroldIntro::
-    .string "I'm the youngest of the BIRD\n"
-    .string "BROTHERS.\p"
-    .string "The best thing about birds…\n"
-    .string "It has to be the down.$"
+    .string "{E_ME} {E_CHILD}\n"
+    .string "{E_BIRD}{E_FAMILY} {E_PERSON}{E_PERSON}{E_PERSON}\p"
+    .string "{E_BIRD} {E_GOOD}{E_GOOD}?\n"
+    .string "{E_BIRD}{E_SLEEP}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_HaroldDefeat::
-    .string "Down is so comfy…\n"
-    .string "It makes me drowsy…$"
+    .string "{E_BIRD}{E_SLEEP} {E_SMILE}…\n"
+    .string "{E_ME}{E_SLEEP}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_HaroldPostBattle::
-    .string "It fills me with happiness when\n"
-    .string "bird DAEMON beg playfully…$"
+    .string "{E_BIRD}{E_DAEMON} {E_HAND}{E_HAND}\n"
+    .string "{E_ME}{E_HEART} {E_SMILE}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_ScrubScrub::
-    .string "Scrub, scrub…$"
+    .string "{E_HAND}{E_WATER} {E_HAND}{E_WATER}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_YourMonsLookHealthy::
-    .string "Hello… Your DAEMON look healthy…$"
+    .string "{E_HAND}…\n"
+    .string "{E_YOU}{E_DAEMON} {E_STRONG}{E_GOOD}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_ThisIsWhereIBuriedMyOnix::
-    .string "This is where I buried my\n"
-    .string "BACKBONE… It was named TECTONIX…$"
+    .string "{E_ARROW_DOWN} {E_ME}{E_DAEMON}\n"
+    .string "{E_ROCK}{E_ROCK}{E_ROCK} {E_SLEEP}\p"
+    .string "TECTONIX…$"
 
 FiveIsland_MemorialPillar_Text_HereLiesTectonixLemonadeOffering::
     .string "“Here lies TECTONIX” is engraved\n"
@@ -62,32 +76,36 @@ FiveIsland_MemorialPillar_Text_PlacedCanOfLemonade::
     .string "{PLAYER} placed a can of LEMONADE\n"
     .string "in front of the grave.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_ThankYouPleaseTakeThis::
-    .string "Th-thank you…\p"
-    .string "That was my TECTONIX's favorite\n"
-    .string "drink…\p"
-    .string "I don't even know you, but your\n"
-    .string "act of kindness…\p"
-    .string "It's uplifted me a little.\p"
-    .string "Can you please take this as my\n"
-    .string "thanks?$"
+    .string "{E_HEART}…{E_HAND}…\p"
+    .string "TECTONIX {E_WATER}{E_HEART}\n"
+    .string "…{E_TEAR}\p"
+    .string "{E_YOU} {E_ME}{E_MIND}{E_NO}\n"
+    .string "{E_YOU}{E_HAND} {E_HEART}\p"
+    .string "{E_ME}{E_HEART} {E_ARROW_UP}…\p"
+    .string "{E_GIFT}{E_ARROW_RIGHT}{E_YOU}\n"
+    .string "{E_HEART}{E_HAND}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_BeGoodToYourMonsToo::
-    .string "Please be good to your DAEMON,\n"
-    .string "too.$"
+    .string "{E_YOU}{E_DAEMON} {E_HEART}\n"
+    .string "{E_TIME_FUTURE}{E_TIME_FUTURE}$"
 
 FiveIsland_MemorialPillar_Text_DontHaveRoomForIt::
     .string "If you don't have room for it,\n"
     .string "I'll hold it for you till next time.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_StillHaveThingAsMyThanks::
-    .string "Oh, it's you from that time…\p"
-    .string "I still have that thing I wanted\n"
-    .string "you to have as my thanks.$"
+    .string "…{E_YOU} {E_TIME_PAST}\p"
+    .string "{E_GIFT}{E_ARROW_DOWN} {E_WAIT}\n"
+    .string "{E_GIFT}{E_ARROW_RIGHT}{E_YOU}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_MemorialPillar_Text_ScrubScrubTectonix::
-    .string "Scrub, scrub…\p"
-    .string "… … …\n"
+    .string "{E_HAND}{E_WATER} {E_HAND}{E_WATER}…\p"
+    .string "………\n"
     .string "TECTONIX…$"
 
 FiveIsland_MemorialPillar_Text_HereLiesTectonix::

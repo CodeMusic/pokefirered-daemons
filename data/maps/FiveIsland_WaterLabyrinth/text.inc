@@ -1,20 +1,21 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_WaterLabyrinth_Text_LetMeTakeLookAtMons::
-    .string "You travel all over the place,\n"
-    .string "don't you?\p"
-    .string "You're not driving your DAEMON too\n"
-    .string "harshly, are you?\p"
-    .string "Let me take a look. … … … … … …$"
+    .string "{E_YOU}{E_WALK} {E_ISLAND}{E_ISLAND}{E_ISLAND}?\p"
+    .string "{E_YOU}{E_DAEMON} {E_BREAK}{E_NO}?\p"
+    .string "{E_ME}{E_EYE} {E_YOU}{E_DAEMON}\n"
+    .string "………………$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_WaterLabyrinth_Text_HmmISeeIsee::
-    .string "Ah, hmm…\n"
-    .string "I see, I see…$"
+    .string "…\n"
+    .string "{E_EYE}{E_YES} {E_EYE}{E_YES}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_WaterLabyrinth_Text_TreatMonRightHaveThis::
-    .string "Oh, impressive. You treat your\n"
-    .string "DAEMON right.\p"
-    .string "I think you can be entrusted with\n"
-    .string "this.\p"
-    .string "Please, I'd like you to have this.$"
+    .string "…!\n"
+    .string "{E_YOU}{E_HEART} {E_DAEMON}{E_GOOD}\p"
+    .string "{E_ME}{E_MIND} {E_YOU}{E_YES}\p"
+    .string "{E_GIFT}{E_ARROW_RIGHT}{E_YOU} {E_SMILE}$"
 
 FiveIsland_WaterLabyrinth_Text_ReceivedEggFromMan::
     .string "{PLAYER} received an EGG\n"
@@ -32,28 +33,33 @@ FiveIsland_WaterLabyrinth_Text_YouveComeBackForTheEgg::
     .string "タマゴを　もらいに\l"
     .string "きて　くれたんだね$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_WaterLabyrinth_Text_GladIMetSomeoneLikeYou::
-    .string "I received that EGG while I was\n"
-    .string "traveling.\p"
-    .string "I'm glad I met someone like you.$"
+    .string "{E_EGG} {E_TIME_PAST}\n"
+    .string "{E_ME}{E_WALK} {E_HAND}{E_EGG}\p"
+    .string "{E_YOU}{E_ARROW_DOWN} {E_ME}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_WaterLabyrinth_Text_CuteMonRemindsMeOfDaisy::
-	.string "Oh, hello. That's a cute\n"
-	.string "{STR_VAR_2}.\p"
-	.string "I met a girl once, sitting with\n"
-	.string "DAEMON on a riverbank.\p"
-	.string "She wasn't grooming them. She was\n"
-	.string "just watching. It took an hour.\p"
-	.string "I think her name was VERA.$"
+	.string "{E_HAND} {STR_VAR_2}{E_SMILE}\p"
+	.string "{E_TIME_PAST} {E_CHILD}{E_DAEMON}\n"
+	.string "{E_WATER}{E_ARROW_RIGHT} {E_ARROW_DOWN}\p"
+	.string "{E_CHILD}{E_HAND}{E_NO}\n"
+	.string "{E_CHILD}{E_EYE}…\p"
+	.string "{E_WAIT}{E_WAIT}{E_WAIT}\p"
+	.string "VERA?…{E_MIND}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_WaterLabyrinth_Text_AlizeIntro::
-    .string "This is an excellent environment for\n"
-    .string "raising DAEMONS.$"
+    .string "{E_ARROW_DOWN} {E_WATER}{E_SUN}{E_TREE}\n"
+    .string "{E_DAEMON} {E_BIG}{E_GOOD}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_WaterLabyrinth_Text_AlizeDefeat::
-    .string "Your DAEMONS are growing up\n"
-    .string "admirably well!$"
+    .string "{E_YOU}{E_DAEMON} {E_BIG}{E_BIG}\n"
+    .string "{E_GOOD}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_WaterLabyrinth_Text_AlizePostBattle::
-    .string "You know, I think you have the\n"
-    .string "talent to be a good BREEDER.$"
+    .string "{E_ME}{E_MIND} {E_YOU}\n"
+    .string "{E_DAEMON}{E_EGG} {E_GOOD} {E_TIME_FUTURE}$"

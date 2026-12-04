@@ -1,117 +1,157 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_DaisyIntro::
-    .string "With these hands, I will create\n"
-    .string "my victory!$"
+    .string "{E_HAND}{E_HAND} {E_WIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_DaisyDefeat::
-    .string "The shame of this…\n"
-    .string "I'm red-faced…$"
+    .string "{E_LOSE}…\n"
+    .string "{E_FROWN}{E_HOT}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_DaisyPostBattle::
-    .string "Uh-oh, my paint tubes have\n"
-    .string "scattered everywhere!$"
+    .string "!\n"
+    .string "{E_ME}{E_HAND}{E_EYE} {E_BREAK}\l"
+    .string "{E_ARROW_LEFT}{E_ARROW_UP}{E_ARROW_RIGHT}{E_ARROW_DOWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_CelinaIntro::
-    .string "Excuse me!\n"
-    .string "I'm trying to paint.\l"
-    .string "Please keep out of my sight!$"
+    .string "!\n"
+    .string "{E_ME}{E_HAND}{E_EYE}…\l"
+    .string "{E_ME}{E_EYE} {E_YOU}{E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_CelinaDefeat::
-    .string "This loss…\n"
-    .string "I feel like I'm whiting out…$"
+    .string "{E_LOSE}…\n"
+    .string "{E_ME} {E_SLEEP}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_CelinaPostBattle::
     .string "GILLIAN?\n"
-    .string "Please tilt your head slightly…\l"
-    .string "There! That's the look I want!$"
+    .string "{E_MIND}{E_ARROW_LEFT}…\p"
+    .string "!\n"
+    .string "{E_EYE}{E_GOOD} {E_YES}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_RaynaIntro::
-    .string "Hmm…\n"
-    .string "The angle, it is not quite there…$"
+    .string "…\n"
+    .string "{E_EYE}{E_ARROW_LEFT} {E_EYE}{E_ARROW_RIGHT}\l"
+    .string "{E_GOOD}{E_NO}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_RaynaDefeat::
-    .string "Oh…\n"
-    .string "My feelings, they are blue…$"
+    .string "…\n"
+    .string "{E_ME}{E_HEART} {E_TEAR}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_RaynaPostBattle::
-    .string "The sky and the sea…\n"
-    .string "They are so fickle.\p"
-    .string "Their changing expressions make\n"
-    .string "them difficult to capture.$"
+    .string "{E_SUN} {E_SEA}…\p"
+    .string "{E_SUN}{E_SMILE} {E_SUN}{E_FROWN}\n"
+    .string "{E_SEA}{E_SMILE} {E_SEA}{E_FROWN}\l"
+    .string "{E_AGAIN}{E_AGAIN}\p"
+    .string "{E_ME}{E_HAND}{E_EYE}\n"
+    .string "…{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_JackiIntro::
-    .string "I am visiting my friend's retreat,\n"
-    .string "if you must know.$"
+    .string "{E_ME} {E_ARROW_DOWN}\n"
+    .string "{E_TOGETHER}{E_PERSON} {E_HOME}\p"
+    .string "…?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_JackiDefeat::
-    .string "Oh, my, so strong.$"
+    .string "…\n"
+    .string "{E_YOU}{E_STRONG}{E_BIG}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_JackiPostBattle::
-    .string "I find it pleasurable to leisurely\n"
-    .string "battle in the gentle sea breeze.$"
+    .string "{E_SEA}{E_WIND} {E_SMILE}\n"
+    .string "{E_FIGHT} {E_SMILE}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_GillianIntro::
-    .string "I'm thinking of having a pool made\n"
-    .string "specially for DAEMON.$"
+    .string "{E_ME}{E_MIND} {E_DAEMON}\n"
+    .string "{E_WATER}{E_HOME}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_GillianDefeat::
-    .string "Oh, my goodness gracious!$"
+    .string "!!\n"
+    .string "{E_EYE}{E_BIG}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_GillianPostBattle::
-    .string "A pool would be nice, but I must\n"
-    .string "say, a sun-room may be sublime.$"
+    .string "{E_DAEMON}{E_WATER}{E_HOME} {E_GOOD}\n"
+    .string "{E_DAEMON}{E_SUN}{E_HOME} {E_GOOD}{E_GOOD}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_DestinIntro::
-    .string "I'm a good runner.\n"
-    .string "I'm really fast!$"
+    .string "{E_ME}{E_WALK}{E_WALK}{E_WALK}\n"
+    .string "{E_WIND}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_DestinDefeat::
-    .string "Oops!\n"
-    .string "I rushed things!$"
+    .string "!\n"
+    .string "{E_ME}{E_WALK}{E_WALK} {E_BREAK}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_DestinPostBattle::
-    .string "When I run with the wind, it feels\n"
-    .string "like I could fly!$"
+    .string "{E_ME}{E_WALK}{E_WALK} {E_WIND}{E_TOGETHER}\n"
+    .string "{E_ME}{E_BIRD}?!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_TobyIntro::
-    .string "I say, this marine life here at\n"
-    .string "this resort agrees with me.$"
+    .string "…\n"
+    .string "{E_SEA}{E_ARROW_DOWN} {E_FISH}{E_FISH}\l"
+    .string "{E_ME} {E_SMILE}{E_GOOD}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_TobyDefeat::
-    .string "That's a shocker!\n"
-    .string "You must be joking.$"
+    .string "!!\n"
+    .string "{E_YOU}{E_GAME}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_TobyPostBattle::
-    .string "Getting so serious over this…\n"
-    .string "How nonsensical.$"
+    .string "{E_FIGHT} {E_FROWN}{E_FROWN}…\n"
+    .string "{E_MIND}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_SelphyThanksYouMayGoNow::
-    .string "SELPHY: Thank you.\p"
-    .string "You may go now.$"
+    .string "SELPHY: {E_HEART}{E_HAND}\p"
+    .string "{E_YOU}{E_WALK}{E_ARROW_RIGHT}$"
 
 FiveIsland_ResortGorgeous_Text_SelphysHouse::
     .string "SELPHY'S HOUSE$"
 
 
 @  T-439, DRAFT: the ERMINE. His ask and its answers are not in the plan's lines (it named only the job).
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_ErmineSea::
-    .string "I paid them to paint the sea.\n"
-    .string "They keep painting it the\l"
-    .string "colour it IS. I said BLUE.$"
+    .string "{E_ME}{E_GEM}{E_ARROW_RIGHT}\n"
+    .string "{E_PEOPLE}{E_HAND}{E_EYE} {E_SEA}\p"
+    .string "{E_SEA} {E_SEA} {E_SEA}\n"
+    .string "{E_ME}{E_MOUTH} {E_NO}!{E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_ErmineThisSeason::
-    .string "This season: {STR_VAR_1} DAEMONS.\n"
-    .string "Show me one. I'll pay.$"
+    .string "{E_TIME_NOW} {STR_VAR_1}\n"
+    .string "{E_YOU}{E_HAND} {E_ME}{E_EYE}\l"
+    .string "{E_ME}{E_GEM}{E_ARROW_RIGHT}{E_YOU}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_ErmineThatOne::
-    .string "Ooh. That one. Here, for looking.$"
+    .string "!\n"
+    .string "{E_ARROW_DOWN} {E_YES}\p"
+    .string "{E_GEM}{E_ARROW_RIGHT}{E_YOU}\n"
+    .string "{E_EYE} {E_HEART}{E_HAND}$"
 
 FiveIsland_ResortGorgeous_Text_ErminePaid::
     .string "{PLAYER} was paid ¥1000.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_ErmineNone::
-    .string "None of yours is {STR_VAR_1}.\n"
-    .string "Come back with one.$"
+    .string "{E_YOU}{E_DAEMON} {STR_VAR_1}{E_NO}\n"
+    .string "{E_TIME_FUTURE} {E_AGAIN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech5.json)
 FiveIsland_ResortGorgeous_Text_ErmineNextSeason::
-    .string "Come back next season.\n"
-    .string "I'll want something else.$"
+    .string "{E_TIME_FUTURE} {E_AGAIN}\n"
+    .string "{E_ME}{E_HEART}?…$"
