@@ -47,7 +47,7 @@ DayCare_Text_SeeWifeIfYouWantToPickUpMon::
 @ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_YourMonsAreDoingFine::
 	.string "! {E_YOU}{E_SMILE}\n"
-	.string "{STR_VAR_1}{STR_VAR_2} {E_GOOD}$"
+	.string "{STR_VAR_1} {STR_VAR_2} {E_GOOD}$"
 
 @ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_IWillKeepDoYouWantIt::
