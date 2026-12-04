@@ -1,28 +1,32 @@
 @ Same as Hoenn's day-care text, used by the Four Island Day-Care. Unused text translated in Emerald
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_ImDaycareManSpeakToMyWife::
-	.string "I'm the DAY-CARE MAN.\p"
-	.string "I help take care of the precious\n"
-	.string "DAEMON of USERS.\p"
-	.string "If you'd like me to raise your\n"
-	.string "DAEMONS, have a word with my wife.$"
+	.string "{E_ME} {E_DAEMON}{E_HOME}{E_PERSON}\p"
+	.string "{E_ME}{E_HAND} {E_PEOPLE}{E_DAEMON}\n"
+	.string "{E_HEART}\p"
+	.string "{E_YOU}{E_DAEMON}{E_ARROW_UP}?\n"
+	.string "{E_ME}{E_HEART}{E_PERSON} {E_MOUTH}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_DoYouWantEgg::
-	.string "Ah, it's you!\p"
-	.string "We were raising your DAEMON, and\n"
-	.string "my goodness, were we surprised!\p"
-	.string "Your DAEMON had an EGG!\p"
-	.string "We don't know how it got there, but\n"
-	.string "your DAEMON had it.\p"
-	.string "You do want it, yes?$"
+	.string "! {E_YOU}{E_SMILE}\p"
+	.string "{E_ME}{E_ME} {E_YOU}{E_DAEMON}{E_ARROW_UP}\n"
+	.string "!!\p"
+	.string "{E_YOU}{E_DAEMON} {E_EGG}!\p"
+	.string "{E_EGG} {E_ME}{E_MIND}{E_NO}…\n"
+	.string "{E_YOU}{E_DAEMON}{E_EGG}{E_YES}\p"
+	.string "{E_EGG}{E_ARROW_RIGHT}{E_YOU} {E_YES}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_YourMonIsDoingFine::
-	.string "Ah, it's you! Good to see you.\n"
-	.string "Your {STR_VAR_1}'s doing fine.$"
+	.string "! {E_YOU}{E_SMILE}\n"
+	.string "{STR_VAR_1} {E_GOOD}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_IllKeepIt::
-	.string "Well then, I'll keep it.\n"
-	.string "Thanks!$"
+	.string "{E_GOOD} {E_EGG}{E_ARROW_LEFT}{E_ME}\n"
+	.string "{E_HEART}{E_HAND}!$"
 
 DayCare_Text_YouHaveNoRoomForIt::
 	.string "You have no room for it…\n"
@@ -32,66 +36,75 @@ DayCare_Text_ReceivedEgg::
 	.string "{PLAYER} received the EGG from\n"
 	.string "the DAY-CARE MAN.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_TakeGoodCareOfIt::
-	.string "Take good care of it.$"
+	.string "{E_EGG} {E_HEART}{E_HAND}$"
 
 DayCare_Text_SeeWifeIfYouWantToPickUpMon::
 	.string "ポケモンを　ひきとりたい　ときは\n"
 	.string "ばさんに　いって　おくれ$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_YourMonsAreDoingFine::
-	.string "Ah, it's you! Your {STR_VAR_1} and\n"
-	.string "{STR_VAR_2} are doing fine.$"
+	.string "! {E_YOU}{E_SMILE}\n"
+	.string "{STR_VAR_1}{STR_VAR_2} {E_GOOD}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_IWillKeepDoYouWantIt::
-	.string "I really will keep it.\n"
-	.string "You do want this, yes?$"
+	.string "{E_EGG}{E_ARROW_LEFT}{E_ME}?\n"
+	.string "{E_EGG}{E_ARROW_RIGHT}{E_YOU}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_WouldYouLikeUsToRaiseMon::
-	.string "I'm the DAY-CARE LADY.\p"
-	.string "We can raise DAEMONS for you.\p"
-	.string "Would you like us to raise one?$"
+	.string "{E_ME} {E_DAEMON}{E_HOME}{E_PERSON}\p"
+	.string "{E_ME}{E_ME} {E_DAEMON}{E_ARROW_UP}\n"
+	.string "{E_YES}\p"
+	.string "{E_YOU}{E_DAEMON} {E_ME}{E_ME}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_WhichMonShouldWeRaise::
-	.string "Which DAEMON should we raise for\n"
-	.string "you?$"
+	.string "{E_DAEMON}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_WellRaiseYourMon::
-	.string "Fine, we'll raise your {STR_VAR_1}\n"
-	.string "for a while.\p"
-	.string "Come back for it later.$"
+	.string "{E_GOOD} {STR_VAR_1}{E_ARROW_UP}\n"
+	.string "{E_WAIT}\p"
+	.string "{E_TIME_FUTURE} {E_YOU}{E_ARROW_LEFT}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_WeCanRaiseOneMore::
-	.string "We can raise two of your DAEMONS.\p"
-	.string "Would you like us to raise one\n"
-	.string "more DAEMONS for you?$"
+	.string "{E_DAEMON}{E_DAEMON} {E_YES}\p"
+	.string "{E_DAEMON}{E_AGAIN}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_HusbandWasLookingForYou::
-	.string "My husband was looking for you.$"
+	.string "{E_ME}{E_HEART}{E_PERSON} {E_YOU}{E_SEARCH}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_FineThenComeAgain::
-	.string "Oh, fine, then.\n"
-	.string "Come again.$"
+	.string "{E_GOOD}…\n"
+	.string "{E_HAND} {E_AGAIN}$"
 
 DayCare_Text_NotEnoughMoney::
 	.string "You don't have enough money…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_TakeOtherOneBackToo::
-	.string "Will you take back the other one,\n"
-	.string "too?$"
+	.string "{E_DAEMON}{E_AGAIN} {E_ARROW_RIGHT}{E_YOU}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_ComeAgain::
-	.string "Fine.\n"
-	.string "Come again.$"
+	.string "{E_GOOD}\n"
+	.string "{E_HAND} {E_AGAIN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_GoodToSeeYou::
-	.string "Ah, it's you! Good to see you.\p"
-	.string "Your DAEMON can only be doing\n"
-	.string "good!$"
+	.string "! {E_YOU}{E_SMILE}\p"
+	.string "{E_YOU}{E_DAEMON} {E_GOOD}{E_GOOD}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_YourMonHasGrownXLevels::
-	.string "By level, your {STR_VAR_1} has\n"
-	.string "grown by {STR_VAR_2}.$"
+	.string "{STR_VAR_1} {E_ARROW_UP}{STR_VAR_2}$"
 
 DayCare_Text_YourPartyIsFull::
 	.string "Your DAEMON party is full. Make\n"
@@ -104,25 +117,29 @@ DayCare_Text_ItWillCostX::
 	.string "If you want your {STR_VAR_1} back,\n"
 	.string "it will cost ¥{STR_VAR_2}.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_HeresYourMon::
-	.string "Perfect! Here's your DAEMON.$"
+	.string "{E_GOOD}!\n"
+	.string "{E_DAEMON}{E_ARROW_RIGHT}{E_YOU}$"
 
 DayCare_Text_TookBackMon::
 	.string "{PLAYER} took back {STR_VAR_1} from\n"
 	.string "the DAY-CARE LADY.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_YouHaveJustOneMon::
-	.string "Oh? But you have just one\n"
-	.string "DAEMONS.\p"
-	.string "Come back another time.$"
+	.string "? {E_YOU} {E_DAEMON}…\p"
+	.string "{E_TIME_FUTURE} {E_AGAIN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_TakeYourMonBack::
-	.string "Will you take your DAEMON back?$"
+	.string "{E_DAEMON}{E_ARROW_RIGHT}{E_YOU}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 DayCare_Text_WhatWillYouBattleWith::
-	.string "If you leave me that DAEMON, what\n"
-	.string "will you battle with?\p"
-	.string "Come back another time.$"
+	.string "{E_DAEMON}{E_ARROW_LEFT}{E_ME}\n"
+	.string "{E_YOU}{E_FIGHT} {E_DAEMON}{E_NO}?\p"
+	.string "{E_TIME_FUTURE} {E_AGAIN}$"
 
 DayCare_Text_Huh::
 	.string "Huh?$"

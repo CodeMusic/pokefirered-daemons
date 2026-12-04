@@ -20,7 +20,8 @@ JPText_BodySlamWhichMon::
 JPText_BodySlamTaught::
     .string "ぼよよーん！$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 FourIsland_House1_Text_YoureAwfullyHeavy::
-    .string "There! Boing!\n"
-    .string "You're awfully heavy!$"
+    .string "! {E_ARROW_UP}{E_ARROW_DOWN}\n"
+    .string "{E_YOU} {E_BIG}{E_BIG}!$"
 

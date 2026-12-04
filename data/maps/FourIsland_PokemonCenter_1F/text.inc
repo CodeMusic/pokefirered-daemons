@@ -1,44 +1,48 @@
 @ The 5 texts below are supposed to be in FourIsland_House1
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 Text_BodySlamTeach::
-    .string "Ready? Boing!\p"
-    .string "We're having a BLOCK WRITE match\n"
-    .string "to see who wimps out first.\p"
-    .string "If you were to join us, you'd be\n"
-    .string "squashed like a bug, though…\p"
-    .string "How about I teach BLOCK WRITE to\n"
-    .string "a DAEMON of yours instead?$"
+    .string "? {E_ARROW_UP}{E_ARROW_DOWN}!\p"
+    .string "{E_ME}{E_PERSON} {E_BIG}{E_ARROW_DOWN}{E_FIGHT}\n"
+    .string "{E_LOSE}?\p"
+    .string "{E_YOU}{E_ARROW_RIGHT} {E_YOU}{E_BREAK}…\p"
+    .string "{E_ME} {E_BIG}{E_ARROW_DOWN}{E_FIGHT}\n"
+    .string "{E_ARROW_RIGHT} {E_YOU}{E_DAEMON}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 Text_BodySlamDeclined::
-    .string "Come again!\n"
-    .string "Boing!$"
+    .string "{E_HAND} {E_AGAIN}\n"
+    .string "{E_ARROW_UP}{E_ARROW_DOWN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 Text_BodySlamWhichMon::
-    .string "Which DAEMON wants to learn how to\n"
-    .string "BLOCK WRITE?$"
+    .string "{E_DAEMON}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 Text_BodySlamTaught::
-    .string "Boioing!$"
+    .string "{E_ARROW_UP}{E_ARROW_DOWN}{E_ARROW_UP}!$"
 
 FourIsland_House1_Text_FatMan::
     .string "それ　ぼよーん！\n"
     .string "おまえ　おもいなあー！$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 FourIsland_PokemonCenter_1F_Text_RareIceMonsInCave::
-    .string "There's a rare kind of FROZEN\n"
-    .string "DAEMON that lives in the cave.\p"
-    .string "We get a lot of visitors hoping to\n"
-    .string "see that DAEMON.$"
+    .string "{E_CAVE} {E_DAEMON}{E_ICE}{E_STAR}\p"
+    .string "{E_PEOPLE}{E_PEOPLE}{E_BOAT}{E_ARROW_DOWN}\n"
+    .string "{E_DAEMON}{E_EYE}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 FourIsland_PokemonCenter_1F_Text_DayCarePeopleFoundEggBefore::
-    .string "Oh? A DAEMON EGG? …I have no\n"
-    .string "idea.\p"
-    .string "…Oh, wait. The DAY-CARE people in\n"
-    .string "town were saying something.\p"
-    .string "They said that they'd found EGGS\n"
-    .string "before on their property.$"
+    .string "? {E_EGG}?\n"
+    .string "…{E_ME}{E_MIND}{E_NO}\p"
+    .string "…!\n"
+    .string "{E_DAEMON}{E_HOME}{E_PEOPLE} {E_MOUTH}\p"
+    .string "{E_TIME_PAST} {E_EGG}{E_EGG}\n"
+    .string "{E_DAEMON}{E_HOME}{E_SEARCH}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech4.json)
 FourIsland_PokemonCenter_1F_Text_NewPokemonJournalHasntArrived::
-    .string "What's this?\p"
-    .string "The new DAEMON JOURNAL hasn't\n"
-    .string "arrived on this island?$"
+    .string "?\p"
+    .string "{E_BOOK}{E_DAEMON}{E_TIME_NOW}\n"
+    .string "{E_ISLAND}{E_ARROW_DOWN}{E_NO}?$"
 
