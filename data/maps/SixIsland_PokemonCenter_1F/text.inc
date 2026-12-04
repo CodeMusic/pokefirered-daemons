@@ -1,17 +1,19 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PokemonCenter_1F_Text_SomethingHiddenOnThisIsland::
-    .string "For ten years, I've searched for\n"
-    .string "RUINS.\p"
-    .string "No, make that twenty years.\p"
-    .string "I get this feeling that there's\n"
-    .string "something hidden on this island.$"
+    .string "{E_TIME_PAST} {E_ME}{E_SEARCH}\n"
+    .string "{E_HOME}{E_BREAK}\p"
+    .string "{E_TIME_PAST}…{E_NO}\n"
+    .string "{E_TIME_PAST}{E_TIME_PAST}\p"
+    .string "{E_ISLAND}{E_ARROW_DOWN}\n"
+    .string "{E_EYE}{E_NO} {E_ARROW_DOWN}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PokemonCenter_1F_Text_SomeMonsEvolveByTradingWithHeldItem::
-    .string "You know of DAEMON that evolve\n"
-    .string "only upon trading, yes?\p"
-    .string "But did you know that there are\n"
-    .string "still others?\p"
-    .string "Some DAEMONS evolve only when\n"
-    .string "traded while holding specific items.$"
+    .string "{E_DAEMON}{E_LINK}{E_DAEMON} {E_BIG}\n"
+    .string "{E_YOU}{E_EYE}?\p"
+    .string "…{E_MANY}?\p"
+    .string "{E_DAEMON}{E_HAND}{E_GIFT}\n"
+    .string "{E_LINK} {E_BIG}!$"
 
 SixIsland_PokemonCenter_1F_Text_RivalImpossibleToGetAllMonsAroundHere::
     .string "{RIVAL}: {PLAYER}. How full is your\n"

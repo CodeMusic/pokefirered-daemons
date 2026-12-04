@@ -866,82 +866,99 @@ FiveIsland_MemorialPillar_Text_HaroldRematchIntro::
 	.string "{E_BIRD}{E_SLEEP} {E_HEART}\n"
 	.string "{E_YOU} {E_AGAIN}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_TylorRematchIntro::
-	.string "I'm still having no luck at all.\n"
-	.string "A battle'd be a change of pace!$"
+	.string "{E_ME} {E_STAR}{E_NO}{E_AGAIN}\n"
+	.string "{E_FIGHT} {E_SMILE}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_MymoRematchIntro::
-	.string "Gasp… Gasp…\p"
-	.string "I swam here from SIX ISLAND's port\n"
-	.string "in one go again.$"
+	.string "{E_MOUTH}…{E_MOUTH}…\p"
+	.string "{E_ISLAND}{E_ISLAND}{E_ISLAND}\n"
+	.string "{E_ISLAND}{E_ISLAND}{E_ISLAND}{E_BOAT}\p"
+	.string "{E_ME}{E_SWIM} {E_AGAIN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_NicoleRematchIntro::
-	.string "You always come along while I'm\n"
-	.string "swimming.$"
+	.string "{E_YOU} {E_AGAIN}\n"
+	.string "{E_ME}{E_SWIM} {E_ARROW_DOWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_AvaRematchIntro::
-	.string "AVA: Let's have another\n"
-	.string "two-on-two marine battle today!$"
+	.string "AVA: {E_DAEMON}{E_DAEMON} {E_FIGHT}{E_AGAIN}\n"
+	.string "{E_SEA}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_GebRematchIntro::
-	.string "GEB: My big sister and I are way\n"
-	.string "tougher than before!$"
+	.string "GEB: {E_FAMILY}{E_TOGETHER}\n"
+	.string "{E_STRONG}{E_STRONG}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_GreenPath_Text_JaclynRematchIntro::
-	.string "…Huh?\p"
-	.string "I envision my house, but YIELD\n"
-	.string "always brings me here!$"
+	.string "…?\p"
+	.string "{E_ME}{E_MIND}{E_EYE} {E_HOME}\n"
+	.string "YIELD {E_ARROW_DOWN}{E_AGAIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_Text_RoseRematchIntro::
-	.string "Oh, hello.\n"
-	.string "A pleasant breeze is blowing again.$"
+	.string "{E_HAND}\n"
+	.string "{E_WIND} {E_AGAIN}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_Text_EdwardRematchIntro::
-	.string "Hehehe, I'm practicing in secret\n"
-	.string "again.$"
+	.string "{E_SMILE}…\n"
+	.string "{E_ME}{E_FIGHT} {E_EYE}{E_NO} {E_AGAIN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_Text_SamirRematchIntro::
-	.string "What, you're sick of seeing\n"
-	.string "SWIMMERS like me?\p"
-	.string "Aww, don't be hatin'!\n"
-	.string "Battle with me again.$"
+	.string "{E_YOU}{E_EYE} {E_SWIM}{E_PERSON}\n"
+	.string "{E_FROWN}?\p"
+	.string "{E_FROWN}{E_NO}!\n"
+	.string "{E_FIGHT}{E_AGAIN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_Text_DeniseRematchIntro::
-	.string "Sigh…\n"
-	.string "My boyfriend's busy again…$"
+	.string "…\n"
+	.string "{E_HEART}{E_PERSON} {E_WALK}{E_WALK}{E_AGAIN}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_Text_EarlRematchIntro::
-	.string "Come on, tell me, where are the\n"
-	.string "mountains around these parts?$"
+	.string "{E_MOUNTAIN} {E_ARROW_LEFT}{E_ARROW_RIGHT}?\n"
+	.string "?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_Text_MiuRematchIntro::
-	.string "MIU: Hello, DAEMON! It's time to\n"
-	.string "play again!$"
+	.string "MIU: {E_HAND}{E_DAEMON}!\n"
+	.string "{E_GAME}{E_AGAIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_Text_MiaRematchIntro::
-	.string "MIA: Hello, DAEMON! It's time to\n"
-	.string "battle again!$"
+	.string "MIA: {E_HAND}{E_DAEMON}!\n"
+	.string "{E_FIGHT}{E_AGAIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_StanlyRematchIntro::
-	.string "There appear to be many secrets\n"
-	.string "still unsolved in this world.$"
+	.string "{E_ISLAND}{E_SEA} {E_EYE}{E_NO}\n"
+	.string "{E_MANY}{E_MANY}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_FosterRematchIntro::
-	.string "Hi, didn't we meet before?\n"
-	.string "What compelled you to come back?$"
+	.string "{E_YOU} {E_AGAIN}?\n"
+	.string "{E_ARROW_DOWN} ?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_LarryRematchIntro::
-	.string "It's been said that there are\n"
-	.string "mysterious stones on this island.\p"
-	.string "Have you discovered anything since\n"
-	.string "we last met?$"
+	.string "{E_ISLAND} {E_ROCK}{E_GEM}?\p"
+	.string "{E_YOU}{E_EYE} {E_TIME_NOW}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_DarylRematchIntro::
-	.string "A rematch with you, so high up!$"
+	.string "{E_FIGHT}{E_AGAIN} {E_MOUNTAIN}{E_ARROW_UP}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_HectorRematchIntro::
-	.string "I'm pretty familiar with the land\n"
-	.string "around these parts.$"
+	.string "{E_ME} {E_ISLAND}\n"
+	.string "{E_EYE}{E_EYE} {E_YES}$"
 
 SevenIsland_TrainerTower_Text_DarioRematchIntro::
 	.string "I sensed your approach.$"

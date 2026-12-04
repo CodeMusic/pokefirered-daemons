@@ -1,15 +1,18 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_GreenPath_Text_JaclynIntro::
-    .string "…Huh?\p"
-    .string "I was envisioning my house, but\n"
-    .string "this is where I YIELD?$"
+    .string "…?\p"
+    .string "{E_ME}{E_MIND}{E_EYE} {E_HOME}\n"
+    .string "YIELD {E_ARROW_DOWN}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_GreenPath_Text_JaclynDefeat::
-    .string "Big boo-boo!$"
+    .string "{E_BREAK}{E_BIG}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_GreenPath_Text_JaclynPostBattle::
-    .string "I am so scatterbrained!\p"
-    .string "I need to focus so I can YIELD\n"
-    .string "properly to my house!$"
+    .string "{E_ME}{E_MIND} {E_WIND}{E_WIND}\p"
+    .string "{E_ME}{E_MIND} {E_HOME}\n"
+    .string "YIELD {E_HOME}{E_GOOD}$"
 
 SixIsland_GreenPath_Text_LeftRouteSign::
     .string "SLOW WALK\n"

@@ -11,75 +11,89 @@ SixIsland_OutcastIsland_Text_RocketPostBattle::
     .string "So listen, you haven't seen any rare\n"
     .string "DAEMONS, have you?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_TylorIntro::
-    .string "I'm having no luck at all.\n"
-    .string "A battle'd be a change of pace!$"
+    .string "{E_ME} {E_STAR}{E_NO}…\n"
+    .string "{E_FIGHT} {E_SMILE}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_TylorDefeat::
-    .string "Nope, no luck at all…$"
+    .string "{E_STAR}{E_NO}…{E_STAR}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_TylorPostBattle::
-    .string "I can't very well go home without\n"
-    .string "binding something, though.$"
+    .string "{E_HOME}{E_ARROW_RIGHT}…\n"
+    .string "{E_DAEMON}{E_HAND}{E_NO} {E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_MymoIntro::
-    .string "Gasp… Gasp…\p"
-    .string "I swam here from SIX ISLE PORT\n"
-    .string "in one go.$"
+    .string "{E_MOUTH}…{E_MOUTH}…\p"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND}\n"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND}{E_BOAT}\p"
+    .string "{E_ME}{E_SWIM}{E_ARROW_DOWN} {E_SLEEP}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_MymoDefeat::
-    .string "Gasp…\n"
-    .string "Gasp…$"
+    .string "{E_MOUTH}…\n"
+    .string "{E_MOUTH}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_MymoPostBattle::
-    .string "I'm only at the halfway point…\n"
-    .string "I'm beat…$"
+    .string "{E_SEA} {E_ARROW_RIGHT}…\n"
+    .string "{E_ME}{E_SLEEP}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_NicoleIntro::
-    .string "It's not so easy sending DAEMON out\n"
-    .string "while swimming, you know?$"
+    .string "{E_SWIM} {E_DAEMON}{E_ARROW_RIGHT}\n"
+    .string "{E_GOOD}{E_NO}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_NicoleDefeat::
-    .string "I didn't lose to you at swimming.\n"
-    .string "This doesn't bother me.$"
+    .string "{E_ME}{E_SWIM} {E_LOSE}{E_NO}\n"
+    .string "{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_NicolePostBattle::
-    .string "Are you headed for the island up\n"
-    .string "past here?\p"
-    .string "I didn't see anything interesting\n"
-    .string "there.$"
+    .string "{E_YOU} {E_ISLAND}{E_ARROW_UP}?\p"
+    .string "{E_ARROW_UP} {E_EYE}…{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_AvaIntro::
-    .string "AVA: Let's have a two-on-two\n"
-    .string "marine battle!$"
+    .string "AVA: {E_DAEMON}{E_DAEMON} {E_FIGHT}\n"
+    .string "{E_SEA}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_AvaDefeat::
-    .string "AVA: Oh, you're amazing!\n"
-    .string "Even better, you're on your own!$"
+    .string "AVA: !!\n"
+    .string "{E_YOU} {E_PERSON} {E_STRONG}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_AvaPostBattle::
-    .string "AVA: You know, I do prefer the\n"
-    .string "sea over any pool.$"
+    .string "AVA: {E_SEA} {E_GOOD}\n"
+    .string "{E_WATER}{E_HOME} {E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_AvaNotEnoughMons::
-    .string "AVA: You're challenging us to a\n"
-    .string "battle?\p"
-    .string "You'll need at least two DAEMONS if\n"
-    .string "you want to do that.$"
+    .string "AVA: {E_YOU} {E_FIGHT}?\p"
+    .string "{E_DAEMON}{E_DAEMON} {E_YES}\n"
+    .string "{E_DAEMON} {E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_GebIntro::
-    .string "GEB: Big Sister, help!\n"
-    .string "Please battle with me!$"
+    .string "GEB: {E_FAMILY} {E_HAND}!\n"
+    .string "{E_FIGHT}{E_TOGETHER}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_GebDefeat::
-    .string "GEB: Wow, Big Sister, this person's\n"
-    .string "really good!$"
+    .string "GEB: {E_FAMILY}!\n"
+    .string "{E_PERSON} {E_STRONG}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_GebPostBattle::
-    .string "GEB: I'm hanging onto my sister\n"
-    .string "because I can't touch the bottom.$"
+    .string "GEB: {E_ME}{E_HAND} {E_FAMILY}\n"
+    .string "{E_SEA}{E_ARROW_DOWN} {E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_OutcastIsland_Text_GebNotEnoughMons::
-    .string "GEB: Please battle against me and\n"
-    .string "my sister!\p"
-    .string "…Oh, you don't have two DAEMONS?$"
+    .string "GEB: {E_FIGHT} {E_FAMILY}{E_TOGETHER}\p"
+    .string "…{E_DAEMON}{E_DAEMON} {E_NO}?$"

@@ -1,155 +1,186 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_BethanyIntro::
-    .string "I'm curious, how do you raise your\n"
-    .string "DAEMON?$"
+    .string "{E_YOU} {E_DAEMON}{E_HEART}\n"
+    .string "?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_BethanyDefeat::
-    .string "You raise your DAEMON with a whole\n"
-    .string "lot of love!$"
+    .string "{E_YOU}{E_DAEMON} {E_HEART}{E_HEART}{E_HEART}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_BethanyPostBattle::
-    .string "In the same way your mother raised\n"
-    .string "you full of love, you should raise\l"
-    .string "your DAEMON.$"
+    .string "{E_FAMILY} {E_YOU}{E_HEART}\n"
+    .string "{E_YOU} {E_DAEMON}{E_HEART}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_AllisonIntro::
-    .string "I'm working to preserve the natural\n"
-    .string "ecology of DAEMON here.$"
+    .string "{E_ME}{E_HAND} {E_DAEMON}{E_TREE}{E_SEA}\n"
+    .string "{E_GOOD} {E_TIME_FUTURE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_AllisonDefeat::
-    .string "Oh, for someone so young, you are\n"
-    .string "tremendous!$"
+    .string "!\n"
+    .string "{E_CHILD} {E_STRONG}{E_BIG}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_AllisonPostBattle::
-    .string "I'm not saying that you shouldn't\n"
-    .string "bind DAEMONS.\p"
-    .string "I just want people to raise their\n"
-    .string "DAEMON responsibly.$"
+    .string "{E_DAEMON}{E_HAND} {E_NO}{E_NO}\p"
+    .string "{E_DAEMON} {E_HEART}{E_HAND}\n"
+    .string "{E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_GarretIntro::
-    .string "I bound a SWARM DAEMON that lives\n"
-    .string "only around here!$"
+    .string "{E_ME}{E_HAND} SWARM{E_DAEMON}\n"
+    .string "{E_ARROW_DOWN} {E_YES}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_GarretDefeat::
-    .string "Heheh… Isn't my DAEMON awesome?$"
+    .string "{E_SMILE}…\n"
+    .string "{E_ME}{E_DAEMON} {E_GOOD}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_GarretPostBattle::
-    .string "There's a girl near the BUSH who\n"
-    .string "measures DRIVE for USERS.$"
+    .string "{E_TREE}{E_ARROW_RIGHT} {E_CHILD}\n"
+    .string "DRIVE {E_BIG}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_JonahIntro::
-    .string "You know, it just doesn't feel right\n"
-    .string "if I don't use SWARM DAEMON.$"
+    .string "SWARM{E_DAEMON} {E_NO}\n"
+    .string "{E_GOOD}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_JonahDefeat::
-    .string "It's okay, losing is a fun part of\n"
-    .string "DAEMON's appeal, too.$"
+    .string "{E_LOSE} {E_SMILE}\n"
+    .string "{E_DAEMON} {E_GAME}{E_HEART}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_JonahPostBattle::
-    .string "By the way, “appeal” is a weird\n"
-    .string "word, if you think about it.\p"
-    .string "Like, is it like an orange peel?\n"
-    .string "Or like a ringing bell?$"
+    .string "{E_MOUTH}…?\p"
+    .string "{E_FOOD}?\n"
+    .string "{E_MUSIC}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_VanceIntro::
-    .string "Yeah, yeah, yeah! Look at all the\n"
-    .string "SWARM DAEMON!$"
+    .string "{E_YES}{E_YES}{E_YES}!\n"
+    .string "SWARM{E_DAEMON} {E_MANY}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_VanceDefeat::
-    .string "I got beat while I was still busy\n"
-    .string "celebrating!$"
+    .string "{E_ME}{E_SMILE}{E_SMILE}\n"
+    .string "{E_LOSE}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_VancePostBattle::
-    .string "I'm going to bring my little brother\n"
-    .string "here next time.$"
+    .string "{E_TIME_FUTURE} {E_CHILD}{E_FAMILY}\n"
+    .string "{E_ARROW_DOWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_NashIntro::
-    .string "Look, look! There are funny\n"
-    .string "patterns on the ground.$"
+    .string "{E_EYE}{E_EYE}!\n"
+    .string "{E_ARROW_DOWN} {E_HAND}{E_EYE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_NashDefeat::
-    .string "Super awesome!$"
+    .string "{E_STRONG}{E_BIG}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_NashPostBattle::
-    .string "The funny patterns on the ground…\p"
-    .string "They look like the patterns on my\n"
-    .string "grandpa's clothes.$"
+    .string "{E_ARROW_DOWN} {E_HAND}{E_EYE}…\p"
+    .string "{E_ELDER}{E_CLOTHES} {E_HAND}{E_EYE}\n"
+    .string "{E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_CordellIntro::
-    .string "I bet you think I'm just some guy,\n"
-    .string "don't you, eh?$"
+    .string "{E_ME} {E_PERSON}…\n"
+    .string "{E_YOU}{E_MIND}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_CordellDefeat::
-    .string "I bet you think I'm weak,\n"
-    .string "don't you, eh?$"
+    .string "{E_ME} {E_STRONG}{E_NO}\n"
+    .string "{E_YOU}{E_MIND}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_CordellPostBattle::
-    .string "Ayup, you townies come around all\n"
-    .string "so dandy with a hat that flashy…\p"
-    .string "How about giving me that?$"
+    .string "{E_MANY}{E_HOME}{E_PEOPLE} {E_CLOTHES}{E_STAR}\p"
+    .string "{E_CLOTHES} {E_ME}{E_HAND}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_DaliaIntro::
-    .string "Take a deep breath.\n"
-    .string "Isn't the air delicious?$"
+    .string "{E_WIND} {E_MOUTH}{E_ARROW_DOWN}\n"
+    .string "{E_WIND}{E_GOOD}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_DaliaDefeat::
-    .string "If you'd like, I can teach you how\n"
-    .string "to breathe properly.$"
+    .string "{E_ME}{E_BOOK} {E_YOU}\n"
+    .string "{E_WIND}{E_MOUTH}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_DaliaPostBattle::
-    .string "First, exhale.\n"
-    .string "Blow everything out.\p"
-    .string "When you can't exhale anymore,\n"
-    .string "inhale the clean air!\p"
-    .string "Isn't it refreshing?$"
+    .string "{E_MOUTH}{E_ARROW_RIGHT} {E_WIND}\n"
+    .string "{E_WIND}{E_WIND}{E_WIND}\p"
+    .string "{E_WIND}{E_NO}…\n"
+    .string "{E_MOUTH}{E_ARROW_LEFT} {E_WIND}\p"
+    .string "{E_SMILE}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_JoanaIntro::
-    .string "I love SWARM DAEMON. That's why\n"
-    .string "I'm here all the time.\p"
-    .string "Am I the only girl like that?$"
+    .string "{E_ME}{E_HEART} SWARM{E_DAEMON}\n"
+    .string "{E_TIME_NOW}{E_AGAIN} {E_ARROW_DOWN}\p"
+    .string "{E_ME}…{E_PEOPLE}{E_NO}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_JoanaDefeat::
-    .string "I lost, but I'm still laughing.\n"
-    .string "Am I the only girl like that?$"
+    .string "{E_LOSE} {E_SMILE}{E_SMILE}\p"
+    .string "{E_ME}…{E_PEOPLE}{E_NO}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_JoanaPostBattle::
-    .string "I'm going to keep on collecting\n"
-    .string "SWARM DAEMON.\p"
-    .string "Am I the only girl like that?$"
+    .string "SWARM{E_DAEMON} {E_HAND}{E_AGAIN}\p"
+    .string "{E_ME}…{E_PEOPLE}{E_NO}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_RileyIntro::
-    .string "This is a good spot.\n"
-    .string "I'll pitch my tent here.$"
+    .string "{E_ARROW_DOWN} {E_GOOD}\n"
+    .string "{E_ME}{E_HOME} {E_ARROW_DOWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_RileyDefeat::
-    .string "Wimped out…$"
+    .string "…{E_LOSE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_RileyPostBattle::
-    .string "I'm going to observe the night sky\n"
-    .string "here.$"
+    .string "{E_MOON}{E_STAR}{E_STAR} {E_ME}{E_EYE}\n"
+    .string "{E_ARROW_DOWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_MarcyIntro::
-    .string "Oh, yuck!\n"
-    .string "I think a bug stung me!$"
+    .string "!\n"
+    .string "…{E_BREAK}!\l"
+    .string "{E_DAEMON}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_MarcyDefeat::
-    .string "It wasn't a bug.\n"
-    .string "I cut my shin on some grass.$"
+    .string "{E_DAEMON}{E_NO}\n"
+    .string "{E_TREE} {E_BREAK}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_MarcyPostBattle::
-    .string "A little cut like that…\n"
-    .string "A little spit's enough to cure it!$"
+    .string "{E_BREAK}…\n"
+    .string "{E_MOUTH}{E_WATER} {E_GOOD}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_LaytonIntro::
-    .string "Have you noticed something odd\n"
-    .string "about these parts?$"
+    .string "{E_YOU}{E_EYE} {E_ARROW_DOWN}\n"
+    .string "??$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_LaytonDefeat::
-    .string "Have you taken a good look around\n"
-    .string "your feet?$"
+    .string "{E_YOU}{E_EYE}\n"
+    .string "{E_ARROW_DOWN}{E_ARROW_DOWN}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_PatternBush_Text_LaytonPostBattle::
-    .string "There are places in THE SAME BUSH\n"
-    .string "where grass won't grow.\p"
-    .string "What could be the cause of such\n"
-    .string "a phenomenon?$"
+    .string "{E_TREE}{E_TREE} {E_TREE}{E_NO}\n"
+    .string "{E_ARROW_DOWN}{E_ARROW_DOWN}\p"
+    .string "?…$"
 

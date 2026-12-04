@@ -1,48 +1,53 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_House1_Text_LoveItNeedItHeracross::
-    .string "Spin it, spin it, DRIVE!\n"
-    .string "Big and shiny and never still!\l"
-    .string "Love it, need it, DRIVE!$"
+    .string "DRIVE{E_AGAIN}{E_AGAIN}!\n"
+    .string "{E_BIG} {E_GEM} {E_WALK}{E_WALK}\p"
+    .string "DRIVE {E_HEART}{E_HEART}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_House1_Text_MayIMeasureHeracross::
-    .string "Eeeeek!\n"
-    .string "That's a DRIVE!\p"
-    .string "Please, please, may I measure how\n"
-    .string "big it is?$"
+    .string "!!\n"
+    .string "DRIVE!\p"
+    .string "{E_ME}{E_HAND} {E_BIG}?\n"
+    .string "{E_YES}?{E_YES}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_House1_Text_ItsXInchesDeserveReward::
-    .string "Eeeek, it's {STR_VAR_2} inches!\n"
-    .string "I've never seen anything like this!\l"
-    .string "You deserve a reward!$"
+    .string "! {STR_VAR_2}!\n"
+    .string "{E_EYE}{E_NO} {E_TIME_PAST}\p"
+    .string "{E_GIFT}{E_ARROW_RIGHT}{E_YOU}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_House1_Text_WantToSeeBiggerOne::
-    .string "I want to see a much, much bigger\n"
-    .string "DRIVE than that one.\p"
-    .string "Oh, how I adore them, big\n"
-    .string "DRIVE!$"
+    .string "DRIVE {E_BIG}{E_BIG}{E_BIG}\n"
+    .string "{E_ME}{E_EYE}?\p"
+    .string "DRIVE{E_BIG} {E_HEART}{E_HEART}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_House1_Text_ItsXInchesSameAsBefore::
-    .string "Huh? This {STR_VAR_2}-inch measurement…\n"
-    .string "Oh, boo! It's the same as before.$"
+    .string "{STR_VAR_2}…\n"
+    .string "{E_TIME_PAST}{E_AGAIN}…{E_FROWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_House1_Text_ItsXInchesYInchesWasBiggest::
-    .string "Oh, it's just {STR_VAR_2} inches.\n"
-    .string "The DRIVE before was bigger.\p"
-    .string "It was {STR_VAR_3} inches, the biggest\n"
-    .string "DRIVE you've brought me.$"
+    .string "…{STR_VAR_2}…\p"
+    .string "{E_TIME_PAST} DRIVE{E_BIG}\n"
+    .string "{STR_VAR_3} {E_STAR}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_House1_Text_ThisWontDo::
-    .string "Oh, no! This won't do!\p"
-    .string "DRIVE looks much more macho\n"
-    .string "and cool, and has a lovely horn!$"
+    .string "{E_NO}!{E_NO}!\p"
+    .string "DRIVE {E_STRONG}\n"
+    .string "{E_GOOD} {E_HEART}$"
 
 SixIsland_WaterPath_House1_Text_YourBagIsFull::
     .string "Your POOL is full. My reward won't\n"
     .string "fit.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_WaterPath_House1_Text_BiggestHeracrossIsXInches::
-    .string "The biggest DRIVE that I have\n"
-    .string "ever seen measured so far is:\p"
-    .string "{STR_VAR_3} inches!$"
+    .string "DRIVE {E_BIG}{E_STAR}\p"
+    .string "{STR_VAR_3}!$"
 
 SixIsland_WaterPath_House1_Text_BlankChartOfSomeSort::
     .string "It's a blank chart of some sort.\p"

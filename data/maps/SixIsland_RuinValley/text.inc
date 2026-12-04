@@ -1,11 +1,12 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_CantFigureOutHowToGetInside::
-    .string "I can't figure out how I'm supposed\n"
-    .string "to get inside.$"
+    .string "{E_HOME}{E_BREAK} {E_ARROW_DOWN}\n"
+    .string "{E_ME}{E_WALK}{E_ARROW_DOWN} ?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_IFoundThisPlace::
-    .string "Let me tell you, I found this\n"
-    .string "place.\p"
-    .string "Don't look so envious, will you?$"
+    .string "{E_ME}{E_EYE} {E_HOME}{E_BREAK}{E_STAR}\p"
+    .string "{E_YOU} {E_FROWN}{E_NO}…$"
 
 SixIsland_RuinValley_Text_CheckDoorMoreThoroughly::
     .string "The door doesn't budge at all.\n"
@@ -21,67 +22,75 @@ SixIsland_RuinValley_Text_SeveralDotsOnTheDoor::
 SixIsland_RuinValley_Text_DoorIsOpen::
     .string "The door is open.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_StanlyIntro::
-    .string "There appear to be many secrets\n"
-    .string "still unsolved in this world.$"
+    .string "{E_ISLAND}{E_SEA} {E_EYE}{E_NO}\n"
+    .string "{E_MANY}{E_MANY}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_StanlyDefeat::
-    .string "Hmm…$"
+    .string "…{E_MIND}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_StanlyPostBattle::
-    .string "I suggest to you that you, too,\n"
-    .string "give a thought to the secrets and\l"
-    .string "mysteries of our world once a day.$"
+    .string "{E_SUN} {E_YOU}{E_MIND}\n"
+    .string "{E_EYE}{E_NO} {E_SEARCH}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_FosterIntro::
-    .string "I'm curious, what compelled you to\n"
-    .string "come here?$"
+    .string "{E_YOU} {E_ARROW_DOWN}\n"
+    .string "?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_FosterDefeat::
-    .string "It's been so long since I battled,\n"
-    .string "my instincts are off.$"
+    .string "{E_TIME_PAST}{E_TIME_PAST} {E_FIGHT}{E_NO}\n"
+    .string "{E_ME} {E_MIND}{E_BREAK}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_FosterPostBattle::
-    .string "There are several ruins on THE\n"
-    .string "MARGINS.\p"
-    .string "The majority of them date back\n"
-    .string "a long way.$"
+    .string "{E_HOME}{E_BREAK} {E_MANY}\n"
+    .string "{E_TIME_PAST}{E_TIME_PAST}{E_TIME_PAST}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_LarryIntro::
-    .string "It's been said that there are\n"
-    .string "mysterious stones on this island.\p"
-    .string "I suspect it has something to do\n"
-    .string "with the ruins here.$"
+    .string "{E_ISLAND} {E_ROCK}{E_GEM}?\p"
+    .string "{E_HOME}{E_BREAK} {E_ROCK}{E_GEM}\n"
+    .string "{E_ME}{E_MIND} {E_YES}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_LarryDefeat::
-    .string "Oh, interesting.$"
+    .string "…{E_EYE}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_LarryPostBattle::
-    .string "Those ruins over there…\p"
-    .string "I haven't had any luck in finding\n"
-    .string "how I can get inside.$"
+    .string "{E_HOME}{E_BREAK} {E_ARROW_RIGHT}\p"
+    .string "{E_ME}{E_WALK}{E_ARROW_DOWN} {E_NO}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_DarylIntro::
-    .string "A battle with you, so high up!$"
+    .string "{E_FIGHT} {E_MOUNTAIN}{E_ARROW_UP}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_DarylDefeat::
-    .string "Oh, the heartbreak of losing so\n"
-    .string "easily to you!$"
+    .string "{E_LOSE}…\n"
+    .string "{E_HEART}{E_BREAK}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_DarylPostBattle::
-    .string "Experience the joy of climbing!$"
+    .string "{E_MOUNTAIN}{E_ARROW_UP} {E_SMILE}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_HectorIntro::
-    .string "I'm pretty familiar with the land\n"
-    .string "around these parts.$"
+    .string "{E_ME} {E_ISLAND}\n"
+    .string "{E_EYE}{E_EYE} {E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_HectorDefeat::
-    .string "You don't need to be so pushy.\n"
-    .string "I'll be happy to tell you.$"
+    .string "…{E_YES}{E_YES}\n"
+    .string "{E_ME}{E_MOUTH}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech6.json)
 SixIsland_RuinValley_Text_HectorPostBattle::
-    .string "The door to the ruins…\n"
-    .string "It has these strange patterns\l"
-    .string "engraved on the outside.\p"
-    .string "I don't know what they mean,\n"
-    .string "though.$"
+    .string "{E_HOME}{E_BREAK} {E_HAND}{E_EYE}\n"
+    .string "{E_MIND}?…\p"
+    .string "{E_ME}{E_MIND} {E_NO}$"
