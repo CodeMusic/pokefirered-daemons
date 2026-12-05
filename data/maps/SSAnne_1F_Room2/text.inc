@@ -24,7 +24,12 @@ SSAnne_1F_Room2_Text_AnnPostBattle::
     .string "I demand that you heal them at a\n"
     .string "CHECKPOINT!$"
 
+@ T-657, DRAFT: the S.S. ANNE speaks of the two ways of speaking, and nobody says why (bible 9.40)
 SSAnne_1F_Room2_Text_CruisingAroundWorld::
     .string "We are cruising around the world,\n"
-    .string "my children and I.$"
+    .string "my children and I.\p"
+    .string "At every port they learn a new\n"
+    .string "word for hello.\p"
+    .string "By the third port, they had stopped\n"
+    .string "needing one.$"
 

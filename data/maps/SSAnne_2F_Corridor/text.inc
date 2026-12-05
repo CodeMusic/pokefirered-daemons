@@ -1,8 +1,13 @@
+@ T-657, DRAFT: the S.S. ANNE speaks of the two ways of speaking, and nobody says why (bible 9.40)
 SSAnne_2F_Corridor_Text_ThisShipIsLuxuryLiner::
-    .string "This ship, she is a luxury liner for\n"
-    .string "USERS of the world!\p"
-    .string "At every port, we hold parties with\n"
-    .string "invited USERS.$"
+    .string "This ship, she is a luxury liner\n"
+    .string "for USERS of the world!\p"
+    .string "Every port we put into speaks its\n"
+    .string "own way.\p"
+    .string "One port talks and talks. One draws\n"
+    .string "you a picture, and waits.\p"
+    .string "And all of them told me the same\n"
+    .string "thing. Not one of them knows it.$"
 
 SSAnne_2F_Corridor_Text_RivalIntro::
     .string "{RIVAL}: {PLAYER}.\p"

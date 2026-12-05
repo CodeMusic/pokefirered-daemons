@@ -1,10 +1,19 @@
+@ T-657, DRAFT: the S.S. ANNE speaks of the two ways of speaking, and nobody says why (bible 9.40)
 SSAnne_Deck_Text_ShipDepartingSoon::
-    .string "The party's over.\n"
-    .string "The ship will be departing soon.$"
+    .string "The party's over. The ship will be\n"
+    .string "departing soon.\p"
+    .string "Every port, a different tongue.\n"
+    .string "And everyone laughs at the same\l"
+    .string "moment.$"
 
+@ T-657, DRAFT: the S.S. ANNE speaks of the two ways of speaking, and nobody says why (bible 9.40)
 SSAnne_Deck_Text_ScrubbingDecksHardWork::
-    .string "Whew!\n"
-    .string "Scrubbing decks is hard work!$"
+    .string "Whew! Scrubbing decks is hard work!\p"
+    .string "You know, a word is like a\n"
+    .string "passenger.\p"
+    .string "It comes aboard at one port and\n"
+    .string "gets off at the next…\p"
+    .string "…never quite the same as it got on.$"
 
 SSAnne_Deck_Text_FeelSeasick::
     .string "Urf… I feel ill…\p"
