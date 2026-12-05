@@ -1209,64 +1209,488 @@ static const struct DaemonSongWords sSongWords[] = {
 
 static const u8 sSongChorusText_3[] = _("Carried, then the window, the door.");   // ROVERBYTE's chorus
 static const u8 sSongChorusAt_3[] = {0, 2, 3, 4, 6, 7};
+static const u8 sSongChorusText_6[] = _("A name, a mark, a path.");   // CANON's chorus
+static const u8 sSongChorusAt_6[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_9[] = _("Facing, heading, then one shape.");   // MANIFOLD's chorus
+static const u8 sSongChorusAt_9[] = {0, 2, 4, 5, 6};
+static const u8 sSongChorusText_12[] = _("We walk, we wait, we sort it.");   // INDEXER's chorus
+static const u8 sSongChorusAt_12[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_15[] = _("We take, we hold, we should ask.");   // INJECTOR's chorus
+static const u8 sSongChorusAt_15[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_18[] = _("Carry, pass, say it kindly.");   // BROADCAST's chorus
+static const u8 sSongChorusAt_18[] = {0, 2, 3, 4, 5};
+static const u8 sSongChorusText_20[] = _("Small fours fill a bigger box.");   // OVERFLOW's chorus
+static const u8 sSongChorusAt_20[] = {0, 1, 2, 3, 4, 6};
+static const u8 sSongChorusText_22[] = _("Still there? Then we take turns.");   // FLOOD's chorus
+static const u8 sSongChorusAt_22[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_24[] = _("One shares, all count barrels.");   // OUTBREAK's chorus
+static const u8 sSongChorusAt_24[] = {0, 1, 2, 3, 4};
+static const u8 sSongChorusText_26[] = _("Pass it, fire it, keep it on.");   // SURGE's chorus
+static const u8 sSongChorusAt_26[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_28[] = _("Know your patch; walk the fence line.");   // PARTITION's chorus
+static const u8 sSongChorusAt_28[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_31[] = _("One of you waits, when called.");   // SCHEDULER's chorus
+static const u8 sSongChorusAt_31[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_34[] = _("Leap first, mend later, serve none.");   // PIPELINE's chorus
+static const u8 sSongChorusAt_34[] = {0, 1, 2, 3, 5, 6};
+static const u8 sSongChorusText_36[] = _("A little left, a surprise, far.");   // OUTLIER's chorus
+static const u8 sSongChorusAt_36[] = {0, 1, 3, 4, 5, 7};
+static const u8 sSongChorusText_38[] = _("Run warm, go past, then come back.");   // OVERRUN's chorus
+static const u8 sSongChorusAt_38[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_40[] = _("Stay ready, pause, write it down.");   // HIBERNATE's chorus
+static const u8 sSongChorusAt_40[] = {0, 1, 3, 4, 5, 6};
 static const u8 sSongChorusText_45[] = _("It grows the way it was fed.");   // BADSEED's chorus
 static const u8 sSongChorusAt_45[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_47[] = _("Not us; one of us should look.");   // ROOTKIT's chorus
+static const u8 sSongChorusAt_47[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_49[] = _("We knock, and we pass on what's ours.");   // SPYWARE's chorus
+static const u8 sSongChorusAt_49[] = {0, 1, 2, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_51[] = _("Tread softly; three ears are under.");   // WIRETAP's chorus
+static const u8 sSongChorusAt_51[] = {0, 1, 3, 4, 5, 6};
+static const u8 sSongChorusText_53[] = _("A crumb, a path, and ask first.");   // TRACKER's chorus
+static const u8 sSongChorusAt_53[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_55[] = _("Be still; go round the stone.");   // HANDLER's chorus
+static const u8 sSongChorusAt_55[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_57[] = _("Give a reason; one goes first.");   // LIVELOCK's chorus
+static const u8 sSongChorusAt_57[] = {0, 1, 2, 4, 5, 6};
+static const u8 sSongChorusText_59[] = _("Shout, then go and walk the dark.");   // GUARDIAN's chorus
+static const u8 sSongChorusAt_59[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_62[] = _("Round again, rest, let go.");   // MUTEX's chorus
+static const u8 sSongChorusAt_62[] = {0, 1, 3, 4, 5};
+static const u8 sSongChorusText_65[] = _("A guess, a fact, a law.");   // CONJECTURE's chorus
+static const u8 sSongChorusAt_65[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_68[] = _("One step, then four, then all.");   // LEMMA MIND's chorus
+static const u8 sSongChorusAt_68[] = {0, 1, 2, 3, 4, 5};
 static const u8 sSongChorusText_71[] = _("What opens can hold fast.");   // TARPIT's chorus
 static const u8 sSongChorusAt_71[] = {0, 1, 3, 4, 5};
+static const u8 sSongChorusText_73[] = _("Pick a place, then cast it smaller.");   // DRAGNET's chorus
+static const u8 sSongChorusAt_73[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_76[] = _("Name, lay, and build in parts.");   // MONOLITH's chorus
+static const u8 sSongChorusAt_76[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_78[] = _("Cold road, fast road, look aside.");   // OVERDRIVE's chorus
+static const u8 sSongChorusAt_78[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_80[] = _("Start it sooner; carry less.");   // SHELL's chorus
+static const u8 sSongChorusAt_80[] = {0, 1, 2, 4, 6};
+static const u8 sSongChorusText_82[] = _("Stay awake, and be the first voice.");   // QUORUM's chorus
+static const u8 sSongChorusAt_82[] = {0, 1, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_85[] = _("Two, then three, each taking a turn.");   // TRIPLECORE's chorus
+static const u8 sSongChorusAt_85[] = {0, 1, 2, 3, 4, 6, 7};
+static const u8 sSongChorusText_87[] = _("Cool water, still, and who drinks it?");   // ARCHIVER's chorus
+static const u8 sSongChorusAt_87[] = {0, 1, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_89[] = _("No news, no mind, still in the ground.");   // LANDFILL's chorus
+static const u8 sSongChorusAt_89[] = {0, 1, 2, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_91[] = _("Sealed jar, still lake, still keeping.");   // COLDVAULT's chorus
+static const u8 sSongChorusAt_91[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_94[] = _("Still running now: for whom, and why?");   // HAUNTPROC's chorus
+static const u8 sSongChorusAt_94[] = {0, 1, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_97[] = _("Rest, or work? Look outside.");   // BUSYWAIT's chorus
+static const u8 sSongChorusAt_97[] = {0, 1, 2, 3, 4};
+static const u8 sSongChorusText_99[] = _("Hold it, then open slowly.");   // LOCKUP's chorus
+static const u8 sSongChorusAt_99[] = {0, 1, 2, 3, 5};
+static const u8 sSongChorusText_101[] = _("Be brave; stop when it's time.");   // BREAKER's chorus
+static const u8 sSongChorusAt_101[] = {0, 1, 2, 3, 4, 5};
 static const u8 sSongChorusText_103[] = _("Many gardens walked, then one hedge.");   // ENSEMBLE's chorus
 static const u8 sSongChorusAt_103[] = {0, 2, 4, 5, 6, 7};
+static const u8 sSongChorusText_105[] = _("Keep it kindly, and set it down.");   // COREFILE's chorus
+static const u8 sSongChorusAt_105[] = {0, 1, 2, 4, 5, 6, 7};
+static const u8 sSongChorusText_106[] = _("Look at the ground; test the first.");   // AXIOMKICK's chorus
+static const u8 sSongChorusAt_106[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_107[] = _("Look first; wait for the last word.");   // REBUTTAL's chorus
+static const u8 sSongChorusAt_107[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_110[] = _("Waste a little; there is smoke.");   // SMOGSTACK's chorus
+static const u8 sSongChorusAt_110[] = {0, 1, 2, 4, 5, 6};
+static const u8 sSongChorusText_112[] = _("Move it with care; it remembers.");   // MIGRATE's chorus
+static const u8 sSongChorusAt_112[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_119[] = _("Climb back up to the spring.");   // UPSTREAM's chorus
+static const u8 sSongChorusAt_119[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_121[] = _("The light stays; the tide keeps time.");   // CRON's chorus
+static const u8 sSongChorusAt_121[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_124[] = _("One ear, one breath, the words.");   // COLDREAD's chorus
+static const u8 sSongChorusAt_124[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_125[] = _("Crank once; the room is bright.");   // DYNAMO's chorus
+static const u8 sSongChorusAt_125[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_126[] = _("Pick it up, and stay, then go.");   // FORGE's chorus
+static const u8 sSongChorusAt_126[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_130[] = _("Keep a place; close the door.");   // ESCALATE's chorus
+static const u8 sSongChorusAt_130[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_134[] = _("Show it well; it reads you.");   // CAREMUSAI's chorus
+static const u8 sSongChorusAt_134[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_135[] = _("Shown well, look one further.");   // SEEKMUSAI's chorus
+static const u8 sSongChorusAt_135[] = {0, 1, 2, 3, 4};
+static const u8 sSongChorusText_136[] = _("Shown well, then ask whose law.");   // CODEMUSAI's chorus
+static const u8 sSongChorusAt_136[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_139[] = _("Go further in; keep two roads.");   // MAINFRAME's chorus
+static const u8 sSongChorusAt_139[] = {0, 1, 3, 4, 5, 6};
+static const u8 sSongChorusText_141[] = _("Let it turn; cut it slow.");   // PUNCHCARD's chorus
+static const u8 sSongChorusAt_141[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_149[] = _("Small first, then more; then look up.");   // SINGULAR's chorus
+static const u8 sSongChorusAt_149[] = {0, 1, 2, 3, 4, 5, 6};
 static const u8 sSongChorusText_154[] = _("A little more, in order.");   // CURRICULUM's chorus
 static const u8 sSongChorusAt_154[] = {0, 1, 3, 4, 5};
+static const u8 sSongChorusText_157[] = _("Step aside, then choose one.");   // HEATDEATH's chorus
+static const u8 sSongChorusAt_157[] = {0, 1, 3, 4, 5};
+static const u8 sSongChorusText_160[] = _("Downhill is quick; climb a little.");   // STEEPEST's chorus
+static const u8 sSongChorusAt_160[] = {0, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_162[] = _("Call out, then take a turn.");   // LOOKOUT's chorus
+static const u8 sSongChorusAt_162[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_164[] = _("Check, restart, find out why.");   // SUPERVISOR's chorus
+static const u8 sSongChorusAt_164[] = {0, 1, 3, 4, 5};
+static const u8 sSongChorusText_166[] = _("One pebble, then all of us.");   // GATHERING's chorus
+static const u8 sSongChorusAt_166[] = {0, 1, 3, 4, 5, 6};
+static const u8 sSongChorusText_168[] = _("We wait still; leave one way through.");   // ENTRAPMENT's chorus
+static const u8 sSongChorusAt_168[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_169[] = _("All roads, four places, none.");   // MULTICAST's chorus
+static const u8 sSongChorusAt_169[] = {0, 1, 2, 3, 5};
+static const u8 sSongChorusText_171[] = _("Small light, long line, listen.");   // SOUNDING's chorus
+static const u8 sSongChorusAt_171[] = {0, 1, 2, 3, 4};
+static const u8 sSongChorusText_176[] = _("Trust a little; catch too.");   // HOPE's chorus
+static const u8 sSongChorusAt_176[] = {0, 1, 2, 4, 5};
+static const u8 sSongChorusText_178[] = _("One side watches; one has arrived.");   // PRESCIENCE's chorus
+static const u8 sSongChorusAt_178[] = {0, 1, 2, 4, 5, 6};
+static const u8 sSongChorusText_181[] = _("Gather, hold, then give it all.");   // RELEASE's chorus
+static const u8 sSongChorusAt_181[] = {0, 2, 3, 4, 5, 6};
 static const u8 sSongChorusText_182[] = _("Measure the measuring stick.");   // GOLDSET's chorus
 static const u8 sSongChorusAt_182[] = {0, 2, 3, 6};
+static const u8 sSongChorusText_184[] = _("Like it, ride it, float with friends.");   // ELATION's chorus
+static const u8 sSongChorusAt_184[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_186[] = _("Round, rest, wait at the lock.");   // SEMAPHORE's chorus
+static const u8 sSongChorusAt_186[] = {0, 1, 2, 3, 4, 5};
 static const u8 sSongChorusText_189[] = _("Land, listen, close the gate.");   // ABANDON's chorus
 static const u8 sSongChorusAt_189[] = {0, 1, 3, 4, 5};
 static const u8 sSongChorusText_192[] = _("Turn the pot. Turn it in time.");   // QUOTA's chorus
 static const u8 sSongChorusAt_192[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_195[] = _("Rise up, and look at the banks.");   // TORPOR's chorus
+static const u8 sSongChorusAt_195[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_196[] = _("Shown well, seen both ways round.");   // LENSMUSAI's chorus
+static const u8 sSongChorusAt_196[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_197[] = _("Shown well, still it covers.");   // MASKMUSAI's chorus
+static const u8 sSongChorusAt_197[] = {0, 1, 2, 3, 4};
+static const u8 sSongChorusText_199[] = _("Start it sooner, deep and quiet.");   // KERNEL's chorus
+static const u8 sSongChorusAt_199[] = {0, 1, 2, 4, 5, 6};
+static const u8 sSongChorusText_202[] = _("A grin, a date, a bill kept.");   // RESENTMENT's chorus
+static const u8 sSongChorusAt_202[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_205[] = _("We hold still; one cracks the door.");   // WITHDRAWAL's chorus
+static const u8 sSongChorusAt_205[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_208[] = _("Mind the ridge; keep it, or cut it.");   // HARDLINE's chorus
+static const u8 sSongChorusAt_208[] = {0, 1, 2, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_210[] = _("Save your voice for when it's real.");   // CRYWOLF's chorus
+static const u8 sSongChorusAt_210[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_212[] = _("We clear, we look, then one word.");   // SIGKILL's chorus
+static const u8 sSongChorusAt_212[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_217[] = _("Miss it, then find new honey.");   // CRAVING's chorus
+static const u8 sSongChorusAt_217[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_219[] = _("Boil now, and then knock gently.");   // CALLOUS's chorus
+static const u8 sSongChorusAt_219[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_221[] = _("Snow on all; the feet know the way.");   // IMPULSE's chorus
+static const u8 sSongChorusAt_221[] = {0, 1, 2, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_224[] = _("Let go once; the river holds you up.");   // CLINGING's chorus
+static const u8 sSongChorusAt_224[] = {0, 1, 2, 3, 4, 6, 7, 8};
+static const u8 sSongChorusText_229[] = _("Found one, heard it all over. Who?");   // OBSESSION's chorus
+static const u8 sSongChorusAt_229[] = {0, 1, 2, 3, 4, 5, 7};
+static const u8 sSongChorusText_230[] = _("Widen it, then mind every stone.");   // TURBULENCE's chorus
+static const u8 sSongChorusAt_230[] = {0, 2, 3, 4, 5, 8};
+static const u8 sSongChorusText_232[] = _("Hand it back true; press gently.");   // ENGRAM's chorus
+static const u8 sSongChorusAt_232[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_233[] = _("Thank it, and mend it in good time.");   // OVERLAY's chorus
+static const u8 sSongChorusAt_233[] = {0, 1, 2, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_237[] = _("Look first, and then count the turns.");   // CIRCULAR's chorus
+static const u8 sSongChorusAt_237[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_242[] = _("Share, rest, and ask how they are.");   // HEARTBEAT's chorus
+static const u8 sSongChorusAt_242[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_248[] = _("Find a door; set the stone down too.");   // GRIEVANCE's chorus
+static const u8 sSongChorusAt_248[] = {0, 1, 2, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_258[] = _("Not every stone, and yet light.");   // ILLUMINED's chorus
+static const u8 sSongChorusAt_258[] = {0, 1, 4, 5, 6, 7};
+static const u8 sSongChorusText_260[] = _("Notice. Do a bit more.");   // BASTET's chorus
+static const u8 sSongChorusAt_260[] = {0, 2, 3, 4, 5};
+static const u8 sSongChorusText_263[] = _("Hand out, walk far, rest, and go on.");   // COROUTINE's chorus
+static const u8 sSongChorusAt_263[] = {0, 1, 2, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_264[] = _("Shown well, sung back more true.");   // SONGMUSAI's chorus
+static const u8 sSongChorusAt_264[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_265[] = _("Shown well, a new word comes.");   // LANGMUSAI's chorus
+static const u8 sSongChorusAt_265[] = {0, 1, 2, 3, 4, 5};
 static const u8 sSongChorusText_279[] = _("One tree, then all the wood.");   // CANOPY's chorus
 static const u8 sSongChorusAt_279[] = {0, 1, 2, 3, 4, 5};
-static const u8 sSongChorusText_292[] = _("Pale silk, and what follows.");   // THENCASE's chorus
-static const u8 sSongChorusAt_292[] = {0, 2, 3, 4, 5};
-static const u8 sSongChorusText_294[] = _("Dark silk, and what follows anyway.");   // OTHERWISE's chorus
-static const u8 sSongChorusAt_294[] = {0, 1, 2, 3, 4, 6};
+static const u8 sSongChorusText_282[] = _("Toss it, count it, roll till it's true.");   // LASVEGAS's chorus
+static const u8 sSongChorusAt_282[] = {0, 1, 2, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_285[] = _("Hill, then the layers, then the sea.");   // DELTA's chorus
+static const u8 sSongChorusAt_285[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_287[] = _("Touched, outlined, kept. What is it?");   // ECLIPSE's chorus
+static const u8 sSongChorusAt_287[] = {0, 1, 3, 4, 5, 6};
+static const u8 sSongChorusText_289[] = _("Long way or straight way, look up.");   // UNBRANCHED's chorus
+static const u8 sSongChorusAt_289[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_292[] = _("From one number, we follow, bright.");   // THENCASE's chorus
+static const u8 sSongChorusAt_292[] = {0, 1, 2, 4, 5, 7};
+static const u8 sSongChorusText_294[] = _("From one number, we find the roads.");   // OTHERWISE's chorus
+static const u8 sSongChorusAt_294[] = {0, 1, 2, 4, 5, 6, 7};
+static const u8 sSongChorusText_297[] = _("Stroke, slow down, let it go.");   // CYCLICAL's chorus
+static const u8 sSongChorusAt_297[] = {0, 1, 2, 3, 4, 5};
 static const u8 sSongChorusText_300[] = _("Practise it, then ask it why.");   // POLICY's chorus
 static const u8 sSongChorusAt_300[] = {0, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_302[] = _("Ready, all at once, then rest.");   // BURSTMODE's chorus
+static const u8 sSongChorusAt_302[] = {0, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_303[] = _("Made ahead, and cleared kindly.");   // DEFUNCT's chorus
+static const u8 sSongChorusAt_303[] = {0, 1, 3, 4, 5};
+static const u8 sSongChorusText_305[] = _("Step by step, then to your own door.");   // LONGJUMP's chorus
+static const u8 sSongChorusAt_305[] = {0, 1, 2, 3, 4, 5, 6, 7};
 static const u8 sSongChorusText_307[] = _("Lose it early, prune it early.");   // CHECKMATE's chorus
 static const u8 sSongChorusAt_307[] = {0, 1, 2, 4, 5, 6};
-static const u8 sSongChorusText_314[] = _("Count the waves, then count to two.");   // PENPHIN's chorus
-static const u8 sSongChorusAt_314[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_310[] = _("Down from here, and then you choose.");   // JACOBIAN's chorus
+static const u8 sSongChorusAt_310[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_312[] = _("Each one looks, and all of us turn.");   // FLOCKING's chorus
+static const u8 sSongChorusAt_312[] = {0, 1, 2, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_314[] = _("Heading picked; both halves agree.");   // PENPHIN's chorus
+static const u8 sSongChorusAt_314[] = {0, 2, 3, 4, 5};
+static const u8 sSongChorusText_316[] = _("Good company; call a friend too.");   // QUINE's chorus
+static const u8 sSongChorusAt_316[] = {0, 1, 4, 5, 6, 7};
+static const u8 sSongChorusText_319[] = _("Lean slowly, one step at a time.");   // POSTERIOR's chorus
+static const u8 sSongChorusAt_319[] = {0, 1, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_324[] = _("Listen low; thank the unseen.");   // AQUIFER's chorus
+static const u8 sSongChorusAt_324[] = {0, 2, 3, 4, 5};
+static const u8 sSongChorusText_327[] = _("Turn round; then shed it in the dark.");   // BLACKWATER's chorus
+static const u8 sSongChorusAt_327[] = {0, 1, 2, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_329[] = _("Be patient. The calm comes last.");   // OPTIMUM's chorus
+static const u8 sSongChorusAt_329[] = {0, 1, 3, 4, 5, 6};
+static const u8 sSongChorusText_331[] = _("Look up, then swim along the shore.");   // RIPTIDE's chorus
+static const u8 sSongChorusAt_331[] = {0, 1, 2, 3, 4, 6, 7};
+static const u8 sSongChorusText_334[] = _("Loose ground, warm air, and it rises.");   // DUSTDEVIL's chorus
+static const u8 sSongChorusAt_334[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_336[] = _("Say it; then make each step so plain.");   // DEDUCTION's chorus
+static const u8 sSongChorusAt_336[] = {0, 1, 2, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_338[] = _("Run first, and then jump the gap.");   // ARCFLASH's chorus
+static const u8 sSongChorusAt_338[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_340[] = _("Take noise away; add the fresh fuel.");   // REFORGE's chorus
+static const u8 sSongChorusAt_340[] = {0, 1, 2, 4, 5, 6, 7};
+static const u8 sSongChorusText_343[] = _("One stone, an old river, held still.");   // PERMAFROST's chorus
+static const u8 sSongChorusAt_343[] = {0, 1, 2, 3, 4, 6, 7};
 static const u8 sSongChorusText_345[] = _("One cup, then none, still it grows.");   // ZEROSHOT's chorus
 static const u8 sSongChorusAt_345[] = {0, 1, 2, 3, 4, 5, 6};
-static const u8 sSongChorusText_384[] = _("The same, the same, and running still.");   // BIGIRON's chorus
-static const u8 sSongChorusAt_384[] = {0, 1, 2, 3, 4, 5, 7};
+static const u8 sSongChorusText_347[] = _("Snow on their backs, and ice between.");   // STALEMATE's chorus
+static const u8 sSongChorusAt_347[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_352[] = _("One heartbeat, two ways to hear it.");   // GUTFEEL's chorus
+static const u8 sSongChorusAt_352[] = {0, 1, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_357[] = _("Watch, name, let go; pick the door.");   // MINDSIGHT's chorus
+static const u8 sSongChorusAt_357[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_359[] = _("Carry kindly, as the wind does.");   // TRADEWIND's chorus
+static const u8 sSongChorusAt_359[] = {0, 2, 4, 5, 6, 7};
+static const u8 sSongChorusText_362[] = _("Fading, or making some room?");   // FORGETTING's chorus
+static const u8 sSongChorusAt_362[] = {0, 2, 3, 5, 6};
+static const u8 sSongChorusText_366[] = _("Lie still, start many, bring one back.");   // MINDWANDER's chorus
+static const u8 sSongChorusAt_366[] = {0, 1, 2, 3, 5, 6, 7};
+static const u8 sSongChorusText_368[] = _("Two birds, one bush, all said back.");   // BLOATWARE's chorus
+static const u8 sSongChorusAt_368[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_372[] = _("A small voice, said once, softly.");   // WRAPAROUND's chorus
+static const u8 sSongChorusAt_372[] = {0, 1, 2, 3, 4, 5};
+static const u8 sSongChorusText_374[] = _("Mind well what you hand the deepest.");   // DEEPWELL's chorus
+static const u8 sSongChorusAt_374[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_375[] = _("Open wide; that is keeping too.");   // SHALLOWS's chorus
+static const u8 sSongChorusAt_375[] = {0, 2, 3, 4, 5, 7};
+static const u8 sSongChorusText_378[] = _("What goes unsaid: where does it live?");   // SUBTEXT's chorus
+static const u8 sSongChorusAt_378[] = {0, 1, 2, 4, 5, 6, 7};
+static const u8 sSongChorusText_384[] = _("Same start, same armour, still here.");   // BIGIRON's chorus
+static const u8 sSongChorusAt_384[] = {0, 1, 2, 3, 5, 6};
+static const u8 sSongChorusText_389[] = _("The shore moved; lay the new on top.");   // WARMSTART's chorus
+static const u8 sSongChorusAt_389[] = {0, 1, 2, 3, 4, 5, 6, 7};
+static const u8 sSongChorusText_391[] = _("Wait your turn; honour the old line.");   // TRUNKLINE's chorus
+static const u8 sSongChorusAt_391[] = {0, 1, 2, 3, 5, 6, 7};
+static const u8 sSongChorusText_394[] = _("Guess it, follow, and mend it well.");   // MENTALIZE's chorus
+static const u8 sSongChorusAt_394[] = {0, 1, 2, 4, 5, 6, 7};
+static const u8 sSongChorusText_397[] = _("Not yet; wait; then it is flying.");   // EPIPHANY's chorus
+static const u8 sSongChorusAt_397[] = {0, 1, 2, 3, 4, 5, 6};
+static const u8 sSongChorusText_400[] = _("Alone, then two, then a window.");   // FEDERATED's chorus
+static const u8 sSongChorusAt_400[] = {0, 2, 3, 4, 5, 6};
 
 // a chorus run's words, in sSongChorusParts' order (every gap of a line sings the same words)
 static const struct DaemonSongWords sSongChorusWords[] = {
     {sSongChorusText_3, sSongChorusAt_3, 6},   // ROVERBYTE, gap 1
     {sSongChorusText_3, sSongChorusAt_3, 6},   // ROVERBYTE, gap 2
+    {sSongChorusText_6, sSongChorusAt_6, 6},   // CANON, gap 1
+    {sSongChorusText_6, sSongChorusAt_6, 6},   // CANON, gap 2
+    {sSongChorusText_9, sSongChorusAt_9, 5},   // MANIFOLD, gap 1
+    {sSongChorusText_9, sSongChorusAt_9, 5},   // MANIFOLD, gap 2
+    {sSongChorusText_12, sSongChorusAt_12, 7},   // INDEXER, gap 1
+    {sSongChorusText_12, sSongChorusAt_12, 7},   // INDEXER, gap 2
+    {sSongChorusText_15, sSongChorusAt_15, 7},   // INJECTOR, gap 1
+    {sSongChorusText_15, sSongChorusAt_15, 7},   // INJECTOR, gap 2
+    {sSongChorusText_18, sSongChorusAt_18, 5},   // BROADCAST, gap 1
+    {sSongChorusText_18, sSongChorusAt_18, 5},   // BROADCAST, gap 2
+    {sSongChorusText_20, sSongChorusAt_20, 6},   // OVERFLOW, gap 1
+    {sSongChorusText_22, sSongChorusAt_22, 6},   // FLOOD, gap 1
+    {sSongChorusText_24, sSongChorusAt_24, 5},   // OUTBREAK, gap 1
+    {sSongChorusText_26, sSongChorusAt_26, 7},   // SURGE, gap 1
+    {sSongChorusText_26, sSongChorusAt_26, 7},   // SURGE, gap 2
+    {sSongChorusText_28, sSongChorusAt_28, 7},   // PARTITION, gap 1
+    {sSongChorusText_31, sSongChorusAt_31, 6},   // SCHEDULER, gap 1
+    {sSongChorusText_31, sSongChorusAt_31, 6},   // SCHEDULER, gap 2
+    {sSongChorusText_34, sSongChorusAt_34, 6},   // PIPELINE, gap 1
+    {sSongChorusText_34, sSongChorusAt_34, 6},   // PIPELINE, gap 2
+    {sSongChorusText_36, sSongChorusAt_36, 6},   // OUTLIER, gap 1
+    {sSongChorusText_36, sSongChorusAt_36, 6},   // OUTLIER, gap 2
+    {sSongChorusText_38, sSongChorusAt_38, 7},   // OVERRUN, gap 1
+    {sSongChorusText_40, sSongChorusAt_40, 6},   // HIBERNATE, gap 1
+    {sSongChorusText_40, sSongChorusAt_40, 6},   // HIBERNATE, gap 2
     {sSongChorusText_45, sSongChorusAt_45, 7},   // BADSEED, gap 1
     {sSongChorusText_45, sSongChorusAt_45, 7},   // BADSEED, gap 2
+    {sSongChorusText_47, sSongChorusAt_47, 7},   // ROOTKIT, gap 1
+    {sSongChorusText_49, sSongChorusAt_49, 8},   // SPYWARE, gap 1
+    {sSongChorusText_51, sSongChorusAt_51, 6},   // WIRETAP, gap 1
+    {sSongChorusText_53, sSongChorusAt_53, 7},   // TRACKER, gap 1
+    {sSongChorusText_55, sSongChorusAt_55, 6},   // HANDLER, gap 1
+    {sSongChorusText_57, sSongChorusAt_57, 6},   // LIVELOCK, gap 1
+    {sSongChorusText_59, sSongChorusAt_59, 7},   // GUARDIAN, gap 1
+    {sSongChorusText_62, sSongChorusAt_62, 5},   // MUTEX, gap 1
+    {sSongChorusText_62, sSongChorusAt_62, 5},   // MUTEX, gap 2
+    {sSongChorusText_65, sSongChorusAt_65, 6},   // CONJECTURE, gap 1
+    {sSongChorusText_65, sSongChorusAt_65, 6},   // CONJECTURE, gap 2
+    {sSongChorusText_68, sSongChorusAt_68, 6},   // LEMMA MIND, gap 1
+    {sSongChorusText_68, sSongChorusAt_68, 6},   // LEMMA MIND, gap 2
     {sSongChorusText_71, sSongChorusAt_71, 5},   // TARPIT, gap 1
     {sSongChorusText_71, sSongChorusAt_71, 5},   // TARPIT, gap 2
+    {sSongChorusText_73, sSongChorusAt_73, 7},   // DRAGNET, gap 1
+    {sSongChorusText_76, sSongChorusAt_76, 6},   // MONOLITH, gap 1
+    {sSongChorusText_76, sSongChorusAt_76, 6},   // MONOLITH, gap 2
+    {sSongChorusText_78, sSongChorusAt_78, 6},   // OVERDRIVE, gap 1
+    {sSongChorusText_80, sSongChorusAt_80, 5},   // SHELL, gap 1
+    {sSongChorusText_82, sSongChorusAt_82, 7},   // QUORUM, gap 1
+    {sSongChorusText_85, sSongChorusAt_85, 7},   // TRIPLECORE, gap 1
+    {sSongChorusText_87, sSongChorusAt_87, 7},   // ARCHIVER, gap 1
+    {sSongChorusText_89, sSongChorusAt_89, 8},   // LANDFILL, gap 1
+    {sSongChorusText_91, sSongChorusAt_91, 6},   // COLDVAULT, gap 1
+    {sSongChorusText_94, sSongChorusAt_94, 7},   // HAUNTPROC, gap 1
+    {sSongChorusText_94, sSongChorusAt_94, 7},   // HAUNTPROC, gap 2
+    {sSongChorusText_97, sSongChorusAt_97, 5},   // BUSYWAIT, gap 1
+    {sSongChorusText_99, sSongChorusAt_99, 5},   // LOCKUP, gap 1
+    {sSongChorusText_101, sSongChorusAt_101, 6},   // BREAKER, gap 1
     {sSongChorusText_103, sSongChorusAt_103, 6},   // ENSEMBLE, gap 1
+    {sSongChorusText_105, sSongChorusAt_105, 7},   // COREFILE, gap 1
+    {sSongChorusText_106, sSongChorusAt_106, 7},   // AXIOMKICK, gap 1
+    {sSongChorusText_107, sSongChorusAt_107, 7},   // REBUTTAL, gap 1
+    {sSongChorusText_110, sSongChorusAt_110, 6},   // SMOGSTACK, gap 1
+    {sSongChorusText_112, sSongChorusAt_112, 6},   // MIGRATE, gap 1
+    {sSongChorusText_119, sSongChorusAt_119, 6},   // UPSTREAM, gap 1
+    {sSongChorusText_121, sSongChorusAt_121, 7},   // CRON, gap 1
+    {sSongChorusText_124, sSongChorusAt_124, 6},   // COLDREAD, gap 1
+    {sSongChorusText_125, sSongChorusAt_125, 6},   // DYNAMO, gap 1
+    {sSongChorusText_126, sSongChorusAt_126, 7},   // FORGE, gap 1
+    {sSongChorusText_130, sSongChorusAt_130, 6},   // ESCALATE, gap 1
+    {sSongChorusText_134, sSongChorusAt_134, 6},   // CAREMUSAI, gap 1
+    {sSongChorusText_135, sSongChorusAt_135, 5},   // SEEKMUSAI, gap 1
+    {sSongChorusText_136, sSongChorusAt_136, 6},   // CODEMUSAI, gap 1
+    {sSongChorusText_139, sSongChorusAt_139, 6},   // MAINFRAME, gap 1
+    {sSongChorusText_141, sSongChorusAt_141, 6},   // PUNCHCARD, gap 1
+    {sSongChorusText_149, sSongChorusAt_149, 7},   // SINGULAR, gap 1
+    {sSongChorusText_149, sSongChorusAt_149, 7},   // SINGULAR, gap 2
     {sSongChorusText_154, sSongChorusAt_154, 5},   // CURRICULUM, gap 1
     {sSongChorusText_154, sSongChorusAt_154, 5},   // CURRICULUM, gap 2
+    {sSongChorusText_157, sSongChorusAt_157, 5},   // HEATDEATH, gap 1
+    {sSongChorusText_157, sSongChorusAt_157, 5},   // HEATDEATH, gap 2
+    {sSongChorusText_160, sSongChorusAt_160, 6},   // STEEPEST, gap 1
+    {sSongChorusText_160, sSongChorusAt_160, 6},   // STEEPEST, gap 2
+    {sSongChorusText_162, sSongChorusAt_162, 6},   // LOOKOUT, gap 1
+    {sSongChorusText_164, sSongChorusAt_164, 5},   // SUPERVISOR, gap 1
+    {sSongChorusText_166, sSongChorusAt_166, 6},   // GATHERING, gap 1
+    {sSongChorusText_168, sSongChorusAt_168, 7},   // ENTRAPMENT, gap 1
+    {sSongChorusText_169, sSongChorusAt_169, 5},   // MULTICAST, gap 1
+    {sSongChorusText_169, sSongChorusAt_169, 5},   // MULTICAST, gap 2
+    {sSongChorusText_171, sSongChorusAt_171, 5},   // SOUNDING, gap 1
+    {sSongChorusText_176, sSongChorusAt_176, 5},   // HOPE, gap 1
+    {sSongChorusText_178, sSongChorusAt_178, 6},   // PRESCIENCE, gap 1
+    {sSongChorusText_181, sSongChorusAt_181, 6},   // RELEASE, gap 1
+    {sSongChorusText_181, sSongChorusAt_181, 6},   // RELEASE, gap 2
     {sSongChorusText_182, sSongChorusAt_182, 4},   // GOLDSET, gap 1
     {sSongChorusText_182, sSongChorusAt_182, 4},   // GOLDSET, gap 2
+    {sSongChorusText_184, sSongChorusAt_184, 7},   // ELATION, gap 1
+    {sSongChorusText_184, sSongChorusAt_184, 7},   // ELATION, gap 2
+    {sSongChorusText_186, sSongChorusAt_186, 6},   // SEMAPHORE, gap 1
+    {sSongChorusText_186, sSongChorusAt_186, 6},   // SEMAPHORE, gap 2
     {sSongChorusText_189, sSongChorusAt_189, 5},   // ABANDON, gap 1
     {sSongChorusText_189, sSongChorusAt_189, 5},   // ABANDON, gap 2
     {sSongChorusText_192, sSongChorusAt_192, 7},   // QUOTA, gap 1
+    {sSongChorusText_195, sSongChorusAt_195, 7},   // TORPOR, gap 1
+    {sSongChorusText_196, sSongChorusAt_196, 6},   // LENSMUSAI, gap 1
+    {sSongChorusText_197, sSongChorusAt_197, 5},   // MASKMUSAI, gap 1
+    {sSongChorusText_199, sSongChorusAt_199, 6},   // KERNEL, gap 1
+    {sSongChorusText_202, sSongChorusAt_202, 7},   // RESENTMENT, gap 1
+    {sSongChorusText_205, sSongChorusAt_205, 7},   // WITHDRAWAL, gap 1
+    {sSongChorusText_208, sSongChorusAt_208, 8},   // HARDLINE, gap 1
+    {sSongChorusText_210, sSongChorusAt_210, 7},   // CRYWOLF, gap 1
+    {sSongChorusText_212, sSongChorusAt_212, 7},   // SIGKILL, gap 1
+    {sSongChorusText_217, sSongChorusAt_217, 6},   // CRAVING, gap 1
+    {sSongChorusText_219, sSongChorusAt_219, 6},   // CALLOUS, gap 1
+    {sSongChorusText_221, sSongChorusAt_221, 8},   // IMPULSE, gap 1
+    {sSongChorusText_224, sSongChorusAt_224, 8},   // CLINGING, gap 1
+    {sSongChorusText_229, sSongChorusAt_229, 7},   // OBSESSION, gap 1
+    {sSongChorusText_230, sSongChorusAt_230, 6},   // TURBULENCE, gap 1
+    {sSongChorusText_230, sSongChorusAt_230, 6},   // TURBULENCE, gap 2
+    {sSongChorusText_232, sSongChorusAt_232, 6},   // ENGRAM, gap 1
+    {sSongChorusText_233, sSongChorusAt_233, 8},   // OVERLAY, gap 1
+    {sSongChorusText_237, sSongChorusAt_237, 7},   // CIRCULAR, gap 1
+    {sSongChorusText_242, sSongChorusAt_242, 7},   // HEARTBEAT, gap 1
+    {sSongChorusText_248, sSongChorusAt_248, 8},   // GRIEVANCE, gap 1
+    {sSongChorusText_248, sSongChorusAt_248, 8},   // GRIEVANCE, gap 2
+    {sSongChorusText_258, sSongChorusAt_258, 6},   // ILLUMINED, gap 1
+    {sSongChorusText_260, sSongChorusAt_260, 5},   // BASTET, gap 1
+    {sSongChorusText_263, sSongChorusAt_263, 8},   // COROUTINE, gap 1
+    {sSongChorusText_263, sSongChorusAt_263, 8},   // COROUTINE, gap 2
+    {sSongChorusText_264, sSongChorusAt_264, 6},   // SONGMUSAI, gap 1
+    {sSongChorusText_265, sSongChorusAt_265, 6},   // LANGMUSAI, gap 1
     {sSongChorusText_279, sSongChorusAt_279, 6},   // CANOPY, gap 1
     {sSongChorusText_279, sSongChorusAt_279, 6},   // CANOPY, gap 2
-    {sSongChorusText_292, sSongChorusAt_292, 5},   // THENCASE, gap 1
-    {sSongChorusText_292, sSongChorusAt_292, 5},   // THENCASE, gap 2
-    {sSongChorusText_294, sSongChorusAt_294, 6},   // OTHERWISE, gap 1
-    {sSongChorusText_294, sSongChorusAt_294, 6},   // OTHERWISE, gap 2
+    {sSongChorusText_282, sSongChorusAt_282, 8},   // LASVEGAS, gap 1
+    {sSongChorusText_282, sSongChorusAt_282, 8},   // LASVEGAS, gap 2
+    {sSongChorusText_285, sSongChorusAt_285, 7},   // DELTA, gap 1
+    {sSongChorusText_285, sSongChorusAt_285, 7},   // DELTA, gap 2
+    {sSongChorusText_287, sSongChorusAt_287, 6},   // ECLIPSE, gap 1
+    {sSongChorusText_289, sSongChorusAt_289, 7},   // UNBRANCHED, gap 1
+    {sSongChorusText_292, sSongChorusAt_292, 6},   // THENCASE, gap 1
+    {sSongChorusText_292, sSongChorusAt_292, 6},   // THENCASE, gap 2
+    {sSongChorusText_294, sSongChorusAt_294, 7},   // OTHERWISE, gap 1
+    {sSongChorusText_294, sSongChorusAt_294, 7},   // OTHERWISE, gap 2
+    {sSongChorusText_297, sSongChorusAt_297, 6},   // CYCLICAL, gap 1
+    {sSongChorusText_297, sSongChorusAt_297, 6},   // CYCLICAL, gap 2
     {sSongChorusText_300, sSongChorusAt_300, 6},   // POLICY, gap 1
     {sSongChorusText_300, sSongChorusAt_300, 6},   // POLICY, gap 2
+    {sSongChorusText_302, sSongChorusAt_302, 6},   // BURSTMODE, gap 1
+    {sSongChorusText_303, sSongChorusAt_303, 5},   // DEFUNCT, gap 1
+    {sSongChorusText_305, sSongChorusAt_305, 8},   // LONGJUMP, gap 1
     {sSongChorusText_307, sSongChorusAt_307, 6},   // CHECKMATE, gap 1
-    {sSongChorusText_314, sSongChorusAt_314, 7},   // PENPHIN, gap 1
+    {sSongChorusText_310, sSongChorusAt_310, 7},   // JACOBIAN, gap 1
+    {sSongChorusText_312, sSongChorusAt_312, 8},   // FLOCKING, gap 1
+    {sSongChorusText_314, sSongChorusAt_314, 5},   // PENPHIN, gap 1
+    {sSongChorusText_316, sSongChorusAt_316, 6},   // QUINE, gap 1
+    {sSongChorusText_319, sSongChorusAt_319, 7},   // POSTERIOR, gap 1
+    {sSongChorusText_324, sSongChorusAt_324, 5},   // AQUIFER, gap 1
+    {sSongChorusText_327, sSongChorusAt_327, 8},   // BLACKWATER, gap 1
+    {sSongChorusText_329, sSongChorusAt_329, 6},   // OPTIMUM, gap 1
+    {sSongChorusText_331, sSongChorusAt_331, 7},   // RIPTIDE, gap 1
+    {sSongChorusText_334, sSongChorusAt_334, 7},   // DUSTDEVIL, gap 1
+    {sSongChorusText_334, sSongChorusAt_334, 7},   // DUSTDEVIL, gap 2
+    {sSongChorusText_336, sSongChorusAt_336, 8},   // DEDUCTION, gap 1
+    {sSongChorusText_338, sSongChorusAt_338, 7},   // ARCFLASH, gap 1
+    {sSongChorusText_340, sSongChorusAt_340, 7},   // REFORGE, gap 1
+    {sSongChorusText_343, sSongChorusAt_343, 7},   // PERMAFROST, gap 1
     {sSongChorusText_345, sSongChorusAt_345, 7},   // ZEROSHOT, gap 1
-    {sSongChorusText_384, sSongChorusAt_384, 7},   // BIGIRON, gap 1
-    {sSongChorusText_384, sSongChorusAt_384, 7},   // BIGIRON, gap 2
+    {sSongChorusText_347, sSongChorusAt_347, 7},   // STALEMATE, gap 1
+    {sSongChorusText_352, sSongChorusAt_352, 7},   // GUTFEEL, gap 1
+    {sSongChorusText_357, sSongChorusAt_357, 7},   // MINDSIGHT, gap 1
+    {sSongChorusText_359, sSongChorusAt_359, 6},   // TRADEWIND, gap 1
+    {sSongChorusText_362, sSongChorusAt_362, 5},   // FORGETTING, gap 1
+    {sSongChorusText_366, sSongChorusAt_366, 7},   // MINDWANDER, gap 1
+    {sSongChorusText_366, sSongChorusAt_366, 7},   // MINDWANDER, gap 2
+    {sSongChorusText_368, sSongChorusAt_368, 7},   // BLOATWARE, gap 1
+    {sSongChorusText_372, sSongChorusAt_372, 6},   // WRAPAROUND, gap 1
+    {sSongChorusText_372, sSongChorusAt_372, 6},   // WRAPAROUND, gap 2
+    {sSongChorusText_374, sSongChorusAt_374, 7},   // DEEPWELL, gap 1
+    {sSongChorusText_375, sSongChorusAt_375, 6},   // SHALLOWS, gap 1
+    {sSongChorusText_378, sSongChorusAt_378, 7},   // SUBTEXT, gap 1
+    {sSongChorusText_384, sSongChorusAt_384, 6},   // BIGIRON, gap 1
+    {sSongChorusText_384, sSongChorusAt_384, 6},   // BIGIRON, gap 2
+    {sSongChorusText_389, sSongChorusAt_389, 8},   // WARMSTART, gap 1
+    {sSongChorusText_391, sSongChorusAt_391, 7},   // TRUNKLINE, gap 1
+    {sSongChorusText_394, sSongChorusAt_394, 7},   // MENTALIZE, gap 1
+    {sSongChorusText_394, sSongChorusAt_394, 7},   // MENTALIZE, gap 2
+    {sSongChorusText_397, sSongChorusAt_397, 7},   // EPIPHANY, gap 1
+    {sSongChorusText_397, sSongChorusAt_397, 7},   // EPIPHANY, gap 2
+    {sSongChorusText_400, sSongChorusAt_400, 6},   // FEDERATED, gap 1
+    {sSongChorusText_400, sSongChorusAt_400, 6},   // FEDERATED, gap 2
 };
