@@ -2043,6 +2043,12 @@
 #define FLAG_WORLD_MAP_SCORN_SOLUTIONS       (DAEMONS_FLAGS_START + 0x2F1)
 #define FLAG_WORLD_MAP_ERRATA                (DAEMONS_FLAGS_START + 0x2F2)
 
+//  T-657 (the user, 2026-12-05, by multiple choice): PARALLAX, bible 9.40's "the player who comes to hold both" --
+//  set the first time a field message box shows words alone, and the first time one shows the islands' pictures.
+//  Parallax_Held() (field_message_box.c) is both. Nothing is shown; a later understanding or reward may read it.
+#define FLAG_HEARD_WORDS                     (DAEMONS_FLAGS_START + 0x330)
+#define FLAG_HEARD_PICTURES                  (DAEMONS_FLAGS_START + 0x331)
+
 #define DAEMONS_FLAGS_COUNT           0x400
 #define DAEMONS_FLAGS_END             (DAEMONS_FLAGS_START + DAEMONS_FLAGS_COUNT - 1)
 #define DAEMONS_FLAGS_SIZE            (DAEMONS_FLAGS_COUNT / 8)

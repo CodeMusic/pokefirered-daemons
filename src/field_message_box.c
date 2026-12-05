@@ -5,8 +5,13 @@
 #include "quest_log.h"
 #include "script.h"
 #include "text_window.h"
+#include "event_data.h"
+#include "string_util.h"
+#include "constants/flags.h"
 
 static EWRAM_DATA u8 sMessageBoxType = 0;
+
+static void NoteParallax(const u8 *str);
 
 //  T-179, R = AGAIN. FRLG keeps no history at all: a mistimed A loses a line for good, and in a game
 //  this dense with writing some of those lines are the only place a thing is said. The EXPANDED text is
@@ -126,8 +131,47 @@ static void ExpandStringAndStartDrawFieldMessageBox(const u8 *str)
             sLastMessage[i] = gStringVar4[i];
         sLastMessage[i] = EOS;
     }
+    NoteParallax(gStringVar4);
     AddTextPrinterDiffStyle(TRUE);
     CreateTask_DrawFieldMessageBox();
+}
+
+//  T-657, PARALLAX (bible 9.40; the user, 2026-12-05): two eyes, and no blind spot. A box that shows the islands'
+//  pictures sets FLAG_HEARD_PICTURES, one in words alone FLAG_HEARD_WORDS; a player who holds both flags holds both
+//  ways of speaking. Walked code by code, so a control code's argument is never read as a picture. A replay of the
+//  quest log sets nothing: it is the last session told again, not heard.
+static void NoteParallax(const u8 *str)
+{
+    bool8 pictures = FALSE;
+
+    if (QL_IS_PLAYBACK_STATE)
+        return;
+    while (*str != EOS)
+    {
+        if (*str == EXT_CTRL_CODE_BEGIN)
+        {
+            str++;
+            if (*str == EXT_CTRL_CODE_EMOJI)
+            {
+                pictures = TRUE;
+                break;
+            }
+            str += GetExtCtrlCodeLength(*str);
+        }
+        else
+        {
+            str++;
+        }
+    }
+    if (pictures)
+        FlagSet(FLAG_HEARD_PICTURES);
+    else
+        FlagSet(FLAG_HEARD_WORDS);
+}
+
+bool8 Parallax_Held(void)
+{
+    return FlagGet(FLAG_HEARD_WORDS) && FlagGet(FLAG_HEARD_PICTURES);
 }
 
 static void StartDrawFieldMessageBox(void)

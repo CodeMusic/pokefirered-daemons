@@ -17,5 +17,6 @@ bool8 IsFieldMessageBoxHidden(void);
 u8 GetFieldMessageBoxType(void);
 void InitFieldMessageBox(void);
 const u8 *GetLastFieldMessage(void);      // T-179: the line R says again, or NULL before any
+bool8 Parallax_Held(void);                // T-657: the player has been spoken to in words and in pictures
 
 #endif // GUARD_FIELD_MESSAGE_BOX_H
