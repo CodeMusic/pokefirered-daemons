@@ -1,89 +1,110 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_MiahIntro::
-    .string "Kyahaha!\n"
-    .string "I'll flick you away effortlessly!$"
+    .string "{E_SMILE}{E_SMILE}!\n"
+    .string "{E_HAND} {E_YOU}{E_ARROW_RIGHT}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_MiahDefeat::
-    .string "Tch!\n"
-    .string "Too strong for me!$"
+    .string "…!\n"
+    .string "{E_YOU}{E_STRONG}{E_BIG}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_MiahPostBattle::
-    .string "What's that?\n"
-    .string "I don't act the way I look?\p"
-    .string "Heh, that's a part of my strategy!$"
+    .string "?\p"
+    .string "{E_ME}{E_EYE} {E_ME}{E_MIND}\n"
+    .string "{E_NO}?\p"
+    .string "{E_SMILE} {E_ME}{E_GAME}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_MasonIntro::
-    .string "Howdy!\n"
-    .string "Are you a member of my fan club?$"
+    .string "{E_HAND}!\n"
+    .string "{E_YOU} {E_ME}{E_HEART}{E_PEOPLE}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_MasonDefeat::
-    .string "Oh, so you're not a fan…\p"
-    .string "Well, I can change that.\n"
-    .string "Let me sing for you!$"
+    .string "…{E_YOU}{E_HEART}{E_NO}…\p"
+    .string "{E_SMILE}\n"
+    .string "{E_ME}{E_MUSIC} {E_YOU}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_MasonPostBattle::
-    .string "Lalalah… My DAEMONS, I send them\n"
-    .string "out, all the girls scream and\l"
-    .string "shout!$"
+    .string "{E_MUSIC}{E_MUSIC}{E_MUSIC}…\p"
+    .string "{E_ME}{E_DAEMON} {E_ARROW_RIGHT}\n"
+    .string "{E_PEOPLE} {E_MOUTH}!!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasIntro::
-    .string "This island is too spread out…\n"
-    .string "It's not easy patrolling the place.$"
+    .string "{E_ISLAND} {E_BIG}{E_BIG}…\n"
+    .string "{E_ME}{E_WALK}{E_WALK}{E_WALK}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasDefeat::
-    .string "Uh-huh…$"
+    .string "{E_YES}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasPostBattle::
-    .string "USERS like you from cities, they\n"
-    .string "sure are tough.\p"
-    .string "You'll be headed for the TOWER,\n"
-    .string "won't you?$"
+    .string "{E_MANY}{E_HOME}{E_PEOPLE} {E_STRONG}\p"
+    .string "{E_YOU} {E_HOME}{E_ARROW_UP}{E_ARROW_UP}\n"
+    .string "{E_ARROW_RIGHT}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineIntro::
-    .string "I punish people who abuse DAEMON!$"
+    .string "{E_PERSON}{E_HAND} {E_DAEMON}{E_FROWN}\n"
+    .string "{E_ME}{E_FIGHT}{E_PERSON}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineDefeat::
-    .string "You don't seem to be a problem\n"
-    .string "USER.$"
+    .string "{E_YOU} {E_GOOD}\n"
+    .string "{E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_MadelinePostBattle::
-    .string "If you treat your DAEMON with\n"
-    .string "kindness, they'll understand.$"
+    .string "{E_YOU}{E_HEART} {E_DAEMON}\n"
+    .string "{E_DAEMON}{E_MIND} {E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_EveIntro::
-    .string "EVE: I'll team up with JON and\n"
-    .string "battle together.$"
+    .string "EVE: {E_ME}JON {E_TOGETHER}\n"
+    .string "{E_FIGHT}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_EveDefeat::
-    .string "EVE: Me and JON, we lost.\n"
-    .string "Ehehe.$"
+    .string "EVE: {E_ME}JON {E_LOSE}\n"
+    .string "{E_SMILE}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_EvePostBattle::
-    .string "EVE: I'm going to work harder with\n"
-    .string "JON.$"
+    .string "EVE: {E_ME}JON\n"
+    .string "{E_STRONG}{E_STRONG} {E_TIME_FUTURE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_EveNotEnoughMons::
-    .string "EVE: I want to team up with JON\n"
-    .string "when I battle you.\p"
-    .string "Come back with two DAEMONS, okay?$"
+    .string "EVE: {E_ME}JON {E_TOGETHER}\p"
+    .string "{E_DAEMON}{E_DAEMON} {E_YES}\n"
+    .string "{E_DAEMON} {E_NO}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_JonIntro::
-    .string "JON: When I'm with EVE, it feels\n"
-    .string "like we could never lose.$"
+    .string "JON: {E_ME}EVE {E_TOGETHER}\n"
+    .string "{E_LOSE}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_JonDefeat::
-    .string "JON: When I'm with EVE,\n"
-    .string "it doesn't feel like I've lost!$"
+    .string "JON: {E_ME}EVE {E_TOGETHER}\n"
+    .string "{E_LOSE}…{E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_JonPostBattle::
-    .string "JON: When I'm with EVE, I feel\n"
-    .string "giddy whether I win or lose.\p"
-    .string "It's magical!$"
+    .string "JON: {E_ME}EVE {E_TOGETHER}\n"
+    .string "{E_WIN}{E_SMILE} {E_LOSE}{E_SMILE}\p"
+    .string "{E_STAR}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_JonNotEnoughMons::
-    .string "JON: If it's with EVE, I'll be\n"
-    .string "happy to battle with you.\p"
-    .string "So, I'd like to make it a\n"
-    .string "two-on-two battle, if I may.$"
+    .string "JON: {E_ME}EVE {E_TOGETHER}\n"
+    .string "{E_SMILE}\p"
+    .string "{E_DAEMON}{E_DAEMON} {E_YES}\n"
+    .string "{E_DAEMON} {E_NO}?$"
 
 @  T-324, DRAFT.
 SevenIsland_SevaultCanyon_Entrance_Text_RouteSign::

@@ -1,40 +1,46 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 Text_SwordsDanceTeach::
-    .string "Not many people come out here.\p"
-    .string "If I train here, I'm convinced that\n"
-    .string "I'll get stronger and stronger.\p"
-    .string "Yep, stronger and stronger…\p"
-    .string "How would you like to learn a\n"
-    .string "ROUTINE like that? It is SPIN UP.$"
+    .string "{E_PEOPLE} {E_ARROW_DOWN}{E_NO}\p"
+    .string "{E_ME}{E_FIGHT} {E_ARROW_DOWN}\n"
+    .string "{E_STRONG}{E_STRONG}{E_STRONG}\p"
+    .string "{E_STRONG}{E_STRONG}…\p"
+    .string "{E_ME}{E_FIGHT}{E_ARROW_RIGHT}\n"
+    .string "SPIN UP\l"
+    .string "{E_YOU}{E_DAEMON}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 Text_SwordsDanceDeclined::
-    .string "Well, that's fine, too.$"
+    .string "…{E_GOOD} {E_GOOD}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 Text_SwordsDanceWhichMon::
-    .string "All right, pick which DAEMON I\n"
-    .string "should teach it to.$"
+    .string "{E_DAEMON}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 Text_SwordsDanceTaught::
-    .string "If only we could keep getting\n"
-    .string "stronger and stronger, eh?$"
+    .string "{E_STRONG}{E_STRONG}{E_STRONG}\n"
+    .string "{E_TIME_FUTURE} {E_STAR}…?$"
 
 SevenIsland_Text_IslandSign::
     .string "SEVEN ISLAND\n"
     .string "Ruins, and a tower\l"
     .string "somebody built later$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_Text_IslandsMadeInSevenDays::
-    .string "These islands are called THE\n"
-    .string "MARGINS because they are what was\l"
-    .string "left over.\p"
-    .string "…Or at least that's what the young\n"
-    .string "people believe.\p"
-    .string "The truth is, they are so named\n"
-    .string "because the mainland ran out of\l"
-    .string "paper before it ran out of islands.$"
+    .string "THE MARGINS\p"
+    .string "{E_ISLAND}{E_ISLAND} {E_BREAK}…\p"
+    .string "…{E_CHILD}{E_CHILD} {E_MIND}{E_YES}\p"
+    .string "{E_NO}{E_NO}…\p"
+    .string "{E_MANY}{E_HOME} {E_HAND}{E_BOOK}\n"
+    .string "{E_BOOK}{E_BOOK} {E_BOOK}{E_NO}\p"
+    .string "{E_ISLAND}{E_ISLAND}{E_ISLAND}\n"
+    .string "{E_ISLAND} {E_BOOK}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_Text_IslandVirtuallyUntouched::
-    .string "This island has been left virtually\n"
-    .string "untouched in its natural state.\p"
-    .string "It could be a little difficult to\n"
-    .string "hike around because of that.$"
+    .string "{E_ISLAND} {E_HAND}{E_NO}\n"
+    .string "{E_TIME_PAST}{E_TIME_NOW}\p"
+    .string "{E_WALK} {E_ARROW_UP}{E_ARROW_DOWN}\n"
+    .string "{E_WALK}…{E_FROWN}$"
 

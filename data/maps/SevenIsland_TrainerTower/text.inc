@@ -1,27 +1,32 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TrainerTower_Text_DarioIntro::
-    .string "I sensed your approach.$"
+    .string "{E_ME}{E_MIND} {E_YOU}{E_WALK}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TrainerTower_Text_DarioDefeat::
-    .string "Give up…$"
+    .string "{E_HAND}{E_ARROW_DOWN}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TrainerTower_Text_DarioPostBattle::
-    .string "In your future, I sense that you\n"
-    .string "will meet many others.\p"
-    .string "I think you will be linked to each\n"
-    .string "other by a strange power.$"
+    .string "{E_YOU}{E_TIME_FUTURE}\n"
+    .string "{E_PEOPLE}{E_PEOPLE}{E_PEOPLE}\p"
+    .string "{E_YOU} {E_PEOPLE}\n"
+    .string "{E_LINK}{E_STAR}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TrainerTower_Text_RodetteIntro::
-    .string "Somewhere on this island, peculiar\n"
-    .string "DAEMONS are sleeping.$"
+    .string "{E_ISLAND}{E_ARROW_DOWN}\n"
+    .string "{E_DAEMON}? {E_SLEEP}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TrainerTower_Text_RodetteDefeat::
-    .string "What an amazing USER!$"
+    .string "{E_YOU} {E_STAR}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TrainerTower_Text_RodettePostBattle::
-    .string "Somewhere on this island, peculiar\n"
-    .string "DAEMONS are sleeping.\p"
-    .string "Could it be that they're waiting for\n"
-    .string "you?$"
+    .string "{E_ISLAND}{E_ARROW_DOWN}\n"
+    .string "{E_DAEMON}? {E_SLEEP}\p"
+    .string "{E_DAEMON} {E_WAIT}{E_YOU}?$"
 
 @  T-324, DRAFT.
 SevenIsland_TrainerTower_Text_TrainerTowerSign::

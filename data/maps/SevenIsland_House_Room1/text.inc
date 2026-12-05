@@ -1,51 +1,52 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_House_Room1_Text_OnlyEnjoymentWatchingBattles::
-    .string "I may not look like much now, but\n"
-    .string "when I was younger…\p"
-    .string "I flew everywhere, challenging\n"
-    .string "USERS wherever I found them.\p"
-    .string "Now, my only source of enjoyment\n"
-    .string "is reminiscing about the past while\l"
-    .string "watching battles.$"
+    .string "{E_ME}{E_ELDER}…\p"
+    .string "{E_TIME_PAST} {E_ME}{E_BIRD}{E_ARROW_RIGHT}\n"
+    .string "{E_FIGHT}{E_FIGHT}{E_FIGHT} {E_MANY}{E_ISLAND}\p"
+    .string "{E_TIME_NOW} {E_ME}{E_EYE}{E_FIGHT}\n"
+    .string "{E_TIME_PAST} {E_MIND}{E_SMILE}$"
 
 SevenIsland_House_Room1_Text_SlightBreezeAroundBox::
     .string "There is a slight breeze blowing\n"
     .string "around the box.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_House_Room1_Text_ChallengeVisitingTrainer::
-    .string "Ah! Welcome, my friend!\p"
-    .string "Let me tell you something. There's\n"
-    .string "a hidden room in the basement.\p"
-    .string "A USER named {STR_VAR_1} is waiting\n"
-    .string "there now.\p"
-    .string "Tell me, you did come to challenge\n"
-    .string "{STR_VAR_1}, am I right?$"
+    .string "! {E_TOGETHER}{E_PERSON}!\p"
+    .string "{E_HOME}{E_ARROW_DOWN} {E_HOME}\n"
+    .string "{E_EYE}{E_NO}…\p"
+    .string "{STR_VAR_1} {E_ARROW_DOWN}{E_WAIT}\p"
+    .string "{E_YOU}{E_FIGHT} {STR_VAR_1}\n"
+    .string "{E_YES}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_House_Room1_Text_OhYouWontBattle::
-    .string "Oh…\n"
-    .string "You won't battle…\p"
-    .string "I see, I see.\n"
-    .string "… …\p"
-    .string "Well, perhaps if you change your\n"
-    .string "mind, do come back.$"
+    .string "…\n"
+    .string "{E_FIGHT}{E_NO}…\p"
+    .string "{E_YES}{E_YES}\n"
+    .string "……\p"
+    .string "{E_TIME_FUTURE} {E_YOU}{E_MIND}{E_AGAIN}\n"
+    .string "{E_HOME} {E_AGAIN}{E_SMILE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_House_Room1_Text_LimitThreeMonsPerSide::
-    .string "Ah! You will battle for me?\p"
-    .string "It was worth my time moving the\n"
-    .string "box aside, then.\p"
-    .string "… … But there is one slight\n"
-    .string "problem.\p"
-    .string "This hidden room is not built very\n"
-    .string "sturdy.\p"
-    .string "Can I get you to limit it to\n"
-    .string "battles of three DAEMONS per side?$"
+    .string "! {E_YOU}{E_FIGHT}!\p"
+    .string "{E_ME}{E_HAND} {E_GIFT}{E_ARROW_RIGHT}\n"
+    .string "{E_GOOD}…\p"
+    .string "…… ?\p"
+    .string "{E_HOME}{E_ARROW_DOWN} {E_STRONG}{E_NO}\p"
+    .string "{E_DAEMON}{E_DAEMON}{E_DAEMON}\n"
+    .string "{E_FIGHT}\l"
+    .string "{E_DAEMON}{E_DAEMON}{E_DAEMON} {E_YES}?$"
 
 SevenIsland_House_Room1_Text_SaveProgressBeforeBattle::
     .string "Fine! Before your battle, would\n"
     .string "you like to save your game?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_House_Room1_Text_DontHoldAnythingBack::
-    .string "All right.\n"
-    .string "Don't hold anything back!$"
+    .string "{E_YES}!\n"
+    .string "{E_STRONG}{E_STRONG}{E_STRONG}!$"
 
 @ Unused
 SevenIsland_House_Room1_Text_StrVar1_1::
@@ -54,40 +55,39 @@ SevenIsland_House_Room1_Text_StrVar1_1::
 SevenIsland_House_Room2_Text_MatchEndedUpDraw::
     .string "The match ended up a draw.$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_House_Room1_Text_DrawWasIt::
-    .string "A draw, was it?\p"
-    .string "However, let me say that it was\n"
-    .string "a worthy spectacle.\p"
-    .string "I'd say it was a wonderful battle\n"
-    .string "with a real sense of depth!$"
+    .string "{E_WIN}{E_NO} {E_LOSE}{E_NO}?\p"
+    .string "…{E_EYE} {E_GOOD}\p"
+    .string "{E_FIGHT}{E_GOOD} {E_ARROW_DOWN}{E_ARROW_DOWN}!$"
 
 @ Unused
 SevenIsland_House_Room1_Text_StrVar1_2::
     .string "{STR_VAR_1}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_House_Room1_Text_AstoundingBattle::
-    .string "Bravo!\p"
-    .string "Bravo, indeed!\n"
-    .string "What an astounding battle!\p"
-    .string "It was so astounding, why, it keeps\n"
-    .string "filling my eyes with tears!\p"
-    .string "The thrust and parry of expertly\n"
-    .string "used techniques!\p"
-    .string "The clash of power upon power!\p"
-    .string "Yes!\n"
-    .string "It was sheer magnificence!$"
+    .string "{E_HAND}{E_HAND}!\p"
+    .string "{E_HAND}{E_HAND}!\n"
+    .string "{E_FIGHT} {E_STAR}!\p"
+    .string "{E_EYE} {E_TEAR}{E_TEAR}{E_TEAR}\p"
+    .string "{E_FIGHT}{E_ARROW_RIGHT} {E_FIGHT}{E_ARROW_LEFT}!\p"
+    .string "{E_STRONG} {E_STRONG}!\p"
+    .string "{E_YES}!\n"
+    .string "{E_STAR}{E_STAR}{E_STAR}!$"
 
 @ Unused
 SevenIsland_House_Room1_Text_StrVar1_3::
     .string "{STR_VAR_1}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_House_Room1_Text_FeelYourDisappointment::
-    .string "Too bad!\n"
-    .string "I feel your disappointment.\p"
-    .string "However, that disappointment is\n"
-    .string "what will make you better.\p"
-    .string "Use it, learn from it, and make it\n"
-    .string "motivate you to seek greatness.\p"
-    .string "Forget not this disappointment\n"
-    .string "and redouble your training!$"
+    .string "{E_FROWN}!\n"
+    .string "{E_ME}{E_HEART} {E_YOU}{E_FROWN}\p"
+    .string "{E_FROWN} {E_YOU}{E_STRONG}\n"
+    .string "{E_TIME_FUTURE}\p"
+    .string "{E_FROWN} {E_BOOK}{E_MIND}\n"
+    .string "{E_STAR}{E_ARROW_UP}\p"
+    .string "{E_MIND} {E_FROWN}\n"
+    .string "{E_FIGHT}{E_AGAIN}{E_AGAIN}!$"
 

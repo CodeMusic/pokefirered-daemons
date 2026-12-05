@@ -960,86 +960,104 @@ SixIsland_RuinValley_Text_HectorRematchIntro::
 	.string "{E_ME} {E_ISLAND}\n"
 	.string "{E_EYE}{E_EYE} {E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TrainerTower_Text_DarioRematchIntro::
-	.string "I sensed your approach.$"
+	.string "{E_ME}{E_MIND} {E_YOU}{E_WALK}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TrainerTower_Text_RodetteRematchIntro::
-	.string "Somewhere on this island, peculiar\n"
-	.string "DAEMONS are sleeping.$"
+	.string "{E_ISLAND}{E_ARROW_DOWN}\n"
+	.string "{E_DAEMON}? {E_SLEEP}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_MiahRematchIntro::
-	.string "Kyahaha!\p"
-	.string "Coming back won't change a thing.\n"
-	.string "I'll flick you away effortlessly!$"
+	.string "{E_SMILE}{E_SMILE}!\p"
+	.string "{E_YOU}{E_AGAIN} {E_NO}{E_NO}\p"
+	.string "{E_HAND} {E_YOU}{E_ARROW_RIGHT}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_MasonRematchIntro::
-	.string "Howdy! You're a member of my\n"
-	.string "fan club, isn't that right?$"
+	.string "{E_HAND}!\n"
+	.string "{E_YOU} {E_ME}{E_HEART}{E_PEOPLE}\l"
+	.string "{E_YES}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_NicolasRematchIntro::
-	.string "This island is too spread out…\n"
-	.string "Patrolling the place is a drag…$"
+	.string "{E_ISLAND} {E_BIG}{E_BIG}…\n"
+	.string "{E_ME}{E_WALK}{E_WALK} {E_SLEEP}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_MadelineRematchIntro::
-	.string "I don't forgive people who abuse\n"
-	.string "DAEMON!$"
+	.string "{E_PERSON}{E_HAND} {E_DAEMON}{E_FROWN}\n"
+	.string "{E_ME} {E_NO}{E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_EveRematchIntro::
-	.string "EVE: I'll team up with JON and\n"
-	.string "battle together again.$"
+	.string "EVE: {E_ME}JON {E_TOGETHER}\n"
+	.string "{E_FIGHT}{E_AGAIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Entrance_Text_JonRematchIntro::
-	.string "JON: When I'm with EVE, it feels\n"
-	.string "like we could never lose, not ever.$"
+	.string "JON: {E_ME}EVE {E_TOGETHER}\n"
+	.string "{E_LOSE}{E_NO}{E_NO}{E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_CyndyRematchIntro::
-	.string "Let's have another battle.\n"
-	.string "My conditioning's in top form!$"
+	.string "{E_FIGHT}{E_AGAIN}\n"
+	.string "{E_ME}{E_STRONG} {E_STAR}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_EvanRematchIntro::
-	.string "It doesn't matter if you happen to\n"
-	.string "have the strongest DAEMON…\p"
-	.string "It doesn't mean a thing if you don't\n"
-	.string "know how to use them properly!$"
+	.string "{E_DAEMON}{E_STRONG}{E_STRONG}…\p"
+	.string "{E_MIND}{E_NO} {E_STRONG}{E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_JacksonRematchIntro::
-	.string "I work to protect the environment.\n"
-	.string "In turn, nature protects me!$"
+	.string "{E_ME}{E_HAND} {E_TREE}{E_SEA}\n"
+	.string "{E_TREE}{E_SEA} {E_HAND}{E_ME}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_KatelynRematchIntro::
-	.string "Every time we meet, you have those\n"
-	.string "snazzy shoes on.$"
+	.string "{E_YOU}{E_AGAIN} {E_CLOTHES}{E_ARROW_DOWN}\n"
+	.string "{E_STAR}{E_AGAIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_LeroyRematchIntro::
-	.string "You must have gotten tougher.\n"
-	.string "Let me battle you, please!$"
+	.string "{E_YOU} {E_STRONG}{E_BIG}?\n"
+	.string "{E_FIGHT}{E_AGAIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_MichelleRematchIntro::
-	.string "I was given the best possible\n"
-	.string "education to become this strong.\p"
-	.string "I won't lose this time.\n"
-	.string "Absolutely not!$"
+	.string "{E_ME}{E_BOOK}{E_BOOK}{E_BOOK} {E_STRONG}\p"
+	.string "{E_TIME_NOW} {E_LOSE}{E_NO}\n"
+	.string "{E_NO}{E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_LexRematchIntro::
-	.string "LEX: My darling NYA, together\n"
-	.string "we will win for certain!$"
+	.string "LEX: NYA {E_HEART}\n"
+	.string "{E_TOGETHER} {E_WIN}{E_WIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_NyaRematchIntro::
-	.string "NYA: I won't drag down my mentor\n"
-	.string "LEX! We're going to win!$"
+	.string "NYA: LEX {E_ARROW_DOWN}{E_NO}!\n"
+	.string "{E_WIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_BrandonRematchIntro::
-	.string "Have you discovered anything about\n"
-	.string "this stone chamber?$"
+	.string "{E_ROCK}{E_HOME}\n"
+	.string "{E_YOU}{E_SEARCH} {E_EYE}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_BenjaminRematchIntro::
-	.string "A mystic DAEMON is said to sleep\n"
-	.string "inside here.$"
+	.string "{E_DAEMON}{E_STAR} {E_ARROW_DOWN}\n"
+	.string "{E_SLEEP}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_EdnaRematchIntro::
-	.string "My teacher is showing me how to\n"
-	.string "paint some more.$"
+	.string "{E_BOOK}{E_PERSON} {E_ME}\n"
+	.string "{E_HAND}{E_EYE}{E_AGAIN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_CliffordRematchIntro::
-	.string "Today, in addition to our lesson,\n"
-	.string "we came to see the chamber again.$"
+	.string "{E_TIME_NOW} {E_BOOK}\n"
+	.string "{E_ROCK}{E_HOME} {E_EYE}{E_AGAIN}$"

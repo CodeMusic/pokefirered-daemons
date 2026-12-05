@@ -1,129 +1,150 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_CyndyIntro::
-    .string "My conditioning's in top form!$"
+    .string "{E_ME}{E_STRONG} {E_STAR}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_CyndyDefeat::
-    .string "Huh?\n"
-    .string "Something's not right…$"
+    .string "?\n"
+    .string "{E_ME} {E_GOOD}{E_NO}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_CyndyPostBattle::
-    .string "The way I am now, I may have to\n"
-    .string "hold off on USER TOWER…$"
+    .string "{E_ME}{E_TIME_NOW}…\n"
+    .string "{E_HOME}{E_ARROW_UP}{E_ARROW_UP} {E_WAIT}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_EvanIntro::
-    .string "It doesn't matter if you happen to\n"
-    .string "have the strongest DAEMON…\p"
-    .string "It doesn't mean a thing if you don't\n"
-    .string "know how to use them properly!$"
+    .string "{E_DAEMON}{E_STRONG}{E_STRONG}…\p"
+    .string "{E_MIND}{E_NO} {E_STRONG}{E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_EvanDefeat::
-    .string "You're a master at this.$"
+    .string "{E_YOU} {E_STAR}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_EvanPostBattle::
-    .string "You see them every so often, USERS\n"
-    .string "with awesome DAEMON who have no\l"
-    .string "idea what to do.\p"
-    .string "Before training DAEMON, USERS\n"
-    .string "themselves need to grow up.$"
+    .string "{E_PEOPLE} {E_DAEMON}{E_STRONG}\n"
+    .string "{E_MIND}{E_NO}…\p"
+    .string "{E_PERSON}{E_BIG} {E_TIME_PAST}\n"
+    .string "{E_DAEMON}{E_BIG} {E_TIME_FUTURE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_JacksonIntro::
-    .string "I work to protect the environment.\n"
-    .string "In turn, nature protects me!$"
+    .string "{E_ME}{E_HAND} {E_TREE}{E_SEA}\n"
+    .string "{E_TREE}{E_SEA} {E_HAND}{E_ME}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_JacksonDefeat::
-    .string "Whoa! You're tough!\n"
-    .string "How about protecting me?$"
+    .string "! {E_YOU}{E_STRONG}\n"
+    .string "{E_YOU}{E_HAND} {E_ME}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_JacksonPostBattle::
-    .string "From far out among the stars, our\n"
-    .string "planet is just a drop of water.\p"
-    .string "But we want to protect that drop\n"
-    .string "of water for everyone.$"
+    .string "{E_STAR}{E_STAR}{E_STAR} {E_EYE}{E_ARROW_DOWN}\n"
+    .string "…{E_WATER}\p"
+    .string "{E_ME}{E_HAND} {E_WATER}\n"
+    .string "{E_PEOPLE} {E_MANY}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_KatelynIntro::
-    .string "Those shoes you have are pretty\n"
-    .string "snazzy.$"
+    .string "{E_YOU}{E_CLOTHES}{E_ARROW_DOWN}\n"
+    .string "{E_STAR}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_KatelynDefeat::
-    .string "You're hot stuff in spite of your\n"
-    .string "cute looks.$"
+    .string "{E_YOU} {E_CHILD}{E_SMILE}…\n"
+    .string "{E_HOT}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_KatelynPostBattle::
-    .string "Your mom bought those snazzy\n"
-    .string "RUNNING SHOES for you?\p"
-    .string "She must adore you.$"
+    .string "{E_FAMILY} {E_GIFT}\n"
+    .string "{E_CLOTHES}{E_ARROW_DOWN}?\p"
+    .string "{E_FAMILY} {E_HEART}{E_HEART}{E_YOU}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_LeroyIntro::
-    .string "You look strong.\n"
-    .string "Let me battle you, please!$"
+    .string "{E_YOU} {E_STRONG}\n"
+    .string "{E_FIGHT}?!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_LeroyDefeat::
-    .string "I knew it!\n"
-    .string "You're as tough as I thought!$"
+    .string "{E_YES}!\n"
+    .string "{E_YOU}{E_STRONG} {E_ME}{E_MIND}{E_YES}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_LeroyPostBattle::
-    .string "The way you battle has given me\n"
-    .string "a lot of useful data.\p"
-    .string "Thanks so much!$"
+    .string "{E_YOU}{E_FIGHT} {E_ME}{E_BOOK}{E_MANY}\p"
+    .string "{E_HEART}{E_HAND}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_MichelleIntro::
-    .string "I was given the best possible\n"
-    .string "education to become this strong.\p"
-    .string "I don't want to lose to anyone!$"
+    .string "{E_ME}{E_BOOK}{E_BOOK}{E_BOOK} {E_STRONG}\p"
+    .string "{E_LOSE}{E_NO} {E_NO}{E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_MichelleDefeat::
-    .string "Thank you. I feel like I've been\n"
-    .string "set free by losing to you.$"
+    .string "{E_HEART}{E_HAND}…\p"
+    .string "{E_ME}{E_LOSE} {E_BIRD}{E_ARROW_UP}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_MichellePostBattle::
-    .string "For some reason, I get furious\n"
-    .string "over the slightest thing.\p"
-    .string "I'll calm myself by breathing\n"
-    .string "deeply.$"
+    .string "{E_ME} {E_FIRE}{E_FIRE}…?\p"
+    .string "{E_MOUTH}{E_ARROW_LEFT} {E_WIND}\n"
+    .string "{E_MOUTH}{E_ARROW_RIGHT} {E_WIND}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_LexIntro::
-    .string "LEX: My darling NYA, together\n"
-    .string "we could win!$"
+    .string "LEX: NYA {E_HEART}\n"
+    .string "{E_TOGETHER} {E_WIN}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_LexDefeat::
-    .string "LEX: I seem to have been too\n"
-    .string "careless…$"
+    .string "LEX: {E_ME}{E_EYE}{E_NO}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_LexPostBattle::
-    .string "LEX: I think it was a good\n"
-    .string "experience for NYA.\p"
-    .string "You have my gratitude.$"
+    .string "LEX: NYA {E_BOOK}{E_GOOD}\p"
+    .string "{E_HEART}{E_HAND}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_LexNotEnoughMons::
-    .string "LEX: May I ask you to battle the\n"
-    .string "both of us at the same time?$"
+    .string "LEX: {E_FIGHT} {E_ME}NYA\n"
+    .string "{E_TOGETHER}?\p"
+    .string "{E_DAEMON}{E_DAEMON} {E_YES}\n"
+    .string "{E_DAEMON} {E_NO}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_NyaIntro::
-    .string "NYA: I'll do my best so I won't\n"
-    .string "drag down my mentor, LEX!$"
+    .string "NYA: {E_ME}{E_STRONG}\n"
+    .string "LEX {E_ARROW_DOWN}{E_NO}!$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_NyaDefeat::
-    .string "NYA: Oh, no…\n"
-    .string "I'm so sorry, I…$"
+    .string "NYA: {E_NO}…\n"
+    .string "{E_FROWN}{E_HAND} {E_ME}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_NyaPostBattle::
-    .string "NYA: I think I'm going to need\n"
-    .string "much more seasoning and tutoring\l"
-    .string "under LEX…\p"
-    .string "…So, LEX, please, may I stay with\n"
-    .string "you like this?$"
+    .string "NYA: {E_ME}{E_BOOK} LEX\n"
+    .string "{E_MANY}{E_MANY}…\p"
+    .string "…LEX\n"
+    .string "{E_ME} {E_YOU}{E_TOGETHER}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_NyaNotEnoughMons::
-    .string "NYA: I'm sorry, but may we battle\n"
-    .string "in two-on-two style?$"
+    .string "NYA: {E_FROWN}{E_HAND}…\p"
+    .string "{E_DAEMON}{E_DAEMON} {E_YES}\n"
+    .string "{E_DAEMON} {E_NO}?$"
 
 SevenIsland_SevaultCanyon_Text_RouteSign::
     .string "LONG DROP\n"
     .string "TANOBY RUINS AHEAD$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_SevaultCanyon_Text_BrunoTrainedWithBrawly::
-	.string "Training by oneself is certainly\n"
-	.string "not a bad thing.\p"
-	.string "But CHOLERIC trained alone for\n"
-	.string "years.\p"
-	.string "He says it was the worst argument\n"
-	.string "he ever won.$"
+	.string "{E_PERSON} {E_FIGHT}\n"
+	.string "{E_GOOD}…\p"
+	.string "CHOLERIC {E_PERSON}\n"
+	.string "{E_TIME_PAST}{E_TIME_PAST}{E_TIME_PAST}\p"
+	.string "{E_ME}{E_MOUTH}{E_FIGHT}{E_ME}\n"
+	.string "{E_WIN}…{E_FROWN}{E_FROWN}$"

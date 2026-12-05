@@ -1,52 +1,63 @@
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_BrandonIntro::
-    .string "Do you know anything about this\n"
-    .string "stone chamber?$"
+    .string "{E_ROCK}{E_HOME}\n"
+    .string "{E_YOU}{E_MIND}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_BrandonDefeat::
-    .string "That was uncalled for.\n"
-    .string "You didn't have to be so rough.$"
+    .string "!…\n"
+    .string "{E_YOU} {E_STRONG}{E_STRONG}{E_FROWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_BrandonPostBattle::
-    .string "The TANOBY RUINS date back at\n"
-    .string "least 1,500 years.\p"
-    .string "But it's a baffling mystery as to\n"
-    .string "why it was built in the first place.$"
+    .string "{E_HOME}{E_BREAK} {E_TIME_PAST}{E_TIME_PAST}\n"
+    .string "{E_TIME_PAST}{E_TIME_PAST}{E_TIME_PAST}\p"
+    .string "{E_HAND}{E_HOME} ??$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_BenjaminIntro::
-    .string "A mystic DAEMON is said to sleep\n"
-    .string "inside here.$"
+    .string "{E_DAEMON}{E_STAR} {E_ARROW_DOWN}\n"
+    .string "{E_SLEEP}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_BenjaminDefeat::
-    .string "I'm not much good in battle.$"
+    .string "{E_ME}{E_FIGHT} {E_GOOD}{E_NO}…$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_BenjaminPostBattle::
-    .string "I hear there are other ruins like\n"
-    .string "the one here.\p"
-    .string "Might they be the resting places of\n"
-    .string "other mystic DAEMONS?$"
+    .string "{E_HOME}{E_BREAK} {E_MANY}\p"
+    .string "{E_DAEMON}{E_STAR} {E_SLEEP}\n"
+    .string "{E_MANY}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_EdnaIntro::
-    .string "CLIFFORD is teaching me how to\n"
-    .string "paint.$"
+    .string "CLIFFORD {E_ME}{E_BOOK}\n"
+    .string "{E_HAND}{E_EYE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_EdnaDefeat::
-    .string "We might get in trouble for being\n"
-    .string "noisy here.$"
+    .string "{E_MOUTH}{E_MOUTH}…\n"
+    .string "{E_HOME}{E_BREAK} {E_FROWN}?$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_EdnaPostBattle::
-    .string "I said that I wanted to paint an\n"
-    .string "old building.\p"
-    .string "So CLIFFORD brought me here.$"
+    .string "{E_ME}{E_STAR} {E_HAND}{E_EYE}\n"
+    .string "{E_HOME}{E_TIME_PAST}\p"
+    .string "CLIFFORD {E_ME}\n"
+    .string "{E_WALK}{E_ARROW_DOWN}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_CliffordIntro::
-    .string "Today, in addition to our lesson,\n"
-    .string "we came to see the chamber.$"
+    .string "{E_TIME_NOW} {E_BOOK}\n"
+    .string "{E_ROCK}{E_HOME} {E_EYE}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_CliffordDefeat::
-    .string "My, how extraordinary.$"
+    .string "…{E_STAR}$"
 
+@ T-657, DRAFT: in pictures (bible 9.40; DAEMONS tools/port_t657.py from speech7.json)
 SevenIsland_TanobyRuins_Text_CliffordPostBattle::
-    .string "Ah, so you are studying DAEMONS on\n"
-    .string "your own…\p"
-    .string "Yes, you certainly are quite the\n"
-    .string "extraordinary person, indeed.$"
+    .string "{E_YOU} {E_DAEMON}{E_BOOK}\n"
+    .string "{E_PERSON}…\p"
+    .string "{E_YES}…\n"
+    .string "{E_YOU} {E_STAR}{E_PERSON}$"
