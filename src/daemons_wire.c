@@ -18,15 +18,11 @@
 //    - the host stops writing .host for half a second, says WIRE_FAILED, or takes longer than WIRE_PATIENCE:
 //      VAR_RESULT FALSE -- the written line, never a silence.
 //
-//  DEBUG ONLY for now: a release ROM has no gDaemonsWire (EWRAM is 99.75% full; engine.md 1), and the special
-//  answers FALSE without waiting. Nothing here is saved.
+//  T-631: in every build since 2026-12-06, at no cost in RAM: gDaemonsWire is the unused footer of gSaveDataBuffer
+//  (daemons_wire.h). Nothing here is saved.
 
 #define WIRE_PATIENCE   (60 * 20)   // a cold model loads for about 13 s
 #define WIRE_HOST_GONE  30          // frames without a heartbeat
-
-#if DAEMONS_DEBUG
-
-EWRAM_DATA struct DaemonsWire gDaemonsWire = {0};
 
 static void Task_WaitForWire(u8 taskId)
 {
@@ -82,19 +78,3 @@ void DaemonsWire_Ask(void)
     gDaemonsWire.state = WIRE_ASKED;
     CreateTask(Task_WaitForWire, 80);
 }
-
-#else
-
-static void Task_NoWire(u8 taskId)
-{
-    DestroyTask(taskId);
-    ScriptContext_Enable();
-}
-
-void DaemonsWire_Ask(void)
-{
-    gSpecialVar_Result = FALSE;
-    CreateTask(Task_NoWire, 80);
-}
-
-#endif
