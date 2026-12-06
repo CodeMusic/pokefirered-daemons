@@ -114,6 +114,8 @@ static struct
     u8 idle;               // frames since it last moved
     u8 friendship;
     u16 songKeep;          // T-597: its colour, by its song (Saturation_MonKeep): its body's, over the remapped palette
+    u8 songShare;          // T-763: its share of its own part: a sung follower greys slot by slot, so any change
+                           //   to it repaints
     bool8 scriptHidden;
     bool8 restValid;
     s8 y2;
@@ -332,10 +334,38 @@ static void Track(struct Sprite *player, struct ObjectEvent *playerObj)
 
 //  ---------------------------------------------------------------- its colours and its picture
 
+// T-763: a later form's follower is its approved front reduced in its OWN palette, index for index (tools/gbafollower.py
+// SONG), so it can grey as its battle sprite does, each slot by its notes.
+static bool8 IsSung(u16 species)
+{
+    s32 lo = 0, hi = ARRAY_COUNT(sFollowerSungSpecies) - 1;
+
+    while (lo <= hi)
+    {
+        s32 mid = (lo + hi) / 2;
+
+        if (sFollowerSungSpecies[mid] == species)
+            return TRUE;
+        if (sFollowerSungSpecies[mid] < species)
+            lo = mid + 1;
+        else
+            hi = mid - 1;
+    }
+    return FALSE;
+}
+
+static u8 SongShareOf(s8 slot)
+{
+    struct Pokemon *mon = &gPlayerParty[slot];
+
+    return DaemonSong_ShareOf(GetMonData(mon, MON_DATA_SPECIES), GetMonData(mon, MON_DATA_EXP));
+}
+
 static void BuildPalette(u16 *buf)
 {
     u16 species = sFollower.shown < ARRAY_COUNT(sFollowerPalettes) ? sFollower.shown : SPECIES_NONE;   // T-483
     const u16 *pal = sFollowerPalettes[species];
+    s8 slot = Follower_LeadSlot();
     u32 i;
 
     // T-18 P3: a shiny lead follows in its shiny colours (the user, 2026-10-20) -- the same remap, from shiny.pal.
@@ -345,7 +375,11 @@ static void BuildPalette(u16 *buf)
             if (sFollowerShinySpecies[i] == species)
                 pal = sFollowerShinyPalettes[i];
     CpuCopy16(pal, buf, PLTT_SIZE_4BPP);
-    Saturation_KeepToBuffer(buf, sFollower.songKeep);      // T-424, T-597: greyed until sung, as its body is
+    if (slot >= 0 && sFollower.costume == SPECIES_NONE && IsSung(species)
+     && GetMonData(&gPlayerParty[slot], MON_DATA_SPECIES) == species)
+        Saturation_MonToBuffer(buf, &gPlayerParty[slot], species);   // T-763: slot by slot, as its battle sprite
+    else
+        Saturation_KeepToBuffer(buf, sFollower.songKeep);  // T-424, T-597: greyed until sung, as its body is
     Spirits_ToneBuffer(buf, sFollower.tone);               // T-519: then lighter or darker by its spirits, as the
                                                            // summary draws it; the hours' gold and shimmer go over this
 }
@@ -458,6 +492,7 @@ static void Spawn(s8 slot, struct Sprite *player, struct ObjectEvent *playerObj)
     ReadLead(slot, &sFollower.species, &sFollower.personality, &sFollower.friendship, &sFollower.shiny);
     sFollower.tone = Spirits_ToneOf(&gPlayerParty[slot].box);   // T-519
     sFollower.songKeep = Saturation_MonKeep(&gPlayerParty[slot]);   // T-597
+    sFollower.songShare = SongShareOf(slot);                        // T-763
     sFollower.costume = CostumeFor(slot);   // T-483: in a costume it wears the other daemon's picture and colours
     sFollower.shown = sFollower.costume != SPECIES_NONE ? GetIconSpecies(sFollower.costume, 0) : sFollower.species;
     FreeSpriteTilesByTag(FOLLOWER_TAG);
@@ -525,10 +560,12 @@ static void CheckLead(s8 slot)
     }
     sFollower.wish = DaemonSong_Wish(&gPlayerParty[slot]);   // T-596: it learned in a battle, or was given experience
     if (friendship != sFollower.friendship || Spirits_ToneOf(&gPlayerParty[slot].box) != sFollower.tone   // T-519
-     || Saturation_MonKeep(&gPlayerParty[slot]) != sFollower.songKeep)                                 // T-597
+     || Saturation_MonKeep(&gPlayerParty[slot]) != sFollower.songKeep                                  // T-597
+     || SongShareOf(slot) != sFollower.songShare)                                                      // T-763
     {
         sFollower.friendship = friendship;
         sFollower.songKeep = Saturation_MonKeep(&gPlayerParty[slot]);
+        sFollower.songShare = SongShareOf(slot);
         sFollower.tone = Spirits_ToneOf(&gPlayerParty[slot].box);
         idx = LoadFollowerPalette();
         if (idx != 0xFF)
