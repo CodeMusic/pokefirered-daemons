@@ -178,6 +178,7 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_StaffBrazen;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_StaffQuicksilver;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_StaffCallow;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_BenchmarkGuide;
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Telephone;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lineman;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Tulikko;
 const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_OldToad;
@@ -506,4 +507,5 @@ const struct ObjectEventGraphicsInfo *const gObjectEventGraphicsInfoPointers[NUM
     [OBJ_EVENT_GFX_GARDEN_SHEAF]               = &gObjectEventGraphicsInfo_GardenSheaf,
     [OBJ_EVENT_GFX_GARDEN_STONES]              = &gObjectEventGraphicsInfo_GardenStones,
     [OBJ_EVENT_GFX_LINEMAN]                    = &gObjectEventGraphicsInfo_Lineman,
+    [OBJ_EVENT_GFX_TELEPHONE]                  = &gObjectEventGraphicsInfo_Telephone,
 };

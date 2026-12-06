@@ -2054,6 +2054,9 @@
 //  a game that has it OFF. LINEMAN_MET: he has said his piece once, so he asks shortly after.
 #define FLAG_WIRE_ON                         (DAEMONS_FLAGS_START + 0x332)
 #define FLAG_LINEMAN_MET                     (DAEMONS_FLAGS_START + 0x333)
+//  T-628: the player called out on THE TELEPHONE; the companion's next SYNC sees it, opens SEND / RECEIVE and clears
+//  it, as AWAY's ASKED (T-358). The outbox (sector 31) holds the call too, with no save needed.
+#define FLAG_WIRE_CALLING                    (DAEMONS_FLAGS_START + 0x334)
 
 #define DAEMONS_FLAGS_COUNT           0x400
 #define DAEMONS_FLAGS_END             (DAEMONS_FLAGS_START + DAEMONS_FLAGS_COUNT - 1)

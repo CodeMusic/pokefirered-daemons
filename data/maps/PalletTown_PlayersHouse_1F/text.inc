@@ -136,3 +136,39 @@ PalletTown_PlayersHouse_1F_Text_TheReply::
     .string "A card. One line, in a hand\n"
     .string "{PLAYER} doesn't know:\p"
     .string "IT GOT THERE.$"
+
+@  T-628: THE TELEPHONE (DRAFT, every line)
+PalletTown_PlayersHouse_1F_Text_TelephoneDead::
+    .string "A black telephone. No tone.\p"
+    .string "The line outside isn't connected.$"
+
+PalletTown_PlayersHouse_1F_Text_TelephoneQuiet::
+    .string "A dial tone, and nothing else.\n"
+    .string "The line is quiet.$"
+
+PalletTown_PlayersHouse_1F_Text_TelephoneNothingNew::
+    .string "Nothing new on the line since\n"
+    .string "you last listened.$"
+
+PalletTown_PlayersHouse_1F_Text_TelephoneOneMessage::
+    .string "One message, from the nights\n"
+    .string "you were away.$"
+
+PalletTown_PlayersHouse_1F_Text_TelephoneMessages::
+    .string "{STR_VAR_1} messages, from the nights\n"
+    .string "you were away.$"
+
+PalletTown_PlayersHouse_1F_Text_TelephoneHeard::
+    .string "The line clicks.\n"
+    .string "That was all of them.$"
+
+PalletTown_PlayersHouse_1F_Text_TelephoneAskCall::
+    .string "Call out down the line?$"
+
+PalletTown_PlayersHouse_1F_Text_TelephoneCalled::
+    .string "{PLAYER} says hello into the quiet.\p"
+    .string "Someone will hear it the next\n"
+    .string "time you save.$"
+
+PalletTown_PlayersHouse_1F_Text_TelephoneHangUp::
+    .string "{PLAYER} puts the telephone down.$"

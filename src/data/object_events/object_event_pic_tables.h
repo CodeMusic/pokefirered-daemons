@@ -940,6 +940,10 @@ static const struct SpriteFrameImage sPicTable_BenchmarkGuide[] = {
     overworld_frame(gObjectEventPic_BenchmarkGuide, 2, 4, 8),
 };
 
+static const struct SpriteFrameImage sPicTable_Telephone[] = {
+    overworld_frame(gObjectEventPic_Telephone, 2, 2, 0),
+};
+
 static const struct SpriteFrameImage sPicTable_Lineman[] = {
     overworld_frame(gObjectEventPic_Lineman, 2, 4, 0),
     overworld_frame(gObjectEventPic_Lineman, 2, 4, 1),

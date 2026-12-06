@@ -374,7 +374,9 @@
 
 #define OBJ_EVENT_GFX_LINEMAN 265
 
-#define NUM_OBJ_EVENT_GFX     266
+#define OBJ_EVENT_GFX_TELEPHONE 266
+
+#define NUM_OBJ_EVENT_GFX     267
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

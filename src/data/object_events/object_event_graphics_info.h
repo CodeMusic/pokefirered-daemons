@@ -4891,3 +4891,23 @@ const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Lineman = {
     .images = sPicTable_Lineman,
     .affineAnims = gDummySpriteAffineAnimTable,
 };
+
+// T-628: THE TELEPHONE on the table in the player's house, THE WIRE's far end (tools/genphone.py) -- npc_white, as MOM and DAD
+const struct ObjectEventGraphicsInfo gObjectEventGraphicsInfo_Telephone = {
+    .tileTag = TAG_NONE,
+    .paletteTag = OBJ_EVENT_PAL_TAG_NPC_WHITE,
+    .reflectionPaletteTag = OBJ_EVENT_PAL_TAG_NONE,
+    .size = 128,
+    .width = 16,
+    .height = 16,
+    .paletteSlot = PALSLOT_NPC_4,
+    .shadowSize = SHADOW_SIZE_S,
+    .inanimate = TRUE,
+    .disableReflectionPaletteLoad = FALSE,
+    .tracks = TRACKS_NONE,
+    .oam = &gObjectEventBaseOam_16x16,
+    .subspriteTables = gObjectEventSpriteOamTables_16x16,
+    .anims = sAnimTable_Inanimate,
+    .images = sPicTable_Telephone,
+    .affineAnims = gDummySpriteAffineAnimTable,
+};

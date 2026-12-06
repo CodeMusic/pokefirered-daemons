@@ -203,3 +203,62 @@ PalletTown_PlayersHouse_1F_EventScript_MomLetterReply::
 	end
 PalletTown_PlayersHouse_1F_EventScript_MomLetterReplyNone::
 	return
+
+@  T-628, T-630: THE TELEPHONE, THE WIRE's far end (docs/wire-spike.md 3; the user, 2026-11-30: a telephone at home,
+@  pick up to receive, call out to send). Picked up, it reads THE MAILBOX the companion wrote into the save (sector 30)
+@  and plays every message the player has not heard, then writes the ack (sector 31). Calling out marks the outbox
+@  and FLAG_WIRE_CALLING, which the companion's next SYNC answers. With THE WIRE OFF there is no tone. DRAFT.
+PalletTown_PlayersHouse_1F_EventScript_Telephone::
+	lock
+	goto_if_unset FLAG_WIRE_ON, PalletTown_PlayersHouse_1F_EventScript_TelephoneDead
+	special WireMailbox_Open
+	goto_if_eq VAR_RESULT, 0, PalletTown_PlayersHouse_1F_EventScript_TelephoneQuiet
+	goto_if_eq VAR_RESULT, 1, PalletTown_PlayersHouse_1F_EventScript_TelephoneNothingNew
+	call_if_eq VAR_0x8004, 1, PalletTown_PlayersHouse_1F_EventScript_TelephoneOneMessage
+	call_if_ne VAR_0x8004, 1, PalletTown_PlayersHouse_1F_EventScript_TelephoneMessages
+	setvar VAR_0x8005, 0
+PalletTown_PlayersHouse_1F_EventScript_TelephoneNext::
+	special WireMailbox_Play
+	goto_if_eq VAR_RESULT, FALSE, PalletTown_PlayersHouse_1F_EventScript_TelephoneHeard
+	msgbox gStringVar4
+	addvar VAR_0x8005, 1
+	goto PalletTown_PlayersHouse_1F_EventScript_TelephoneNext
+
+PalletTown_PlayersHouse_1F_EventScript_TelephoneOneMessage::
+	msgbox PalletTown_PlayersHouse_1F_Text_TelephoneOneMessage
+	return
+
+PalletTown_PlayersHouse_1F_EventScript_TelephoneMessages::
+	msgbox PalletTown_PlayersHouse_1F_Text_TelephoneMessages
+	return
+
+PalletTown_PlayersHouse_1F_EventScript_TelephoneHeard::
+	special WireMailbox_Ack
+	msgbox PalletTown_PlayersHouse_1F_Text_TelephoneHeard
+	goto PalletTown_PlayersHouse_1F_EventScript_TelephoneCallOut
+
+PalletTown_PlayersHouse_1F_EventScript_TelephoneQuiet::
+	msgbox PalletTown_PlayersHouse_1F_Text_TelephoneQuiet
+	goto PalletTown_PlayersHouse_1F_EventScript_TelephoneCallOut
+
+PalletTown_PlayersHouse_1F_EventScript_TelephoneNothingNew::
+	msgbox PalletTown_PlayersHouse_1F_Text_TelephoneNothingNew
+PalletTown_PlayersHouse_1F_EventScript_TelephoneCallOut::
+	msgbox PalletTown_PlayersHouse_1F_Text_TelephoneAskCall, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PalletTown_PlayersHouse_1F_EventScript_TelephoneHangUp
+	special WireMailbox_CallOut
+	setflag FLAG_WIRE_CALLING
+	msgbox PalletTown_PlayersHouse_1F_Text_TelephoneCalled
+	call EventScript_AskSaveGame
+	release
+	end
+
+PalletTown_PlayersHouse_1F_EventScript_TelephoneHangUp::
+	msgbox PalletTown_PlayersHouse_1F_Text_TelephoneHangUp
+	release
+	end
+
+PalletTown_PlayersHouse_1F_EventScript_TelephoneDead::
+	msgbox PalletTown_PlayersHouse_1F_Text_TelephoneDead
+	release
+	end
