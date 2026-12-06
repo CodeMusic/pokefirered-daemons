@@ -34,6 +34,10 @@ void Saturation_MonToLoadedRange(u16 paletteOffset, u8 first, u8 count, struct P
 // One keep for a palette whose slots are not its picture's (the follower's remapped colours, its emoji): its body's.
 u16 Saturation_MonKeep(struct Pokemon *mon);
 void Saturation_KeepToBuffer(u16 *palette, u16 keep);
+// T-762: a party icon in a palette of its own (party slot 0..5), greyed by its song and toned by its spirits; FALSE
+// when it needs none or no palette is free, and the caller tones it as before.
+struct Sprite;
+bool8 Saturation_SongIcon(struct Sprite *sprite, struct Pokemon *mon, u8 partySlot, u8 tone);
 // A battler's own party daemon, on whichever side.
 struct Pokemon *Saturation_MonOfBattler(u8 battlerId);
 // An enemy daemon of the Corpus or of AL, in the trainer battle being fought: friendship still greys it (T-424, T-559).

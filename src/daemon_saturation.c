@@ -6,6 +6,11 @@
 #include "daemon_saturation.h"
 #include "daemon_song.h"
 #include "data.h"
+#include "decompress.h"
+#include "daemons_spirits.h"
+#include "pokemon_icon.h"
+#include "sprite.h"
+#include "constants/species.h"
 #include "constants/opponents.h"
 #include "constants/trainers.h"
 
@@ -157,6 +162,81 @@ static void MonKeeps(struct Pokemon *mon, u16 shown, u16 *keeps)
         for (i = 0; i < 16; i++)
             keeps[i] = keeps[i] * kept / 256;
     }
+}
+
+// T-762 (the user, 2026-12-06, by multiple choice: a palette per party slot). An icon is drawn in one of three palettes
+// every icon shares, so it cannot grey in place: the party menu points each of its six at a copy of its group's
+// palette, every colour greyed by the slot of the daemon's OWN palette nearest it (the ink and the streaks' grey left
+// out), at that slot's keep -- the battle sprite's song, as near as the icon's colours allow -- and then toned by its
+// spirits (T-519). A daemon whose song is whole, an egg, or no palette free: FALSE, and the caller does as before.
+#define SONG_ICON_PAL_TAG 56064     // + the party slot: beside the spirits' 56032.. and AWAY's 56016..
+
+static s32 ColourDistance(u16 a, u16 b)
+{
+    s32 dr = (a & 31) - (b & 31), dg = ((a >> 5) & 31) - ((b >> 5) & 31), db = ((a >> 10) & 31) - ((b >> 10) & 31);
+
+    return dr * dr + dg * dg + db * db;
+}
+
+bool8 Saturation_SongIcon(struct Sprite *sprite, struct Pokemon *mon, u8 partySlot, u8 tone)
+{
+    u16 keeps[16], own[16], icon[16];
+    u16 species, tag;
+    u8 slot;
+    s32 i, j;
+    bool8 grey = FALSE;
+
+    if (sprite == NULL || partySlot >= PARTY_SIZE)
+        return FALSE;
+    species = GetMonData(mon, MON_DATA_SPECIES_OR_EGG);
+    if (species == SPECIES_NONE || species == SPECIES_EGG || species > NUM_SPECIES)
+        return FALSE;
+    MonKeeps(mon, species, keeps);
+    for (i = 1; i < 16; i++)
+        if (keeps[i] < 256)
+            grey = TRUE;
+    if (!grey)
+        return FALSE;
+    CpuCopy16(gMonIconPalettes[gMonIconPaletteIndices[species]], icon, sizeof(icon));
+    LZDecompressWram(gMonPaletteTable[species].data, own);
+    for (i = 1; i < 16; i++)
+    {
+        s32 best = 0x7FFFFFFF;
+        u8 near = SATURATION_BODY_SLOT;
+
+        for (j = 1; j < 16; j++)
+        {
+            s32 d;
+
+            if (j == 5 || (j >= 11 && j <= 14))     // the ink, and the streaks' one grey (tools/gbasprite.py)
+                continue;
+            d = ColourDistance(icon[i], own[j]);
+            if (d < best)
+            {
+                best = d;
+                near = j;
+            }
+        }
+        if (keeps[near] < 256)
+            icon[i] = Desaturate(icon[i], keeps[near]);
+    }
+    Spirits_ToneBuffer(icon, tone);
+    tag = SONG_ICON_PAL_TAG + partySlot;
+    slot = IndexOfSpritePaletteTag(tag);
+    if (slot == 0xFF)
+    {
+        struct SpritePalette palette = { icon, tag };
+
+        slot = LoadSpritePalette(&palette);
+        if (slot == 0xFF)
+            return FALSE;
+    }
+    else
+    {
+        LoadPalette(icon, OBJ_PLTT_ID(slot), sizeof(icon));
+    }
+    sprite->oam.paletteNum = slot;
+    return TRUE;
 }
 
 void Saturation_MonToBuffer(u16 *palette, struct Pokemon *mon, u16 shown)
