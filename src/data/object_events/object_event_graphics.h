@@ -149,6 +149,7 @@ const u16 gObjectEventPic_StaffBrazen[] = INCBIN_U16("graphics/object_events/pic
 const u16 gObjectEventPic_StaffQuicksilver[] = INCBIN_U16("graphics/object_events/pics/people/staff_quicksilver.4bpp");
 const u16 gObjectEventPic_StaffCallow[] = INCBIN_U16("graphics/object_events/pics/people/staff_callow.4bpp");
 const u16 gObjectEventPic_BenchmarkGuide[] = INCBIN_U16("graphics/object_events/pics/people/benchmark_guide.4bpp");
+const u16 gObjectEventPic_Lineman[] = INCBIN_U16("graphics/object_events/pics/people/lineman.4bpp");
 const u16 gObjectEventPic_Tulikko[] = INCBIN_U16("graphics/object_events/pics/people/tulikko.4bpp");
 const u16 gObjectEventPic_OldToad[] = INCBIN_U16("graphics/object_events/pics/people/old_toad.4bpp");
 const u16 gObjectEventPic_BlankTablet[] = INCBIN_U16("graphics/object_events/pics/people/blank_tablet.4bpp");

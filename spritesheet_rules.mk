@@ -628,3 +628,6 @@ $(OBJEVENTGFXDIR)/people/garden_sheaf.4bpp: %.4bpp: %.png
 
 $(OBJEVENTGFXDIR)/people/garden_stones.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -mwidth 2 -mheight 2
+
+$(OBJEVENTGFXDIR)/people/lineman.4bpp: %.4bpp: %.png
+	$(GFX) $< $@ -mwidth 2 -mheight 4

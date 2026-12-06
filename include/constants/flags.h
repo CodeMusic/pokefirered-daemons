@@ -2049,6 +2049,12 @@
 #define FLAG_HEARD_WORDS                     (DAEMONS_FLAGS_START + 0x330)
 #define FLAG_HEARD_PICTURES                  (DAEMONS_FLAGS_START + 0x331)
 
+//  T-626, T-627: THE WIRE's setting (docs/wire-spike.md 2). OFF until THE LINEMAN in BLANCHE or OPTIONS' WIRE row turns
+//  it on; a wired person asks a host only while it is ON, and the companion reads it on SYNC and never sends a thing to
+//  a game that has it OFF. LINEMAN_MET: he has said his piece once, so he asks shortly after.
+#define FLAG_WIRE_ON                         (DAEMONS_FLAGS_START + 0x332)
+#define FLAG_LINEMAN_MET                     (DAEMONS_FLAGS_START + 0x333)
+
 #define DAEMONS_FLAGS_COUNT           0x400
 #define DAEMONS_FLAGS_END             (DAEMONS_FLAGS_START + DAEMONS_FLAGS_COUNT - 1)
 #define DAEMONS_FLAGS_SIZE            (DAEMONS_FLAGS_COUNT / 8)

@@ -372,7 +372,9 @@
 #define OBJ_EVENT_GFX_GARDEN_SHEAF 263     // the mole's pages: a few (S), a pile (N), a heap (W), set by facing
 #define OBJ_EVENT_GFX_GARDEN_STONES 264    // the cairn (S) and the hare's tracks (N)
 
-#define NUM_OBJ_EVENT_GFX     265
+#define OBJ_EVENT_GFX_LINEMAN 265
+
+#define NUM_OBJ_EVENT_GFX     266
 
 // These are dynamic object gfx ids.
 // They correspond with the values of the VAR_OBJ_GFX_ID_X vars.

@@ -509,3 +509,38 @@ PalletTown_EventScript_OldToad::
 	waitmovement 0
 	release
 	end
+
+@ T-626: THE LINEMAN, a crow on BLANCHE's telephone pole, explains THE WIRE once and asks; after that he asks shortly,
+@ and when it is on he offers to cut it. Either answer says where the setting lives (T-627: OPTIONS, the WIRE).
+PalletTown_EventScript_Lineman::
+	lock
+	faceplayer
+	goto_if_set FLAG_WIRE_ON, PalletTown_EventScript_LinemanOn
+	goto_if_set FLAG_LINEMAN_MET, PalletTown_EventScript_LinemanAgain
+	setflag FLAG_LINEMAN_MET
+	msgbox PalletTown_Text_LinemanIntro, MSGBOX_YESNO
+	goto PalletTown_EventScript_LinemanAnswer
+PalletTown_EventScript_LinemanAgain:
+	msgbox PalletTown_Text_LinemanAgain, MSGBOX_YESNO
+PalletTown_EventScript_LinemanAnswer:
+	goto_if_eq VAR_RESULT, NO, PalletTown_EventScript_LinemanDeclined
+	setflag FLAG_WIRE_ON
+	msgbox PalletTown_Text_LinemanConnected
+	goto PalletTown_EventScript_LinemanDone
+PalletTown_EventScript_LinemanDeclined:
+	msgbox PalletTown_Text_LinemanDeclined
+	goto PalletTown_EventScript_LinemanDone
+PalletTown_EventScript_LinemanOn:
+	msgbox PalletTown_Text_LinemanOn, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, PalletTown_EventScript_LinemanKept
+	clearflag FLAG_WIRE_ON
+	msgbox PalletTown_Text_LinemanCut
+	goto PalletTown_EventScript_LinemanDone
+PalletTown_EventScript_LinemanKept:
+	msgbox PalletTown_Text_LinemanKept
+PalletTown_EventScript_LinemanDone:
+	closemessage
+	applymovement LOCALID_PALLET_LINEMAN, Common_Movement_FaceOriginalDirection
+	waitmovement 0
+	release
+	end
