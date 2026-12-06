@@ -47,6 +47,9 @@ static bool32 CEReaderTool_SaveTrainerTower_r(struct EReaderTrainerTowerSet * tt
     AGB_ASSERT_EX(ttdata->dummy == 0, ABSPATH("cereader_tool.c"), 198);
     AGB_ASSERT_EX(ttdata->id == 0, ABSPATH("cereader_tool.c"), 199)
 
+    //  T-630: sectors 30 and 31 are THE WIRE's mailbox now (src/daemons_mailbox.c); a card never writes over them
+    if (TRUE)
+        return FALSE;
     memset(buffer, 0, SECTOR_SIZE);
     memcpy(buffer, ttdata, SEC30_SIZE);
     buffer[1] = GetTrainerHillUnkVal();

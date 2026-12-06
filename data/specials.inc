@@ -556,4 +556,8 @@ gSpecials::
 	def_special DaemonSong_SingAlmost        @ T-613: VAR_0x8004's hook, flat (waitstate): ALMOST
 	def_special Shadow_Open                  @ T-606: THE SPELL LEFT RUNNING, at its cover (waitstate)
 	def_special DaemonsWire_Ask              @ T-621: THE WIRE spike (waitstate): VAR_RESULT TRUE when a host wrote the line into gStringVar4
+	def_special WireMailbox_Open             @ T-630: THE TELEPHONE picked up: VAR_RESULT quiet 0 / nothing new 1 / new 2, VAR_0x8004 and STR_VAR_1 the count
+	def_special WireMailbox_Play             @ T-630: message VAR_0x8005 into gStringVar4; VAR_RESULT FALSE past the last
+	def_special WireMailbox_Ack              @ T-630: every message heard: the ack into the outbox (sector 31)
+	def_special WireMailbox_CallOut          @ T-628: the player calls out down the line: an event in the outbox
 gSpecialsEnd::
