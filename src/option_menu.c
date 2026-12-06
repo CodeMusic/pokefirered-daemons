@@ -25,6 +25,7 @@ enum
     MENUITEM_BUTTONMODE,
     MENUITEM_FRAMETYPE,
     MENUITEM_FOLLOWER,   // T-18: the daemon walking behind you, ON or OFF
+    MENUITEM_WIRE,       // T-627: THE WIRE, OFF or ON (FLAG_WIRE_ON; THE LINEMAN asks the same)
     MENUITEM_CANCEL,
     MENUITEM_COUNT
 };
@@ -133,13 +134,15 @@ static const struct BgTemplate sOptionMenuBgTemplates[] =
 };
 
 static const u16 sOptionMenuPalette[] = INCBIN_U16("graphics/misc/option_menu.gbapal");
-static const u16 sOptionMenuItemCounts[MENUITEM_COUNT] = {3, 2, 2, 2, 2, 10, 2, 0};   // BUTTON MODE: LR, L=A; FOLLOWER: ON, OFF
+static const u16 sOptionMenuItemCounts[MENUITEM_COUNT] = {3, 2, 2, 2, 2, 10, 2, 2, 0};   // BUTTON MODE: LR, L=A; FOLLOWER: ON, OFF; WIRE: OFF, ON
 
 //  T-18 (DRAFT WORDING): the follower's row. ON is the default (the flag is FLAG_FOLLOWER_OFF, clear in every save).
 static const u8 sText_Follower[] = _("FOLLOWER");
+//  T-627 (DRAFT WORDING): THE WIRE's row, mirrored in the companion app. OFF is the default (FLAG_WIRE_ON clear).
+static const u8 sText_Wire[] = _("WIRE");
 
 //  T-18: eight rows where vanilla had seven, so each is 12px apart, not 13, in a window a row taller.
-#define OPTION_ROW_STEP 12
+#define OPTION_ROW_STEP 11   // T-627: 11, not T-18's 12, so a ninth row (WIRE) fits the panel: 9 x 11 + 2 = 101 of 104
 
 static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
 {
@@ -150,6 +153,7 @@ static const u8 *const sOptionMenuItemsNames[MENUITEM_COUNT] =
     [MENUITEM_BUTTONMODE]  = gText_ButtonMode,
     [MENUITEM_FRAMETYPE]   = gText_Frame,
     [MENUITEM_FOLLOWER]    = sText_Follower,
+    [MENUITEM_WIRE]        = sText_Wire,
     [MENUITEM_CANCEL]      = gText_OptionMenuCancel,
 };
 
@@ -186,6 +190,12 @@ static const u8 *const sFollowerOptions[] =
 {
     gText_BattleSceneOn,
     gText_BattleSceneOff
+};
+
+static const u8 *const sWireOptions[] =   // T-627: OFF first, the default
+{
+    gText_BattleSceneOff,
+    gText_BattleSceneOn
 };
 
 static const u8 *const sButtonTypeOptions[] =
@@ -232,6 +242,7 @@ void CB2_OptionsMenuFromStartMenu(void)
         (gSaveBlock2Ptr->optionsButtonMode == OPTIONS_BUTTON_MODE_L_EQUALS_A) ? 1 : 0;   // HELP reads as LR
     sOptionMenuPtr->option[MENUITEM_FRAMETYPE] = gSaveBlock2Ptr->optionsWindowFrameType;
     sOptionMenuPtr->option[MENUITEM_FOLLOWER] = FlagGet(FLAG_FOLLOWER_OFF) ? 1 : 0;
+    sOptionMenuPtr->option[MENUITEM_WIRE] = FlagGet(FLAG_WIRE_ON) ? 1 : 0;
     
     for (i = 0; i < MENUITEM_COUNT - 1; i++)
     {
@@ -515,6 +526,9 @@ static void BufferOptionMenuString(u8 selection)
     case MENUITEM_FOLLOWER:
         AddTextPrinterParameterized3(1, FONT_NORMAL, x, y, dst, -1, sFollowerOptions[sOptionMenuPtr->option[selection]]);
         break;
+    case MENUITEM_WIRE:
+        AddTextPrinterParameterized3(1, FONT_NORMAL, x, y, dst, -1, sWireOptions[sOptionMenuPtr->option[selection]]);
+        break;
     case MENUITEM_FRAMETYPE:
         StringCopy(str, gText_FrameType);
         ConvertIntToDecimalStringN(buf, sOptionMenuPtr->option[selection] + 1, 1, 2);
@@ -544,6 +558,10 @@ static void CloseAndSaveOptionMenu(u8 taskId)
         FlagSet(FLAG_FOLLOWER_OFF);
     else
         FlagClear(FLAG_FOLLOWER_OFF);
+    if (sOptionMenuPtr->option[MENUITEM_WIRE])   // T-627
+        FlagSet(FLAG_WIRE_ON);
+    else
+        FlagClear(FLAG_WIRE_ON);
     SetPokemonCryStereo(gSaveBlock2Ptr->optionsSound);
     FREE_AND_SET_NULL(sOptionMenuPtr);
     DestroyTask(taskId);

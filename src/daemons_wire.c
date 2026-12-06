@@ -60,7 +60,8 @@ static void Task_WaitForWire(u8 taskId)
 
 void DaemonsWire_Ask(void)
 {
-    bool8 host = gDaemonsWire.host == WIRE_HOST_MAGIC;
+    // T-627: only while the player has the WIRE on (THE LINEMAN, or OPTIONS); OFF says the written line, as no host does
+    bool8 host = gDaemonsWire.host == WIRE_HOST_MAGIC && FlagGet(FLAG_WIRE_ON);
 
     gSpecialVar_Result = FALSE;
     if (!host)
