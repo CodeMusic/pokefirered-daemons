@@ -59,10 +59,10 @@ FiveIsland_RocketWarehouse_Text_Admin1Defeat::
     .string "I…\n"
     .string "I'm shattered…$"
 
+@  T-693, DRAFT.
 FiveIsland_RocketWarehouse_Text_Admin1PostBattle::
-    .string "You're doing things according to\n"
-    .string "your beliefs and morals.\p"
-    .string "I understand now…$"
+    .string "Your approach has been noted.\p"
+    .string "There isn't a box for it.$"
 
 FiveIsland_RocketWarehouse_Text_MadeItSoYouCanComeBackThrough::
     .string "I've made it so you can come back\n"
