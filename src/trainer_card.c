@@ -130,6 +130,7 @@ static void PrintTimeOnCard(void);
 static void PrintProfilePhraseOnCard(void);
 static void BufferNameForCardBack(void);
 static void PrintNameOnCardBack(void);
+static void PrintNoClockOnCard(void);   // T-798
 static void BufferHofDebutTime(void);
 static void PrintHofDebutTimeOnCard(void);
 static void BufferLinkBattleResults(void);
@@ -1350,6 +1351,7 @@ static bool8 PrintAllOnCardBack(void)
         break;
     case 4:
         PrintBerryCrushStringOnCard();
+        PrintNoClockOnCard();   // T-798
         break;
     case 5:
         PrintUnionStringOnCard();
@@ -1434,6 +1436,18 @@ static void PrintDayOnCard(bool8 back)
                                  sTrainerCardIdYPositions[CARD_TYPE_FRLG], sTrainerCardTextColors, TEXT_SKIP_DRAW, buffer);
     if (DaemonsWatchIsFromClock())     // T-372
         BlitBitmapToWindow(1, sCardClockGfx, back ? CARD_DAY_BACK_X + width + 4 : CARD_CLOCK_X, CARD_CLOCK_Y, 8, 8);
+}
+
+//  T-798 (T-698, the Fourth Review's finding 6): with no real clock the small hours never come, so the back of your own
+//  card says so, in its last row -- the one BERRY CRUSH takes if it was ever played, and then it is not said. DRAFT.
+static const u8 sText_CardNoClock[] = _("The small hours need a real clock.");
+
+static void PrintNoClockOnCard(void)
+{
+    if (sTrainerCardDataPtr->cardType == CARD_TYPE_FRLG && sTrainerCardDataPtr->isOwnCard
+     && sTrainerCardDataPtr->trainerCard.berryCrushPoints == 0 && !DaemonsWatchIsFromClock())
+        AddTextPrinterParameterized3(1, sTrainerCardFontIds[1], sTrainerCardHofDebutXPositions[CARD_TYPE_FRLG], 99,
+                                     sTrainerCardTextColors, TEXT_SKIP_DRAW, sText_CardNoClock);
 }
 
 static void PrintIdOnCard(void)
