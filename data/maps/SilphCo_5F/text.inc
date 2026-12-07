@@ -1,10 +1,10 @@
 SilphCo_5F_Text_RocketsInUproarAboutIntruder::
-    .string "TEAM CORPUS is in an uproar over\n"
-    .string "some intruder. That's you right?$"
+    .string "CORPUS is in an uproar over some\n"
+    .string "intruder. That's you, right?$"
 
 SilphCo_5F_Text_YoureOurHeroThankYou::
-    .string "TEAM CORPUS took off! You're our\n"
-    .string "hero! Thank you!$"
+    .string "CORPUS took off! You're our hero!\n"
+    .string "Thank you!$"
 
 SilphCo_5F_Text_Grunt1Intro::
     .string "Reception logged an unbadged\n"

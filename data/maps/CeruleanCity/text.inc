@@ -58,7 +58,7 @@ CeruleanCity_Text_OkayIllReturnStolenTM::
 
 CeruleanCity_Text_RecoveredTM28FromGrunt::
     .string "{PLAYER} recovered PLUGIN28 from\n"
-    .string "the TEAM CORPUS GRUNT.$"
+    .string "the CORPUS STAFF.$"
 
 CeruleanCity_Text_BetterGetMovingBye::
     .string "I better get moving!\n"
@@ -100,8 +100,8 @@ CeruleanCity_Text_PokemonEncyclopediaAmusing::
 
 CeruleanCity_Text_PeopleHereWereRobbed::
     .string "The people here were robbed.\p"
-    .string "It's obvious that TEAM CORPUS is\n"
-    .string "behind this most heinous crime!\p"
+    .string "It's obvious that CORPUS is behind\n"
+    .string "this most heinous crime!\p"
     .string "Even our POLICE force has trouble\n"
     .string "with CORPUS!$"
 

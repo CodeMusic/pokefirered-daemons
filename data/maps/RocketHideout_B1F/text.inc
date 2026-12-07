@@ -1,51 +1,75 @@
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt1Intro::
-    .string "Who are you?\n"
-    .string "How did you get here?$"
+    .string "Welcome to the lower office!\n"
+    .string "Who signed you in?$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt1Defeat::
-    .string "Oww!\n"
-    .string "Beaten!$"
+    .string "Nobody did.\n"
+    .string "I see that now.$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt1PostBattle::
-    .string "Are you dissing TEAM CORPUS?$"
+    .string "CORPUS values every visitor.\p"
+    .string "We keep the figures on file.$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt2Intro::
-    .string "You broke into TEAM CORPUS's\n"
-    .string "operation? What nerve!$"
+    .string "You came in by the poster!\p"
+    .string "That entrance is for staff.$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt2Defeat::
-    .string "Boom!$"
+    .string "Reassigned.$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt2PostBattle::
-    .string "You're not going to get away with\n"
-    .string "this, brat!$"
+    .string "We'd love your feedback on\n"
+    .string "the stairs!$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt3Intro::
-    .string "Intruder alert!$"
+    .string "Unscheduled visitor! Unscheduled\n"
+    .string "visitor!\p"
+    .string "We practise this on Thursdays.$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt3Defeat::
-    .string "I can't do it!$"
+    .string "It went better in the drill.$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt3PostBattle::
-    .string "RESOLVER? I don't know where it is!$"
+    .string "The RESOLVER?\p"
+    .string "It's not in my inventory. I'm only\n"
+    .string "shown my own shelf.$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt4Intro::
-    .string "Why did you come here?$"
+    .string "Do you have an appointment?$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt4Defeat::
-    .string "This won't do!$"
+    .string "I can fit you in.$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt4PostBattle::
-    .string "Okay, I'll talk…\n"
-    .string "Take the elevator to see my BOSS.$"
+    .string "SCORN sees people on the bottom\n"
+    .string "floor.\p"
+    .string "Take the elevator. Do ask him\n"
+    .string "about his numbers!$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt5Intro::
-    .string "Are you lost, you little mouse?$"
+    .string "You look lost!\p"
+    .string "We have a map. It's confidential.$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt5Defeat::
-    .string "Why…?$"
+    .string "That was outside my role.$"
 
+@  T-695, DRAFT.
 RocketHideout_B1F_Text_Grunt5PostBattle::
-    .string "Uh-oh, that ruckus somehow opened\n"
-    .string "the door!$"
+    .string "The door opened!\p"
+    .string "It does that when a target is\n"
+    .string "missed. Nobody likes to ask.$"
 

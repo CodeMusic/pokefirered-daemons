@@ -17,7 +17,7 @@ SilphCo_3F_Text_GruntPostBattle::
     .string "Ask your manager for one!$"
 
 SilphCo_3F_Text_JoseIntro::
-    .string "I support TEAM CORPUS more than I\n"
+    .string "I support CORPUS more than I\n"
     .string "support FOUNDRY!$"
 
 SilphCo_3F_Text_JoseDefeat::
@@ -25,8 +25,8 @@ SilphCo_3F_Text_JoseDefeat::
 
 SilphCo_3F_Text_JosePostBattle::
     .string "Humph...\p"
-    .string "TEAM CORPUS said that if I helped\n"
-    .string "them, they'd let me study DAEMON!$"
+    .string "CORPUS said that if I helped them,\n"
+    .string "they'd let me study DAEMONS!$"
 
 @  T-324, DRAFT.
 SilphCo_3F_Text_FloorSign::

@@ -1,11 +1,16 @@
+@  T-695, DRAFT.
 RocketHideout_B2F_Text_GruntIntro::
-    .string "BOSS said you can see GHOSTs with\n"
-    .string "the RESOLVER!$"
+    .string "SCORN says the RESOLVER shows what\n"
+    .string "is really there.\p"
+    .string "We use it to count.$"
 
+@  T-695, DRAFT.
 RocketHideout_B2F_Text_GruntDefeat::
-    .string "I surrender!$"
+    .string "One fewer.$"
 
+@  T-695, DRAFT.
 RocketHideout_B2F_Text_GruntPostBattle::
-    .string "The TEAM CORPUS HQ has 4 basement\n"
-    .string "floors. Can you reach the BOSS?$"
+    .string "Four floors, all below ground!\p"
+    .string "No windows. Focus is up eleven\n"
+    .string "percent.$"
 

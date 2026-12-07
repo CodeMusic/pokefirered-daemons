@@ -78,28 +78,32 @@ MtEmber_Exterior_Text_Grunt1Intro::
 MtEmber_Exterior_Text_Grunt1Defeat::
     .string "Huh, what?$"
 
+@  T-695, DRAFT.
 MtEmber_Exterior_Text_Grunt1PostBattle::
-    .string "Why'd you have to win?$"
+    .string "You have exceeded expectations.\p"
+    .string "Not mine. I'd been told nothing.$"
 
+@  T-695, DRAFT.
 MtEmber_Exterior_Text_Grunt2Intro::
-    .string "Trying to horn in on our treasure?\n"
-    .string "Don't bet on it!$"
+    .string "This volcano is a growth area!\p"
+    .string "Are you with another firm?$"
 
+@  T-695, DRAFT.
 MtEmber_Exterior_Text_Grunt2Defeat::
-    .string "Wait!\n"
-    .string "But how?$"
+    .string "Cooling off.$"
 
+@  T-695, DRAFT.
 MtEmber_Exterior_Text_Grunt2PostBattle::
-    .string "Develop amnesia conveniently and\n"
-    .string "forget everything you heard!$"
+    .string "Nothing you heard here was said.\p"
+    .string "There'll be minutes to confirm it.$"
 
+@  T-695, DRAFT.
 MtEmber_Exterior_Text_WellRegroupDontStepInsideThere::
-    .string "What a setback…\n"
-    .string "We'll have to regroup.\p"
-    .string "You! Don't even think about taking\n"
-    .string "a step inside here!\p"
-    .string "If you know what's good for you,\n"
-    .string "don't even think about this!$"
+    .string "A setback. We'll call it a\n"
+    .string "learning.\p"
+    .string "You! Please don't step inside.\p"
+    .string "It isn't safe until we've written\n"
+    .string "down that it's safe.$"
 
 MtEmber_Exterior_Text_LoganIntro::
     .string "An active volcano is one that's\n"

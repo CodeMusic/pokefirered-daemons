@@ -18,8 +18,8 @@ SilphCo_7F_Text_ExplainLapras::
     .string "a lift!$"
 
 SilphCo_7F_Text_RocketBossWentToBoardroom::
-    .string "TEAM CORPUS's BOSS went to the\n"
-    .string "boardroom! Is our PRESIDENT OK?$"
+    .string "SCORN went up to the boardroom!\n"
+    .string "Is our PRESIDENT OK?$"
 
 SilphCo_7F_Text_OhNo::
     .string "あ‥　もう　もてないぞ$"
@@ -28,20 +28,20 @@ SilphCo_7F_Text_SavedAtLast::
     .string "たすかったよ　ありがと！$"
 
 SilphCo_7F_Text_RocketsAfterMasterBall::
-    .string "TEAM CORPUS was after the ROOTBOX\n"
-    .string "which will bind any DAEMON!$"
+    .string "CORPUS was after the ROOTBOX which\n"
+    .string "will bind any DAEMON!$"
 
 SilphCo_7F_Text_CanceledMasterBallProject::
     .string "We canceled the ROOTBOX project\n"
-    .string "because of TEAM CORPUS.$"
+    .string "because of CORPUS.$"
 
 SilphCo_7F_Text_BadIfTeamRocketTookOver::
-    .string "It would be bad if TEAM CORPUS\n"
-    .string "took over FOUNDRY or our DAEMON!$"
+    .string "It would be bad if CORPUS took over\n"
+    .string "FOUNDRY or our DAEMONS!$"
 
 SilphCo_7F_Text_WowYouChasedOffTeamRocket::
-    .string "Wow! You chased off TEAM CORPUS\n"
-    .string "all by yourself?$"
+    .string "Wow! You chased off CORPUS all by\n"
+    .string "yourself?$"
 
 SilphCo_7F_Text_ReallyDangerousHere::
     .string "You!\n"
@@ -100,7 +100,7 @@ SilphCo_7F_Text_RivalWhatKeptYou::
 SilphCo_7F_Text_RivalIntro::
     .string "{RIVAL}: There you are. I thought\n"
     .string "you would come up this way.\p"
-    .string "TEAM CORPUS held you up. I walked\n"
+    .string "CORPUS held you up. I walked\n"
     .string "round them.\p"
     .string "I saw you in BRAZEN. I wanted to\n"
     .string "see if anything had changed.$"

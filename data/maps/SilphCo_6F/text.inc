@@ -26,7 +26,7 @@ SilphCo_6F_Text_RocketsTryingToConquerWorld::
     .string "books!$"
 
 SilphCo_6F_Text_RocketsRanAwayBecauseOfYou::
-    .string "TEAM CORPUS ran because of you!$"
+    .string "CORPUS ran because of you!$"
 
 SilphCo_6F_Text_TargetedSilphForOurMonProducts::
     .string "They must have targeted FOUNDRY\n"
@@ -50,7 +50,7 @@ SilphCo_6F_Text_TaylorIntro::
     .string "That rotten PRESIDENT!\p"
     .string "Serves him right for shipping me\n"
     .string "off to the TIKSI BRANCH!\p"
-    .string "That's why TEAM CORPUS came after\n"
+    .string "That's why CORPUS came after\n"
     .string "us, I'm sure of it!$"
 
 SilphCo_6F_Text_TaylorDefeat::

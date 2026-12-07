@@ -5,7 +5,7 @@ LavenderTown_House1_Text_RocketsKilledCubonesMother::
     .string "CORPUS did it. I hate them.\p"
     .string "That poor ARTEFACT's mother...\p"
     .string "It was killed trying to escape from\n"
-    .string "TEAM CORPUS!$"
+    .string "CORPUS!$"
 
 LavenderTown_House1_Text_GhostOfPokemonTowerIsGone::
     .string "The ghost of DAEMON TOWER is\n"

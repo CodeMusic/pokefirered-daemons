@@ -1,25 +1,32 @@
+@  T-695, DRAFT.
 RocketHideout_B3F_Text_Grunt1Intro::
-    .string "Stop meddling in TEAM CORPUS's\n"
-    .string "affairs!$"
+    .string "This floor is at capacity.\p"
+    .string "Please be fewer!$"
 
+@  T-695, DRAFT.
 RocketHideout_B3F_Text_Grunt1Defeat::
-    .string "Oof!\n"
-    .string "Taken down!$"
+    .string "Rounded down.$"
 
+@  T-695, DRAFT.
 RocketHideout_B3F_Text_Grunt1PostBattle::
-    .string "RESOLVER? The machine the BOSS\n"
-    .string "stole. It's here somewhere.$"
+    .string "The RESOLVER came to us from\n"
+    .string "FOUNDRY, without the paperwork.\p"
+    .string "It's down here somewhere. The\n"
+    .string "paperwork isn't.$"
 
+@  T-695, DRAFT.
 RocketHideout_B3F_Text_Grunt2Intro::
-    .string "We got word from upstairs that you\n"
-    .string "were coming!$"
+    .string "Upstairs sent word about you!\p"
+    .string "There was a chart.$"
 
+@  T-695, DRAFT.
 RocketHideout_B3F_Text_Grunt2Defeat::
-    .string "What?\n"
-    .string "I lost? No!$"
+    .string "You're above the line.$"
 
+@  T-695, DRAFT.
 RocketHideout_B3F_Text_Grunt2PostBattle::
-    .string "Go ahead and go!\p"
-    .string "But you can't run the elevator\n"
-    .string "without the LIFT KEY.$"
+    .string "Go on through!\p"
+    .string "The elevator wants a LIFT KEY. We\n"
+    .string "have one between all of us.\p"
+    .string "It builds trust!$"
 

@@ -3,7 +3,7 @@ SilphCo_4F_Text_CantYouSeeImHiding::
     .string "Can't you see I'm hiding?$"
 
 SilphCo_4F_Text_TeamRocketIsGone::
-    .string "Huh? TEAM CORPUS is gone?$"
+    .string "Huh? CORPUS is gone?$"
 
 SilphCo_4F_Text_Grunt1Intro::
     .string "CORPUS has acquired FOUNDRY CO.\n"

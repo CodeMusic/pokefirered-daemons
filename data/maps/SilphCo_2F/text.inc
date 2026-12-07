@@ -5,8 +5,7 @@ SilphCo_2F_Text_ConnorDefeat::
     .string "How did you know I was CORPUS?$"
 
 SilphCo_2F_Text_ConnorPostBattle::
-    .string "I work for both FOUNDRY and TEAM\n"
-    .string "CORPUS!$"
+    .string "I work for both FOUNDRY and CORPUS!$"
 
 SilphCo_2F_Text_JerryIntro::
     .string "It's off-limits here!\n"
@@ -45,7 +44,7 @@ SilphCo_2F_Text_Grunt2PostBattle::
 
 Text_ThunderWaveTeach::
     .string "Eeek! No! Stop! Help!\p"
-    .string "Oh, you're not with TEAM CORPUS. I\n"
+    .string "Oh, you're not with CORPUS. I\n"
     .string "thought... I'm sorry. Here, please\l"
     .string "take this!$"
 

@@ -3,9 +3,8 @@ Route4_PokemonCenter_1F_Text_CanHaveSixMonsWithYou::
     .string "At most, you can carry 6 DAEMONS.$"
 
 Route4_PokemonCenter_1F_Text_TeamRocketAttacksCerulean::
-    .string "TEAM CORPUS attacks DOLDRUM\n"
-    .string "citizens...\p"
-    .string "TEAM CORPUS is always in the news!$"
+    .string "CORPUS attacks DOLDRUM citizens...\p"
+    .string "CORPUS is always in the news!$"
 
 Route4_PokemonCenter_1F_Text_LaddieBuyMagikarpForJust500::
     .string "MAN: Hello there, friend! Have I\n"

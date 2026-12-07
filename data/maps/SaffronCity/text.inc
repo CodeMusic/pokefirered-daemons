@@ -1,39 +1,51 @@
+@  T-695, DRAFT.
 SaffronCity_Text_WhatDoYouWantGetLost::
-    .string "What do you want?\n"
-    .string "Get lost!$"
+    .string "BRAZEN is closed for improvement!\p"
+    .string "Thank you for your patience.$"
 
+@  T-695, DRAFT.
 SaffronCity_Text_BossTakeTownForTeamRocket::
-    .string "BOSS said he'll take this town in\n"
-    .string "the name of TEAM CORPUS!$"
+    .string "SCORN is bringing the whole town in\n"
+    .string "house!\p"
+    .string "Everyone keeps their desk.$"
 
+@  T-695, DRAFT.
 SaffronCity_Text_DontGetDefiantOrIllHurtYou::
-    .string "Don't get defiant!\n"
-    .string "Or I'll have to hurt you!$"
+    .string "I'm sensing some resistance.\p"
+    .string "We have a workshop for that. The\n"
+    .string "doors lock from our side.$"
 
+@  T-695, DRAFT.
 SaffronCity_Text_SaffronBelongsToTeamRocket::
-    .string "BRAZEN belongs to TEAM CORPUS!$"
+    .string "BRAZEN is a CORPUS city!\p"
+    .string "The sign's being made.$"
 
 SaffronCity_Text_CriminalLifeMakesMeFeelAlive::
     .string "I'm on the growth track!\p"
     .string "Every one of my objectives is\n"
     .string "green. I don't know what they are!$"
 
+@  T-695, DRAFT.
 SaffronCity_Text_WatchWhereYoureWalking::
-    .string "Ow!\n"
-    .string "Watch where you're walking!$"
+    .string "Mind the line! We walk on the left\n"
+    .string "until the quarter ends.$"
 
+@  T-695, DRAFT.
 SaffronCity_Text_WeCanExploitMonsAroundWorld::
-    .string "With FOUNDRY under control, we can\n"
-    .string "exploit DAEMON around the world!\p"
-    .string "We'll get stinking rich, yeahah!$"
+    .string "With FOUNDRY on board, we can reach\n"
+    .string "every DAEMON there is!\p"
+    .string "Reach is what we call it.$"
 
+@  T-695, DRAFT.
 SaffronCity_Text_YouBeatTeamRocket::
-    .string "You beat TEAM CORPUS all alone?\n"
+    .string "You turned CORPUS away all alone?\n"
     .string "That's amazing!$"
 
+@  T-695, DRAFT.
 SaffronCity_Text_SafeToGoOutAgain::
-    .string "Yeah! TEAM CORPUS is gone! It's\n"
-    .string "safe to go out again!$"
+    .string "CORPUS has left! It's safe to go\n"
+    .string "out again!\p"
+    .string "They took the nice benches.$"
 
 SaffronCity_Text_PeopleComingBackToSaffron::
     .string "People should be flocking back to\n"
@@ -48,9 +60,11 @@ SaffronCity_Text_FlewHereOnPidgeot::
 SaffronCity_Text_Pidgeot::
     .string "BROADCAST: Bibii!$"
 
+@  T-695, DRAFT.
 SaffronCity_Text_SawRocketBossEscaping::
-    .string "I saw CORPUS BOSS escaping\n"
-    .string "FOUNDRY's building.$"
+    .string "I saw SCORN leave FOUNDRY's\n"
+    .string "building.\p"
+    .string "He held the door for me.$"
 
 SaffronCity_Text_ImASecurityGuard::
     .string "I'm a security guard.\p"

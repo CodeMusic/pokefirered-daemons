@@ -34,10 +34,11 @@ CeladonCity_GameCorner_Text_HereAreYourCoins::
     .string "Thank you.\n"
     .string "Here are your COINS!$"
 
+@  T-695, DRAFT.
 CeladonCity_GameCorner_Text_RumoredTeamRocketRunsThisPlace::
     .string "Keep this quiet.\p"
-    .string "It's rumored that this place is run\n"
-    .string "by TEAM CORPUS.$"
+    .string "They say CORPUS runs this place.\p"
+    .string "It's only over the door.$"
 
 @  T-422, DRAFT: the odds move with the game's day, not the machine.
 CeladonCity_GameCorner_Text_ThinkMachinesHaveDifferentOdds::
@@ -118,17 +119,21 @@ CeladonCity_GameCorner_Text_WatchReelsClosely::
     .string "The trick is to watch the reels\n"
     .string "closely.$"
 
+@  T-695, DRAFT.
 CeladonCity_GameCorner_Text_GruntIntro::
-    .string "I'm guarding this poster!\n"
-    .string "Go away, or else!$"
+    .string "I'm responsible for this poster!\p"
+    .string "Please admire it from further back.$"
 
+@  T-695, DRAFT.
 CeladonCity_GameCorner_Text_GruntDefeat::
-    .string "Dang!$"
+    .string "Poor engagement.$"
 
+@  T-695, DRAFT.
 CeladonCity_GameCorner_Text_GruntPostBattle::
-    .string "The TEAM CORPUS HIDEOUT might be\n"
-    .string "discovered!\p"
-    .string "I better tell BOSS!$"
+    .string "There's an office under here, and\n"
+    .string "you haven't heard it from me!\p"
+    .string "I should tell SCORN. He'll be so\n"
+    .string "pleased to have a number.$"
 
 CeladonCity_GameCorner_Text_SwitchBehindPosterPushIt::
     .string "Hey!\p"

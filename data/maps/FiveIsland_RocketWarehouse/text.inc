@@ -7,8 +7,8 @@ FiveIsland_RocketWarehouse_Text_PenUnlockedMonsFled::
     .string "DAEMONS appear to have DETACHED.$"
 
 FiveIsland_RocketWarehouse_Text_Grunt2Intro::
-    .string "Did you come here knowing it's TEAM\n"
-    .string "CORPUS's WAREHOUSE?$"
+    .string "Did you come here knowing it's a\n"
+    .string "CORPUS WAREHOUSE?$"
 
 FiveIsland_RocketWarehouse_Text_Grunt2Defeat::
     .string "What do you think you're doing?!$"
@@ -100,7 +100,7 @@ FiveIsland_RocketWarehouse_Text_Admin2PostBattle::
     .string "He can stay. He won't notice\n"
     .string "we've gone.\p"
     .string "I'll wait for him to finish\n"
-    .string "checking. Then TEAM CORPUS…\p"
+    .string "checking. Then CORPUS…\p"
     .string "…Until then, farewell!$"
 
 @  T-324, DRAFT.

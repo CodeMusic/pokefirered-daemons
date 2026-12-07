@@ -12,7 +12,7 @@ Route24_Text_YouDontHaveAnyRoom::
 @  T-321, DRAFT.
 Route24_Text_JoinTeamRocket::
     .string "By the way, would you like to join\n"
-    .string "TEAM CORPUS?\p"
+    .string "CORPUS?\p"
     .string "We have a graduate scheme. Real\n"
     .string "DAEMON exposure from day one!\p"
     .string "Want to join?\p"
@@ -29,8 +29,7 @@ Route24_Text_RocketDefeat::
 
 Route24_Text_YoudBecomeTopRocketLeader::
     .string "With your ability, you could\n"
-    .string "become a top leader in TEAM\l"
-    .string "CORPUS!$"
+    .string "become a top leader in CORPUS!$"
 
 Route24_Text_ShaneIntro::
     .string "I saw your feat from the grass!$"

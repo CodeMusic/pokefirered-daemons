@@ -67,7 +67,7 @@ MtMoon_1F_Text_KentDefeat::
 
 MtMoon_1F_Text_KentPostBattle::
     .string "I saw them! I'm sure they're from\n"
-    .string "TEAM CORPUS!$"
+    .string "CORPUS!$"
 
 MtMoon_1F_Text_RobbyIntro::
     .string "Go through this cave to get to\n"

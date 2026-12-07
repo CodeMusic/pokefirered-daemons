@@ -17,36 +17,48 @@ RocketHideout_B4F_Text_GiovanniPostBattle::
     .string "QS-LAB, I think. Before my time.\p"
     .string "Good luck at the tower.$"
 
+@  T-695, DRAFT.
 RocketHideout_B4F_Text_Grunt2Intro::
-    .string "I know you! You ruined our plans\n"
-    .string "at DEADSTACK!$"
+    .string "I was at DEADSTACK!\p"
+    .string "You're the reason we have a slide\n"
+    .string "about DEADSTACK.$"
 
+@  T-695, DRAFT.
 RocketHideout_B4F_Text_Grunt2Defeat::
-    .string "Burned again!$"
+    .string "Two slides.$"
 
+@  T-695, DRAFT.
 RocketHideout_B4F_Text_Grunt2PostBattle::
-    .string "Do you have something against TEAM\n"
-    .string "CORPUS?$"
+    .string "I'd do it all again.\p"
+    .string "It's in my objectives.$"
 
+@  T-695, DRAFT.
 RocketHideout_B4F_Text_Grunt3Intro::
-    .string "How can you not see the beauty of\n"
-    .string "our evil?$"
+    .string "Isn't it beautiful down here?\p"
+    .string "Nothing is out of place. We let\n"
+    .string "those go.$"
 
+@  T-695, DRAFT.
 RocketHideout_B4F_Text_Grunt3Defeat::
-    .string "Ayaya!$"
+    .string "Let go!$"
 
+@  T-695, DRAFT.
 RocketHideout_B4F_Text_Grunt3PostBattle::
-    .string "BOSS!\n"
-    .string "I'm sorry I failed you!$"
+    .string "SCORN will want to know how I did.\p"
+    .string "He always wants to know how we did.$"
 
+@  T-695, DRAFT.
 RocketHideout_B4F_Text_Grunt1Intro::
-    .string "The elevator doesn't work?\n"
-    .string "Who has the LIFT KEY?$"
+    .string "The elevator won't run.\p"
+    .string "Who signed out the LIFT KEY?$"
 
+@  T-695, DRAFT.
 RocketHideout_B4F_Text_Grunt1Defeat::
-    .string "No!$"
+    .string "I did.$"
 
+@  T-695, DRAFT.
 RocketHideout_B4F_Text_Grunt1PostBattle::
-    .string "Oh, no!\n"
-    .string "I dropped the LIFT KEY!$"
+    .string "I signed it out! And I've dropped\n"
+    .string "it!\p"
+    .string "That's two forms.$"
 

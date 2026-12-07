@@ -1,5 +1,5 @@
 VermilionCity_Mart_Text_TeamRocketAreWickedPeople::
-    .string "TEAM CORPUS buys up rare DAEMON.\n"
+    .string "CORPUS buys up rare DAEMONS.\n"
     .string "Pays well, too.\p"
     .string "The ones that don't test well,\n"
     .string "they let go out the back.\p"
