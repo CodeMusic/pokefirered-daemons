@@ -9,6 +9,7 @@
 #include "link_rfu.h"
 #include "mystery_gift.h"
 #include "graphics.h"
+#include "daemons_join.h"
 #include "strings.h"
 #include "menu.h"
 #include "data.h"
@@ -1353,6 +1354,12 @@ enum {
     STATE_WAIT_FOR_MON_CRY = 267,
 };
 
+//  T-712: the light the two cross in (daemons_join.c): white, but for the first time the two editions meet
+static u16 CrossingColour(void)
+{
+    return sTradeAnim->isLinkTrade ? EditionsJoin_Colour(2) : RGB_WHITE;
+}
+
 static bool8 DoTradeAnim_Cable(void)
 {
     u16 evoTarget;
@@ -1533,7 +1540,7 @@ static bool8 DoTradeAnim_Cable(void)
         }
         break;
     case STATE_CROSSING_BLEND_WHITE_1:
-        BlendPalettes(0x1, 16, RGB_WHITEALPHA);
+        BlendPalettes(0x1, 16, CrossingColour());
         sTradeAnim->state++;
         break;
     case STATE_CROSSING_BLEND_WHITE_2:
@@ -1541,7 +1548,7 @@ static bool8 DoTradeAnim_Cable(void)
         sTradeAnim->state++;
         break;
     case STATE_CROSSING_BLEND_WHITE_3:
-        BlendPalettes(0x1, 16, RGB_WHITEALPHA);
+        BlendPalettes(0x1, 16, CrossingColour());
         sTradeAnim->state++;
         break;
     case STATE_CROSSING_CREATE_MON_PICS:
@@ -1581,6 +1588,8 @@ static bool8 DoTradeAnim_Cable(void)
             gSprites[sTradeAnim->monSpriteIds[TRADE_PLAYER]].invisible = TRUE;
             gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]].invisible = TRUE;
             BlendPalettes(0x1, 0, RGB_WHITEALPHA);
+            if (sTradeAnim->isLinkTrade)
+                EditionsJoin_Shown(2);
         }
         break;
     case STATE_CROSSING_LINK_MONS_EXIT:
@@ -2017,15 +2026,15 @@ static bool8 DoTradeAnim_Wireless(void)
         }
         break;
     case STATE_CROSSING_BLEND_WHITE_1:
-        BlendPalettes(0x8, 16, RGB_WHITEALPHA);
+        BlendPalettes(0x8, 16, CrossingColour());
         sTradeAnim->state++;
         break;
     case STATE_CROSSING_BLEND_WHITE_2:
-        BlendPalettes(0x8, 16, RGB_WHITEALPHA);
+        BlendPalettes(0x8, 16, CrossingColour());
         sTradeAnim->state++;
         break;
     case STATE_CROSSING_BLEND_WHITE_3:
-        BlendPalettes(0x8, 16, RGB_WHITEALPHA);
+        BlendPalettes(0x8, 16, CrossingColour());
         sTradeAnim->state++;
         break;
     case STATE_CROSSING_CREATE_MON_PICS:
@@ -2065,6 +2074,8 @@ static bool8 DoTradeAnim_Wireless(void)
             gSprites[sTradeAnim->monSpriteIds[TRADE_PLAYER]].invisible = TRUE;
             gSprites[sTradeAnim->monSpriteIds[TRADE_PARTNER]].invisible = TRUE;
             CreateTask(Task_CloseCenterWhiteColumn, 5);
+            if (sTradeAnim->isLinkTrade)
+                EditionsJoin_Shown(2);
         }
         break;
     case STATE_CROSSING_LINK_MONS_EXIT:

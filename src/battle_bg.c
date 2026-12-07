@@ -3,6 +3,7 @@
 #include "daemons_battle_bg.h" // T-481 A
 #include "gflib.h"
 #include "fieldmap.h"
+#include "daemons_join.h"
 #include "battle.h"
 #include "battle_bg.h"
 #include "battle_message.h"
@@ -1008,7 +1009,7 @@ void InitLinkBattleVsScreen(u8 taskId)
         break;
     case 1:
         palId = AllocSpritePalette(TAG_VS_LETTERS);
-        gPlttBufferUnfaded[OBJ_PLTT_ID(palId) + 15] = gPlttBufferFaded[OBJ_PLTT_ID(palId) + 15] = RGB_WHITE;
+        gPlttBufferUnfaded[OBJ_PLTT_ID(palId) + 15] = gPlttBufferFaded[OBJ_PLTT_ID(palId) + 15] = EditionsJoin_Colour(gBattleTypeFlags & BATTLE_TYPE_MULTI ? 4 : 2);  // T-712
         gBattleStruct->linkBattleVsSpriteId_V = CreateSprite(&sVsLetter_V_SpriteTemplate, 108, 80, 0);
         gBattleStruct->linkBattleVsSpriteId_S = CreateSprite(&sVsLetter_S_SpriteTemplate, 132, 80, 0);
         gSprites[gBattleStruct->linkBattleVsSpriteId_V].invisible = TRUE;
@@ -1043,6 +1044,7 @@ void InitLinkBattleVsScreen(u8 taskId)
 
             PlaySE(SE_M_HARDEN);
             DestroyTask(taskId);
+            EditionsJoin_Shown(gBattleTypeFlags & BATTLE_TYPE_MULTI ? 4 : 2);
             gSprites[gBattleStruct->linkBattleVsSpriteId_V].invisible = FALSE;
             gSprites[gBattleStruct->linkBattleVsSpriteId_S].invisible = FALSE;
             gSprites[gBattleStruct->linkBattleVsSpriteId_S].oam.tileNum += 0x40;
