@@ -2058,6 +2058,9 @@
 //  it, as AWAY's ASKED (T-358). The outbox (sector 31) holds the call too, with no save needed.
 #define FLAG_WIRE_CALLING                    (DAEMONS_FLAGS_START + 0x334)
 
+//  T-712: CONTENT and CONTEXT have met over a link, and this cartridge has shown their colour (daemons_join.c). Once.
+#define FLAG_EDITIONS_MET                    (DAEMONS_FLAGS_START + 0x335)
+
 #define DAEMONS_FLAGS_COUNT           0x400
 #define DAEMONS_FLAGS_END             (DAEMONS_FLAGS_START + DAEMONS_FLAGS_COUNT - 1)
 #define DAEMONS_FLAGS_SIZE            (DAEMONS_FLAGS_COUNT / 8)
