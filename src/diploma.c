@@ -42,6 +42,9 @@ static void Task_DiplomaExit(u8);
 static const u32 sDiplomaGfx[] = INCBIN_U32("graphics/diploma/diploma.4bpp.lz");
 static const u32 sDiplomaTilemap[] = INCBIN_U32("graphics/diploma/diploma.bin.lz");
 static const u16 sDiplomaPal[] = INCBIN_U16("graphics/diploma/diploma.gbapal");
+// T-775: the words' own colours: the map's ink, and a shadow of the paper's darker tone (tools/gbacertificate.py).
+// They used whatever the dialogue box before this screen had left in the palette's last row: greys meant for white.
+static const u16 sDiplomaTextPal[] = { RGB(29, 28, 26), RGB(31, 30, 29), RGB(5, 5, 6), RGB(24, 22, 18) };
 
 // Leftover text from RSE (some of which is also unused there)
 static const u8 sText_Player[] = _("{HIGHLIGHT TRANSPARENT}プレイヤー");
@@ -244,6 +247,7 @@ static bool8 DiplomaLoadGfx(void)
         break;
     case 3:
         LoadPalette(sDiplomaPal, BG_PLTT_ID(0), sizeof(sDiplomaPal));
+        LoadPalette(sDiplomaTextPal, BG_PLTT_ID(15), sizeof(sDiplomaTextPal));
         // fallthrough
     default:
         // Finished
