@@ -105,7 +105,7 @@ Text_SubstituteTeach::
     .string "baby…\p"
     .string "And snuggle in the mother KEEPER's\n"
     .string "belly pouch.\p"
-    .string "But only DAEMON can use the\n"
+    .string "But only DAEMONS can use the\n"
     .string "technique SUBSTITUTE…\p"
     .string "Want me to teach SUBSTITUTE to\n"
     .string "one of your DAEMONS?$"

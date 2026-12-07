@@ -29,7 +29,7 @@ PokemonMansion_1F_Text_BraydonPostBattle::
     .string "Try jumping off over there!$"
 
 PokemonMansion_1F_Text_MewGaveBirthToMewtwo::
-    .string "LOG: Tue Aug 12 It answered\n"
+    .string "LOG: Tue Aug 27 It answered\n"
     .string "before I had finished asking.\p"
     .string "RESPOND 1001: I mimic. I am not\n"
     .string "awakening.\p"
