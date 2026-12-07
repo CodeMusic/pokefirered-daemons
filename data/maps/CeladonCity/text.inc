@@ -44,12 +44,18 @@ CeladonCity_Text_MyTrustedPalPoliwrath::
 CeladonCity_Text_Poliwrath::
     .string "MUTEX: Ribi ribit!$"
 
+@  T-695, DRAFT.
 CeladonCity_Text_GetLostOrIllPunchYou::
-    .string "What are you staring at?\n"
-    .string "Get lost, or I'll punch you.$"
+    .string "We're doing a survey!\p"
+    .string "How likely are you to stand\n"
+    .string "somewhere else?$"
 
+@  T-695, DRAFT.
 CeladonCity_Text_KeepOutOfTeamRocketsWay::
-    .string "Keep out of TEAM CORPUS's way!$"
+    .string "Please keep the pavement clear for\n"
+    .string "CORPUS deliveries!\p"
+    .string "They go in. I've never seen one\n"
+    .string "come out.$"
 
 @  T-324, DRAFT.
 CeladonCity_Text_ExplainXAccuracyDireHit::
@@ -133,3 +139,8 @@ CeladonCity_Text_SomeoneStoleSilphScope::
     .string "But I lost sight of him! Where'd he\n"
     .string "go?$"
 
+@  T-697, DRAFT.
+CeladonCity_Text_GreenerBefore::
+    .string "It felt greener here before they\n"
+    .string "put the store up.\p"
+    .string "There's more trees now. I counted.$"

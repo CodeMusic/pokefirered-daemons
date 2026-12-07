@@ -80,6 +80,11 @@ CeladonCity_EventScript_Boy::
 	msgbox CeladonCity_Text_ScaldedTongueOnTea, MSGBOX_NPC
 	end
 
+@  T-697: a kid looking at the DEPT. STORE (craft rule 2's own example, bible 0.1).
+CeladonCity_EventScript_GreenerBefore::
+	msgbox CeladonCity_Text_GreenerBefore, MSGBOX_NPC
+	end
+
 CeladonCity_EventScript_SilphCoScientist::
 	msgbox CeladonCity_Text_SomeoneStoleSilphScope, MSGBOX_NPC
 	end
