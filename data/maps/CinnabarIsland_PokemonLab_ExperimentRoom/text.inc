@@ -24,9 +24,9 @@ CinnabarIsland_PokemonLab_ExperimentRoom_Text_HaveYouAFossilForMe::
     .string "Hiya!\p"
     .string "I am important doctor. Yes, very\n"
     .string "much so, indeed.\p"
-    .string "Here, I study rare DAEMON fossils.\n"
+    .string "Here, I study rare DAEMON CORES.\n"
     .string "All the time, I study.\p"
-    .string "You! Have you a fossil for me?$"
+    .string "You! Have you a CORE for me?$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_NoIsTooBad::
     .string "No!\n"
@@ -41,7 +41,7 @@ CinnabarIsland_PokemonLab_ExperimentRoom_Text_TakesTimeGoForWalkJP::
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_FossilMonBackToLife::
     .string "You late.\n"
     .string "Where were you?\p"
-    .string "Your fossil is back to life!\n"
+    .string "Your CORE is back to life!\n"
     .string "It was {STR_VAR_1} like I think!$"
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_ReceivedMonFromDoctor::
@@ -54,7 +54,7 @@ CinnabarIsland_PokemonLab_ExperimentRoom_Text_NoRoomForPokemon::
 
 CinnabarIsland_PokemonLab_ExperimentRoom_Text_ThatFossilIsOfMonMakeItLiveAgain::
     .string "Oh! That is {STR_VAR_2}!\p"
-    .string "It is fossil of {STR_VAR_1}, a DAEMON\n"
+    .string "It is CORE of {STR_VAR_1}, a DAEMON\n"
     .string "that is already extinct!\p"
     .string "My Resurrection Machine will make\n"
     .string "that DAEMON live again!$"

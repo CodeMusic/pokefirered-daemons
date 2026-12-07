@@ -1,5 +1,5 @@
 SSAnne_1F_Room2_Text_TylerIntro::
-    .string "I love DAEMON! Do you?$"
+    .string "I love DAEMONS! Do you?$"
 
 SSAnne_1F_Room2_Text_TylerDefeat::
     .string "Wow! \n"

@@ -357,7 +357,7 @@ extern const u8 SaffronCity_MrPsychicsHouse_Text_OwlConcession[];
 extern const u8 SaffronCity_MrPsychicsHouse_Text_NotMineToDeliver[];
 extern const u8 SaffronCity_Text_SilphsLatestProduct[];
 
-static const u8 sTitle_Lab_Iter[]          = _("ITER 35");
+static const u8 sTitle_Lab_Iter[]          = _("TERMINAL LOG");
 //  T-235: the session the station's log withholds, told by ARTSAI -- the Five Witnesses' reward. The words are the
 //  user's to approve (on the private field-test page); until then the ROM holds only where they go.
 static const u8 sTitle_Lab_Transcript[]    = _("TRANSCRIPT");

@@ -25,7 +25,7 @@ FuchsiaCity_Gym_Text_KogaPostBattle::
 
 FuchsiaCity_Gym_Text_KogaExplainSoulBadge::
 	.string "Now that you have the SKEW MARK,\n"
-	.string "the DEFENSE of your DAEMON\l"
+	.string "the DEFENSE of your DAEMONS\l"
 	.string "increases!\p"
 	.string "It also lets you TRAVERSE outside\n"
 	.string "of battle!\p"

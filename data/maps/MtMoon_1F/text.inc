@@ -56,7 +56,7 @@ MtMoon_1F_Text_IrisDefeat::
 
 MtMoon_1F_Text_IrisPostBattle::
     .string "I came because I heard there are\n"
-    .string "some very rare fossils here.$"
+    .string "some very rare CORES here.$"
 
 MtMoon_1F_Text_KentIntro::
     .string "Suspicious men are in the cave.\n"

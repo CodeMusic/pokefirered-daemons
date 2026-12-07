@@ -3,7 +3,7 @@ SilphCo_3F_Text_WhatAmIToDo::
     .string "to do?$"
 
 SilphCo_3F_Text_YouAndYourMonsSavedUs::
-    .string "{PLAYER}! You and your DAEMON\n"
+    .string "{PLAYER}! You and your DAEMONS\n"
     .string "saved us!$"
 
 SilphCo_3F_Text_GruntIntro::

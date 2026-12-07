@@ -1,6 +1,6 @@
 PokemonTower_1F_Text_ErectedInMemoryOfDeadMons::
     .string "DAEMON TOWER was erected in the\n"
-    .string "memory of DAEMON that died.$"
+    .string "memory of DAEMONS that died.$"
 
 PokemonTower_1F_Text_ComeToPayRespectsSon::
     .string "Did you come to pay respects?\p"

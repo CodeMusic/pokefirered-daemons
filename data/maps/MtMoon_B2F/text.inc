@@ -1,6 +1,6 @@
 MtMoon_B2F_Text_MiguelIntro::
     .string "Hey, stop!\p"
-    .string "I found these fossils!\n"
+    .string "I found these CORES!\n"
     .string "They're both mine!$"
 
 MtMoon_B2F_Text_MiguelDefeat::
@@ -8,21 +8,21 @@ MtMoon_B2F_Text_MiguelDefeat::
     .string "I'll share!$"
 
 MtMoon_B2F_Text_WellEachTakeAFossil::
-    .string "We'll each take a fossil!\n"
+    .string "We'll each take a CORE!\n"
     .string "No being greedy!$"
 
 MtMoon_B2F_Text_ThenThisFossilIsMine::
     .string "All right.\n"
-    .string "Then this fossil is mine!$"
+    .string "Then this CORE is mine!$"
 
 MtMoon_B2F_Text_LabOnCinnabarRegeneratesFossils::
     .string "Far away, on QUICKSILVER, there's\n"
     .string "a DAEMON LAB.\p"
-    .string "They do research on regenerating\n"
-    .string "fossils.$"
+    .string "They do research on restarting\n"
+    .string "CORES.$"
 
 MtMoon_B2F_Text_Grunt1Intro::
-    .string "We're monetising the fossil layer!\p"
+    .string "We're monetising the CORE layer!\p"
     .string "Ground floor opportunity!$"
 
 MtMoon_B2F_Text_Grunt1Defeat::
@@ -51,7 +51,7 @@ MtMoon_B2F_Text_Grunt3Defeat::
     .string "Strong performance.$"
 
 MtMoon_B2F_Text_Grunt3PostBattle::
-    .string "Any fossils you recover belong to\n"
+    .string "Any CORES you recover belong to\n"
     .string "CORPUS. Thanks!$"
 
 MtMoon_B2F_Text_Grunt4Intro::

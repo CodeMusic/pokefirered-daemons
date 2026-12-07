@@ -85,14 +85,14 @@ FuchsiaCity_Text_LaprasSign::
 @  T-324, DRAFT.
 FuchsiaCity_Text_OmanyteSign::
     .string "Name: MAGTAPE\p"
-    .string "Restored from a fossil.\p"
+    .string "Restored from a CORE.\p"
     .string "Read it from the start.\n"
     .string "It cannot skip ahead.$"
 
 @  T-324, DRAFT.
 FuchsiaCity_Text_KabutoSign::
     .string "Name: DRUM\p"
-    .string "Restored from a fossil.\n"
+    .string "Restored from a CORE.\n"
     .string "It still turns.$"
 
 @ Unused. May have been meant to be the placeholder text for the zoo mons, similar to RB's "!" text
@@ -108,7 +108,7 @@ Text_SubstituteTeach::
     .string "But only DAEMON can use the\n"
     .string "technique SUBSTITUTE…\p"
     .string "Want me to teach SUBSTITUTE to\n"
-    .string "one of your DAEMON?$"
+    .string "one of your DAEMONS?$"
 
 Text_SubstituteDeclined::
     .string "Oh, really?\n"

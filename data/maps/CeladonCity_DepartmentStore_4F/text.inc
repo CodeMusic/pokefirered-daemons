@@ -4,7 +4,7 @@ CeladonCity_DepartmentStore_4F_Text_GettingPokeDollAsPresent::
 
 CeladonCity_DepartmentStore_4F_Text_CanRunAwayWithPokeDoll::
     .string "I heard something useful.\p"
-    .string "You can run from wild DAEMON by\n"
+    .string "You can run from wild DAEMONS by\n"
     .string "distracting them with a DECOY!$"
 
 @  T-324, DRAFT.

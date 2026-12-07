@@ -191,7 +191,7 @@ Help_Text_WhatIsAGym::
 
 Help_Text_AnswerPlayingForFirstTime::
 	.string "You become the main character,\n"
-	.string "exploring the world of DAEMON. By\l"
+	.string "exploring the world of DAEMONS. By\l"
 	.string "talking to people and solving mysteries,\l"
 	.string "new paths will open to you. Strive for\l"
 	.string "the goal together with your wonderful\l"
@@ -1528,7 +1528,7 @@ Help_Text_DescTheHelpSystem::
 
 Help_Text_DescTheGame::
 	.string "You become the main character to\n"
-	.string "explore the world of DAEMON! By\l"
+	.string "explore the world of DAEMONS! By\l"
 	.string "talking to people and solving mysteries,\l"
 	.string "new paths will open to you. Strive for\l"
 	.string "the goal together with your wonderful\l"

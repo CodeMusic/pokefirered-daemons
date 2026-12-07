@@ -59,7 +59,7 @@ RockTunnel_1F_Text_DanaIntro::
     .string "DAEMON.$"
 
 RockTunnel_1F_Text_DanaDefeat::
-    .string "I'm out of DAEMON!$"
+    .string "I'm out of DAEMONS!$"
 
 RockTunnel_1F_Text_DanaPostBattle::
     .string "You looked cute and harmless.\n"

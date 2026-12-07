@@ -31,7 +31,7 @@ Text_MomExplainHPGetPotions::
 	.string "I just heard from CRYSTAL CLEAR.\p"
 	.string "She said that DAEMON's energy is\n"
 	.string "measured in HP.\p"
-	.string "If your DAEMON lose their HP, you\n"
+	.string "If your DAEMONS lose their HP, you\n"
 	.string "can restore them at any\l"
 	.string "CHECKPOINT.\p"
 	.string "If you're going to travel far away,\n"

@@ -7,7 +7,7 @@ CinnabarIsland_Gym_Text_PhotoOfBlaineAndFuji::
 CinnabarIsland_PokemonLab_Entrance_Text_StudyMonsExtensively::
     .string "We study DAEMONS extensively every\n"
     .string "day.\p"
-    .string "People often bring us rare DAEMON\n"
+    .string "People often bring us rare DAEMONS\n"
     .string "for examination.$"
 
 CinnabarIsland_PokemonLab_Entrance_Text_PhotoOfLabFounderDrFuji::

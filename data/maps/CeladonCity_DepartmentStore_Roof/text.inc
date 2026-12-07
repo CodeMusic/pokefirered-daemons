@@ -31,7 +31,7 @@ CeladonCity_DepartmentStore_Roof_Text_YaySodaPopHaveThis::
 CeladonCity_DepartmentStore_Roof_Text_ExplainTM20::
     .string "PLUGIN20 contains SAFEGUARD.\p"
     .string "It's a ROUTINE that prevents status\n"
-    .string "problems among your DAEMON.$"
+    .string "problems among your DAEMONS.$"
 
 CeladonCity_DepartmentStore_Roof_Text_YayLemonadeHaveThis::
     .string "Yay!\p"

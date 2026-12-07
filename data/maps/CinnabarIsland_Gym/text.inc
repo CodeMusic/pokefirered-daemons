@@ -18,7 +18,7 @@ CinnabarIsland_Gym_Text_FireBlastIsUltimateFireMove::
 CinnabarIsland_Gym_Text_ExplainVolcanoBadge::
 	.string "Hah!\p"
 	.string "The HEAT MARK heightens the\n"
-	.string "SPECIAL abilities of your DAEMON!\p"
+	.string "SPECIAL abilities of your DAEMONS!\p"
 	.string "ENTROPY! Everything here runs a\n"
 	.string "little hot.\p"
 	.string "You'll notice. That's the idea!\n"
