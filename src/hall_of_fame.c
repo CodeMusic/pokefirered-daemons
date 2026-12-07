@@ -1182,6 +1182,8 @@ static void Hof_InitBgs(void)
 
 static bool8 DrawHofBackground(void)
 {
+    u8 y, band;
+
     switch (sHofGfxPtr->state)
     {
     case 0:
@@ -1195,7 +1197,18 @@ static bool8 DrawHofBackground(void)
         FillBgTilemapBufferRect_Palette0(1, 1, 0, 0, 0x20, 2);
         FillBgTilemapBufferRect_Palette0(1, 0, 0, 3, 0x20, 0xB);
         FillBgTilemapBufferRect_Palette0(1, 1, 0, 0xE, 0x20, 6);
-        FillBgTilemapBufferRect_Palette0(3, 2, 0, 0, 0x20, 0x20);
+        // T-809: the paper it records you on. DAEMONS tools/genhof.py draws these tiles and says which is which.
+        for (y = 0; y < 20; y++)
+        {
+            band = (y >> 1) & 1;
+            FillBgTilemapBufferRect_Palette0(3, 2 + band, 0, y, 30, 1);
+            FillBgTilemapBufferRect_Palette0(3, 4 + (y & 1), 0, y, 1, 1);
+            FillBgTilemapBufferRect_Palette0(3, 6 + band, 1, y, 1, 1);
+            FillBgTilemapBufferRect_Palette0(3, 10 + band, 11, y, 1, 1);
+            FillBgTilemapBufferRect_Palette0(3, 10 + band, 18, y, 1, 1);
+            FillBgTilemapBufferRect_Palette0(3, 8 + band, 28, y, 1, 1);
+            FillBgTilemapBufferRect_Palette0(3, 4 + (y & 1), 29, y, 1, 1);
+        }
 
         CopyBgTilemapBufferToVram(1);
         CopyBgTilemapBufferToVram(3);

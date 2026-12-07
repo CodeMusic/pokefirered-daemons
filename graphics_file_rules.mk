@@ -336,7 +336,7 @@ $(BERRYPOUCHGFXDIR)/background.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -num_tiles 52 -Wnum_tiles
 
 $(HALLOFFAMEGFXDIR)/hall_of_fame.4bpp: %.4bpp: %.png
-	$(GFX) $< $@ -num_tiles 29 -Wnum_tiles
+	$(GFX) $< $@ -num_tiles 12 -Wnum_tiles
 
 $(TILESETGFXDIR)/primary/general/anim/water_current_landwatersedge/7.4bpp: %.4bpp: %.png
 	$(GFX) $< $@ -num_tiles 47 -Wnum_tiles
