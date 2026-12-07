@@ -104,9 +104,8 @@ FiveIsland_RocketWarehouse_Movement_TyApproaches::
 	walk_down
 	step_end
 
-@  T-19. Both men are in this room and Scorn does not recognise him. They
-@  worked the same operation from opposite ends and were never in a room; now
-@  they are, and he is facing the right way, and nothing happens.
+@  T-19. Both men are in this room. TY is the one who hired SCORN (vision.md
+@  4.4; T-700); he is facing the right way, and nothing happens.
 @
 @  8.2a: the breakthrough is not new dialogue, it is him hearing the sentence
 @  he already said. One beat. He has NOTICED and he has not understood, and
