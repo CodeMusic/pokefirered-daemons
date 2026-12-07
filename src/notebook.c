@@ -410,9 +410,9 @@ static void Notebook_WriteChoices(u8 *dest)
     StringExpandPlaceholders(dest, buf);
 }
 static const u8 sText_Lab_Transcript[]     = _("TRANSCRIPT. SEPT 3.\pThe page is here. Its words are\nwaiting to be approved.");
-static const u8 sTitle_Run_Mar4[]          = _("MAR 4");
-static const u8 sTitle_Run_Apr19[]         = _("APR 19");
-static const u8 sTitle_Run_Aug12[]         = _("AUG 12");
+static const u8 sTitle_Run_Jul30[]         = _("JUL 30");
+static const u8 sTitle_Run_Aug13[]         = _("AUG 13");
+static const u8 sTitle_Run_Aug27[]         = _("AUG 27");
 static const u8 sTitle_Run_Fatal[]         = _("NO DATE");
 static const u8 sTitle_File_Minutes[]      = _("MINUTES");
 static const u8 sTitle_File_Requisition[]  = _("REQUISITION");
@@ -481,9 +481,9 @@ static const struct NotebookEntry sEntries[] =
     { NB_LAB_NOTES,    NB_KIND_TEXT,  0, FLAG_ARTSAI_PAGE,              0, sTitle_Lab_Transcript,      sText_Lab_Transcript },
     { NB_LAB_NOTES,    NB_KIND_CHOICES, 0, FLAG_INDEX_WRITES,           0, sTitle_Lab_Choices,         NULL },   // T-257
     NB_DOC_LAB_NOTES_6
-    { NB_RUN_LOGS,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_RUN_MAR4,        0, sTitle_Run_Mar4,            PokemonMansion_1F_Text_NewMonDiscoveredInGuyanaJungle },
-    { NB_RUN_LOGS,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_RUN_APR19,       0, sTitle_Run_Apr19,           PokemonMansion_1F_Text_ChristenedDiscoveredMonMew },
-    { NB_RUN_LOGS,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_RUN_AUG12,       0, sTitle_Run_Aug12,           PokemonMansion_1F_Text_MewGaveBirthToMewtwo },
+    { NB_RUN_LOGS,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_RUN_MAR4,        0, sTitle_Run_Jul30,           PokemonMansion_1F_Text_NewMonDiscoveredInGuyanaJungle },
+    { NB_RUN_LOGS,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_RUN_APR19,       0, sTitle_Run_Aug13,           PokemonMansion_1F_Text_ChristenedDiscoveredMonMew },
+    { NB_RUN_LOGS,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_RUN_AUG12,       0, sTitle_Run_Aug27,           PokemonMansion_1F_Text_MewGaveBirthToMewtwo },
     { NB_RUN_LOGS,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_RUN_FATAL,       0, sTitle_Run_Fatal,           PokemonMansion_B1F_Text_MewtwoIsFarTooPowerful },
     NB_DOC_RUN_LOGS_5
     NB_DOC_RUN_LOGS_6
