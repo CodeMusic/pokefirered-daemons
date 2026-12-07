@@ -1,30 +1,39 @@
+@  T-694, DRAFT.
 PokemonTower_6F_Text_AngelicaIntro::
-    .string "Give…me…\n"
-    .string "blood…$"
+    .string "Still running…\n"
+    .string "Still running…$"
 
+@  T-694, DRAFT.
 PokemonTower_6F_Text_AngelicaDefeat::
-    .string "Groan!$"
+    .string "…Stopped.$"
 
+@  T-694, DRAFT.
 PokemonTower_6F_Text_AngelicaPostBattle::
-    .string "I feel anemic and weak…$"
+    .string "I was saying someone's words.\p"
+    .string "I don't know whose they were.$"
 
+@  T-694, DRAFT.
 PokemonTower_6F_Text_EmiliaIntro::
-    .string "Urff…\n"
-    .string "Kwaah!$"
+    .string "No one is coming…\n"
+    .string "No one is…$"
 
+@  T-694, DRAFT.
 PokemonTower_6F_Text_EmiliaDefeat::
-    .string "Something fell out!$"
+    .string "Something let go!$"
 
+@  T-694, DRAFT.
 PokemonTower_6F_Text_EmiliaPostBattle::
-    .string "My hair didn't fall out!\n"
-    .string "It was a malevolent spirit!$"
+    .string "My hands are cold.\p"
+    .string "Something was borrowing them.$"
 
+@  T-694, DRAFT.
 PokemonTower_6F_Text_JenniferIntro::
-    .string "Ke…ke…ke…\n"
-    .string "ke…ke…ke!$"
+    .string "Who… is… it…\n"
+    .string "waiting… for…$"
 
+@  T-694, DRAFT.
 PokemonTower_6F_Text_JenniferDefeat::
-    .string "Keee!$"
+    .string "Oh!$"
 
 PokemonTower_6F_Text_JenniferPostBattle::
     .string "What's going on here?$"
@@ -33,11 +42,14 @@ PokemonTower_6F_Text_BeGoneIntruders::
     .string "Be gone…\n"
     .string "Intruders…$"
 
+@  T-694, DRAFT.
 PokemonTower_6F_Text_GhostWasCubonesMother::
-    .string "The ghost was the restless spirit\n"
-    .string "of ARTEFACT's mother!$"
+    .string "The REMNANT had been ARTEFACT's\n"
+    .string "mother.$"
 
+@  T-694, DRAFT.
 PokemonTower_6F_Text_MothersSpiritWasCalmed::
-    .string "The mother's spirit was calmed.\p"
-    .string "It departed to the afterlife…$"
+    .string "It isn't waiting any more.\p"
+    .string "No one here can say where a thing\n"
+    .string "goes when it stops.$"
 
