@@ -87,7 +87,7 @@ SaffronCity_Gym_Text_StacyPostBattle::
 SaffronCity_Gym_Text_TyronIntro::
     .string "You understand, don't you?\p"
     .string "That power alone isn't enough to win\n"
-    .string "in the world of DAEMON?$"
+    .string "in the world of DAEMONS?$"
 
 SaffronCity_Gym_Text_TyronDefeat::
     .string "I don't believe this!$"
@@ -142,7 +142,7 @@ SaffronCity_Gym_Text_PrestonPostBattle::
 @ T-503, DRAFT.
 SaffronCity_Gym_Text_GymGuyAdvice::
     .string "Yo! Champ in making!\p"
-    .string "MATTE's DAEMON don't use force.\n"
+    .string "MATTE's DAEMONS don't use force.\n"
     .string "They read you, and steer you!\p"
     .string "LOGIC daemons are weak against\n"
     .string "CONTEXT daemons!\p"

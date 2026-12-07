@@ -82,7 +82,7 @@ RockTunnel_B1F_Text_EricPostBattle::
     .string "yours, kid!$"
 
 RockTunnel_B1F_Text_WinstonIntro::
-    .string "I draw illustrations of DAEMON when\n"
+    .string "I draw illustrations of DAEMONS when\n"
     .string "I'm home.$"
 
 RockTunnel_B1F_Text_WinstonDefeat::

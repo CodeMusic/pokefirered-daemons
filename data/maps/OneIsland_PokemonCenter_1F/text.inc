@@ -57,7 +57,7 @@ OneIsland_PokemonCenter_1F_Text_CanYouDeliverThisMeteoritePlayer::
     .string "He has this thing for rare rocks\n"
     .string "and gems.\p"
     .string "We keep in touch, being fellow\n"
-    .string "maniacs.\p"
+    .string "collectors.\p"
     .string "So, can I get you to deliver this\n"
     .string "METEORITE to him?$"
 

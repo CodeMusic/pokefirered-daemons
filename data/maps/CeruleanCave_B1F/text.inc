@@ -1,6 +1,3 @@
-CeruleanCave_B1F_Text_Mew::
-    .string "Mew!$"
-
 CeruleanCave_B1F_Text_StarrLooksAtYou::
     .string "S.T.A.R.R. is looking at you.$"
 

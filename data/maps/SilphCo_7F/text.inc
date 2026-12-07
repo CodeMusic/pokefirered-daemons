@@ -106,7 +106,7 @@ SilphCo_7F_Text_RivalIntro::
     .string "see if anything had changed.$"
 
 SilphCo_7F_Text_RivalDefeat::
-    .string "So. You are ready for BOSS CORPUS.$"
+    .string "So. You are ready for SCORN.$"
 
 SilphCo_7F_Text_RivalVictory::
     .string "{RIVAL}“おまえなあ‥\p"

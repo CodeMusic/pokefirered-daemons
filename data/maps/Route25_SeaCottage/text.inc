@@ -79,8 +79,8 @@ Route25_SeaCottage_Text_TeleporterIsDisplayed::
     .string "PORT monitor.$"
 
 Route25_SeaCottage_Text_InitiatedTeleportersCellSeparator::
-    .string "{PLAYER} initiated the TELEPORTER's\n"
-    .string "Cell Separator.$"
+    .string "{PLAYER} ran the SEPARATION\n"
+    .string "SYSTEM.$"
 
 Route25_SeaCottage_Text_BillsFavoriteMonList::
     .string "The ones HOLT withdrew himself.$"

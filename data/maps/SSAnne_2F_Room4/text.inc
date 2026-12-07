@@ -17,6 +17,6 @@ SSAnne_2F_Room4_Text_DawnDefeat::
     .string "Take it easy!$"
 
 SSAnne_2F_Room4_Text_DawnPostBattle::
-    .string "Oh, I adore your strong DAEMON!\n"
+    .string "Oh, I adore your strong DAEMONS!\n"
     .string "Oh, how I envy you for them!$"
 

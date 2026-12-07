@@ -48,7 +48,7 @@ Route9_Text_JeremyIntro::
 
 Route9_Text_JeremyDefeat::
     .string "Keep it coming, eh!\p"
-    .string "Oh wait. I'm out of DAEMON!$"
+    .string "Oh wait. I'm out of DAEMONS!$"
 
 Route9_Text_JeremyPostBattle::
     .string "You sure had guts standing up to\n"
