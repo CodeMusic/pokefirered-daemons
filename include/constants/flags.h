@@ -2011,6 +2011,10 @@
 #define FLAG_GOT_SHADOW_BOOK                 (DAEMONS_FLAGS_START + 0x160)
 #define FLAG_HIDE_SHADOW_BOOK                (DAEMONS_FLAGS_START + 0x161)
 
+//  T-709: PENUMBRA, the book on ROUTE 23. Set when it is taken: it files the book's pages in the NOTEBOOK, and hides
+//  the ball it lay in (so it is the object's own flag).
+#define FLAG_NOTEBOOK_PENUMBRA               (DAEMONS_FLAGS_START + 0x162)
+
 //  T-547: THE BLANK TABLET in BLANCHE -- each face's thirteenth line, once read, never shows again (src/daemons_blank_tablet.c).
 #define FLAG_BLANK_TABLET_FRONT_READ         (DAEMONS_FLAGS_START + 0x1D0)   // the night face's, read in 3:30-3:59
 #define FLAG_BLANK_TABLET_BACK_READ          (DAEMONS_FLAGS_START + 0x1D1)   // the dawn face's, read in THE CREATOR'S HOUR

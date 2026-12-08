@@ -89,6 +89,7 @@ static const u8 sNoteAbout_NOTEBOOK_DOC_CORRESPONDENCE_7[] = _("A card, crowded 
 static const u8 sNoteAbout_NOTEBOOK_LOOSE_PAINTING[] = _("Words from a painting, scrambled.");
 static const u8 sNoteAbout_NOTEBOOK_LOOSE_PAINTING_READ[] = _("The same words, held still.");
 static const u8 sNoteAbout_LIONESS_REPLY_GIVEN[] = _("A card that came home from the ship.");
+static const u8 sNoteAbout_NOTEBOOK_PENUMBRA[] = _("A walker's book, left in the grass.");
 
 static const struct NotebookNote sNotebookNotes[] =
 {
@@ -203,4 +204,5 @@ static const struct NotebookNote sNotebookNotes[] =
     { FLAG_NOTEBOOK_LOOSE_PAINTING, 107, MAP_SSANNE_1F_CORRIDOR, sNoteAbout_NOTEBOOK_LOOSE_PAINTING },
     { FLAG_NOTEBOOK_LOOSE_PAINTING_READ, 108, MAP_NEXUS, sNoteAbout_NOTEBOOK_LOOSE_PAINTING_READ },
     { FLAG_LIONESS_REPLY_GIVEN, 109, MAP_PALLET_TOWN_PLAYERS_HOUSE_1F, sNoteAbout_LIONESS_REPLY_GIVEN },
+    { FLAG_NOTEBOOK_PENUMBRA, 111, MAP_ROUTE23, sNoteAbout_NOTEBOOK_PENUMBRA },
 };

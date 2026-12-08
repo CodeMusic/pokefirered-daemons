@@ -61,6 +61,7 @@ enum
     NB_THE_YEAR,           // T-416: a line for a day of the year, as it arrives (DRAFT)
     NB_DREAM_LOG,          // T-412: YOUR DREAMS, each the first dawn after a milestone (DRAFT)
     NB_READS,              // T-459 B: THE LOG -- reads on arrival and leans in battle, counted (DRAFT)
+    NB_PENUMBRA,           // T-709: PENUMBRA, the walker's book from ROUTE 23, a page a creature (DRAFT)
     NB_SECTION_COUNT
 };
 
@@ -102,6 +103,7 @@ static const u8 sSection_PeerReview[]     = _("PEER REVIEW");
 static const u8 sSection_Insight[]        = _("INSIGHT");
 static const u8 sSection_Songbook[]       = _("SONGBOOK");   // T-417, DRAFT
 static const u8 sSection_Reads[]          = _("READS");      // T-459 B, DRAFT
+static const u8 sSection_Penumbra[]       = _("PENUMBRA");   // T-709, DRAFT
 static const u8 sTitle_Reads_Log[]        = _("THE LOG");    // T-459 B, DRAFT
 
 extern const u8 gText_YearSection[];   // T-416: THE YEAR, src/daemons_holidays.c
@@ -127,6 +129,7 @@ static const u8 *const sSectionNames[NB_SECTION_COUNT] =
     [NB_THE_YEAR]        = gText_YearSection,   // T-416, src/daemons_holidays.c (DAEMONS tools/genholidays.py)
     [NB_DREAM_LOG]       = sSection_DreamLog,   // T-412, DRAFT (data/dream_log.h)
     [NB_READS]           = sSection_Reads,      // T-459 B
+    [NB_PENUMBRA]        = sSection_Penumbra,   // T-709
 };
 
 static const u8 sText_Close[] = _("CLOSE");
@@ -433,6 +436,65 @@ static const u8 sTitle_Song_6[]            = _("THE SHIMMERING CANVAS");     // 
 static const u8 sTitle_Song_7[]            = _("REFLECTIONS WITHIN");        // HEAT / REFLECT
 static const u8 sTitle_Song_Duet[]         = _("DUET");   // T-528 (f), DRAFT: the conjugate light's; its tune the user's
 
+//  T-709 (the user, 2026-12-07: "A book on Route 23"): PENUMBRA, from DAEMONS docs/penumbra-draft.md. DRAFT, every word.
+//  One flag holds the whole book, so its section opens full, and its list is the contents page.
+static const u8 sTitle_Penumbra_Dormouse[] = _("THE DORMOUSE");
+static const u8 sText_Penumbra_Dormouse[] = _(
+    "Stores nuts in eleven places. Eats from one. Visits the other ten each evening and counts.\p"
+    "There was a winter, before the road was built, with ten places empty.");
+static const u8 sTitle_Penumbra_Goose[] = _("THE GOOSE");
+static const u8 sText_Penumbra_Goose[] = _(
+    "Attacks anything that comes near the gate. There is nothing behind the gate.\p"
+    "There were nine eggs. They hatched and were flying by the autumn. Nobody told the goose that it could stop.");
+static const u8 sTitle_Penumbra_Wren[] = _("THE WREN");
+static const u8 sText_Penumbra_Wren[] = _(
+    "Sings quietly, and only under cover.\p"
+    "Sang in the open for one spring, and well. A hawk also thought so.");
+static const u8 sTitle_Penumbra_Otter[] = _("THE OTTER");
+static const u8 sText_Penumbra_Otter[] = _(
+    "Makes everyone laugh. Has been seen to slip on purpose.\p"
+    "Was the youngest of six. Two of them used to fight. They could not do it while they were laughing.");
+static const u8 sTitle_Penumbra_Hedgehog[] = _("THE HEDGEHOG");
+static const u8 sText_Penumbra_Hedgehog[] = _(
+    "Rolls up when it is spoken to kindly. When spoken to roughly, stands its ground.\p"
+    "Rough voices it has had practice with.");
+static const u8 sTitle_Penumbra_Magpie[] = _("THE MAGPIE");
+static const u8 sText_Penumbra_Magpie[] = _(
+    "Takes whatever another bird is looking at, and loses interest once it has it.\p"
+    "Was never shown anything. Learned what was worth having by where the others looked.");
+static const u8 sTitle_Penumbra_Horse[] = _("THE HORSE");
+static const u8 sText_Penumbra_Horse[] = _(
+    "Will not stop pulling. Was found at the top of the hill with the cart unhitched some way below, still leaning.\p"
+    "Once, on that hill, it stopped.");
+static const u8 sTitle_Penumbra_Owl[] = _("THE OWL");
+static const u8 sText_Penumbra_Owl[] = _(
+    "Corrects the other birds on the hour of sunset, to the minute. Is right.\p"
+    "Was told when it was small that they would be home by dark.");
+static const u8 sTitle_Penumbra_Mole[] = _("THE MOLE");
+static const u8 sText_Penumbra_Mole[] = _(
+    "Digs a second way out of every room before it will sit down in it. Has never used one.\p"
+    "Has needed one.");
+static const u8 sTitle_Penumbra_Sheepdog[] = _("THE SHEEPDOG");
+static const u8 sText_Penumbra_Sheepdog[] = _(
+    "Lies awake until the whole house is asleep, and then a little longer.\p"
+    "Nobody asked it to. Nobody else was doing it.");
+static const u8 sTitle_Penumbra_Swan[] = _("THE SWAN");
+static const u8 sText_Penumbra_Swan[] = _(
+    "Waits to be asked. Is thought proud.\p"
+    "Asked, once.");
+static const u8 sTitle_Penumbra_Toad[] = _("THE TOAD");
+static const u8 sText_Penumbra_Toad[] = _(
+    "Sits in the road at dusk, at the same place each year, facing a wall.\p"
+    "There was a pond. The wall is newer than the toad.");
+static const u8 sTitle_Penumbra_Cuckoo[] = _("THE CUCKOO");
+static const u8 sText_Penumbra_Cuckoo[] = _(
+    "Is charming, and leaves before anyone has finished liking it.\p"
+    "It is the only way it has ever seen a thing done.");
+static const u8 sTitle_Penumbra_OneMore[] = _("ONE MORE");
+static const u8 sText_Penumbra_OneMore[] = _(
+    "Walks this road every evening with a small book and writes down what the others do.\p"
+    "Has not yet been seen to go in anywhere.");
+
 #include "data/wisdom.h"   // T-390: the seven insights, written by DAEMONS tools/gbawisdom.py
 
 //  T-403 (the user, 2026-10-15): where each entry was found, what it is, and its SEEN flag -- DAEMONS
@@ -540,6 +602,21 @@ static const struct NotebookEntry sEntries[] =
     NB_ITS_DREAM_ENTRIES
     //  T-459 B: THE LOG, once THE SUBTLE LAYER is held -- the reads and the leans, counted, and the last few reads.
     { NB_READS,        NB_KIND_READS, 0, FLAG_GOT_SUBTLE_LAYER,        0, sTitle_Reads_Log,           NULL },
+    //  T-709: PENUMBRA, the book found on ROUTE 23.
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Dormouse, sText_Penumbra_Dormouse },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Goose, sText_Penumbra_Goose },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Wren, sText_Penumbra_Wren },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Otter, sText_Penumbra_Otter },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Hedgehog, sText_Penumbra_Hedgehog },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Magpie, sText_Penumbra_Magpie },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Horse, sText_Penumbra_Horse },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Owl, sText_Penumbra_Owl },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Mole, sText_Penumbra_Mole },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Sheepdog, sText_Penumbra_Sheepdog },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Swan, sText_Penumbra_Swan },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Toad, sText_Penumbra_Toad },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Cuckoo, sText_Penumbra_Cuckoo },
+    { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_OneMore, sText_Penumbra_OneMore },
 };
 
 #if DAEMONS_DEBUG
