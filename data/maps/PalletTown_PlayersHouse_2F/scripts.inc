@@ -24,9 +24,31 @@ PalletTown_PlayersHouse_2F_FirstWarpIn::
 PalletTown_PlayersHouse_2F_EventScript_NES::
 	goto_if_questlog EventScript_ReleaseEnd
 	lockall
-	msgbox PalletTown_PlayersHouse_2F_Text_PlayedWithNES, MSGBOX_YESNO
-	goto_if_eq VAR_RESULT, NO, PalletTown_PlayersHouse_2F_EventScript_NESEnd
+	msgbox PalletTown_PlayersHouse_2F_Text_PlayedWithNES
+@ T-622 (the user, 2026-12-07: "Yes, put them in"): the console is a DAEMICOM, its four books beside it. B or LEAVE IT
+@ leaves; a book closed comes back to the choice.
+PalletTown_PlayersHouse_2F_EventScript_NESChoose::
+	message PalletTown_PlayersHouse_2F_Text_DaemicomBooks
+	waitmessage
+	multichoice 0, 0, MULTICHOICE_DAEMICOM, FALSE
 	closemessage
+	switch VAR_RESULT
+	case 0, PalletTown_PlayersHouse_2F_EventScript_NESCode
+	case 1, PalletTown_PlayersHouse_2F_EventScript_NESBook
+	case 2, PalletTown_PlayersHouse_2F_EventScript_NESBook
+	case 3, PalletTown_PlayersHouse_2F_EventScript_NESBook
+	case 4, PalletTown_PlayersHouse_2F_EventScript_NESBook
+	goto PalletTown_PlayersHouse_2F_EventScript_NESEnd
+
+PalletTown_PlayersHouse_2F_EventScript_NESBook::
+	copyvar VAR_0x8004, VAR_RESULT
+	subvar VAR_0x8004, 1
+	fadescreen FADE_TO_BLACK
+	special Daemicom_OpenBook
+	waitstate
+	goto PalletTown_PlayersHouse_2F_EventScript_NESChoose
+
+PalletTown_PlayersHouse_2F_EventScript_NESCode::
 	fadescreen FADE_TO_BLACK
 	special Terminal_OpenCodeScreen
 	waitstate

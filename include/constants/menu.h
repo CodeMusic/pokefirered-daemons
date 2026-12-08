@@ -78,6 +78,7 @@
 #define MULTICHOICE_SCHOOL_ERROR                                    71 // T-219
 #define MULTICHOICE_SCHOOL_LIFT                                     72 // T-219
 #define MULTICHOICE_DAVID_ADVICE                                    73 // T-586: keep reading, or the porthole
+#define MULTICHOICE_DAEMICOM                                        74 // T-622: the bedroom's console and its books
 
 #define MULTICHOICE_NONE                                      255
 
