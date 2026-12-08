@@ -223,6 +223,22 @@ static const struct MenuAction sMultichoiceList_SchoolLift[] = {
 static const u8 sText_David_KeepReading[] = _("KEEP READING");
 static const u8 sText_David_Porthole[] = _("LOOK OUT THE PORTHOLE");
 
+//  T-622, DRAFT: the bedroom's old console, and the four books beside it.
+static const u8 sText_DaemicomCode[]      = _("TYPE A CODE");
+static const u8 sText_DaemicomLore[]      = _("THE LORE");
+static const u8 sText_DaemicomManual[]    = _("USER MANUAL");
+static const u8 sText_DaemicomFamiliars[] = _("FAMILIARS");
+static const u8 sText_DaemicomTalismans[] = _("TALISMANS");
+static const u8 sText_DaemicomLeave[]     = _("LEAVE IT");
+static const struct MenuAction sMultichoiceList_Daemicom[] = {
+    { sText_DaemicomCode,      NULL },
+    { sText_DaemicomLore,      NULL },
+    { sText_DaemicomManual,    NULL },
+    { sText_DaemicomFamiliars, NULL },
+    { sText_DaemicomTalismans, NULL },
+    { sText_DaemicomLeave,     NULL },
+};
+
 static const struct MenuAction sMultichoiceList_DavidAdvice[] = {
     { sText_David_KeepReading },
     { sText_David_Porthole },
@@ -665,6 +681,7 @@ static const struct MultichoiceListStruct sMultichoiceLists[] = {
     [MULTICHOICE_SCHOOL_ERROR] = MULTICHOICE(sMultichoiceList_SchoolError),
     [MULTICHOICE_SCHOOL_LIFT] = MULTICHOICE(sMultichoiceList_SchoolLift),
     [MULTICHOICE_DAVID_ADVICE] = MULTICHOICE(sMultichoiceList_DavidAdvice),   // T-586
+    [MULTICHOICE_DAEMICOM] = MULTICHOICE(sMultichoiceList_Daemicom),   // T-622
     [MULTICHOICE_YES_NO_INFO]                                = MULTICHOICE(sMultichoiceList_YesNoInfo),
     [MULTICHOICE_SINGLE_DOUBLE_MULTI_INFO_EXIT]              = MULTICHOICE(sMultichoiceList_SingleDoubleMultiInfoExit),
     [MULTICHOICE_YES_NO_INFO_2]                              = MULTICHOICE(sMultichoiceList_YesNoInfo2),

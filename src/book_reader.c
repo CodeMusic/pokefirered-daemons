@@ -56,7 +56,8 @@
 
 enum { BOOK_NOTEBOOK, BOOK_TEXTBOOK, BOOK_GUIDE, BOOK_SUBTLE, BOOK_HERMETIC, BOOK_EUDAIMON, BOOK_UNITY,   // T-423: THE SUBTLE LAYER; T-483; T-519
        BOOK_ORIGIN,     // T-533: THE ORIGIN OF A DAEMON
-       BOOK_SHADOW };   // T-606: THE SPELL LEFT RUNNING
+       BOOK_SHADOW,     // T-606: THE SPELL LEFT RUNNING
+       BOOK_LORE, BOOK_DAEMICOM, BOOK_FAMILIARS, BOOK_TALISMANS };   // T-622 to T-625: the DAEMICOM's four, in this order and last
 enum { VIEW_PAGE, VIEW_CONTENTS, VIEW_CHAPTER, VIEW_TOPIC, VIEW_COVER, VIEW_GUIDE_CONTENTS, VIEW_GUIDE_ENTRY,
        VIEW_SUBTLE_CONTENTS, VIEW_SUBTLE_ENTRY, VIEW_THIRTEEN,     // T-483 (7): Halloween's card
        VIEW_CARDS, VIEW_CARDS_SELECT, VIEW_CARDS_SPREAD, VIEW_CARDS_BOARD, VIEW_CARDS_READ };   // T-509
@@ -308,6 +309,10 @@ struct GuideEntry { const u8 *shortTitle; const u8 *title; const u8 *text; };
 #include "data/unity_layer.h"    // T-519 item 3: and the two mended
 #include "data/origin_book.h"    // T-533: THE ORIGIN OF A DAEMON, the same tool and types
 #include "data/shadow_book.h"    // T-606: THE SPELL LEFT RUNNING, the same again
+#include "data/lore_book.h"      // T-622: the DAEMICOM's four books, the same again
+#include "data/daemicom_book.h"
+#include "data/familiars_book.h"
+#include "data/talismans_book.h"
 #include "data/arcana_cards.h"   // T-509: DAEMONS tools/port_arcana.py
 
 //  T-483: the layer books' tables (struct LayerBook is declared above the reader).
@@ -329,6 +334,16 @@ static const struct LayerBook sOriginWhole =
 //  tables index those, and nothing in this book may read as a half (the torn page's tint is keyed on the halves).
 static const struct LayerBook sShadowBook =
     { sShadowSections, sShadowEntries, sShadowPictures, sShadowCover, SHADOW_SECTIONS, SHADOW_ENTRIES };
+
+//  T-622 to T-625: the DAEMICOM's four books, in BOOK_LORE's order -- read whole, beside the bedroom's old console. One
+//  palette serves all four (gensubtle writes the same one into each header; the reader takes THE LORE's).
+static const struct LayerBook sDaemicomBooks[4] =
+{
+    { sLoreSections, sLoreEntries, sLorePictures, sLoreCover, LORE_SECTIONS, LORE_ENTRIES },
+    { sDaemicomSections, sDaemicomEntries, sDaemicomPictures, sDaemicomCover, DAEMICOM_SECTIONS, DAEMICOM_ENTRIES },
+    { sFamiliarsSections, sFamiliarsEntries, sFamiliarsPictures, sFamiliarsCover, FAMILIARS_SECTIONS, FAMILIARS_ENTRIES },
+    { sTalismansSections, sTalismansEntries, sTalismansPictures, sTalismansCover, TALISMANS_SECTIONS, TALISMANS_ENTRIES },
+};
 
 //  T-529 (the user, 2026-11-07, by multiple choice; vision 4.40, DAEMONS docs/TODO.md T-529): THE UNITY BOOK'S LENS.
 //  Once the book is mended the reader holds only THE UNITY BOOK, and every page in it turns IN PLACE between three
@@ -1247,7 +1262,8 @@ static void DrawGuideEntry(void)
 static bool8 IsLayerBook(void)
 {
     return sBook->book == BOOK_SUBTLE || sBook->book == BOOK_HERMETIC || sBook->book == BOOK_EUDAIMON
-        || sBook->book == BOOK_UNITY || sBook->book == BOOK_ORIGIN || sBook->book == BOOK_SHADOW;
+        || sBook->book == BOOK_UNITY || sBook->book == BOOK_ORIGIN || sBook->book == BOOK_SHADOW
+        || sBook->book >= BOOK_LORE;    // T-622
 }
 
 static const struct LayerBook *Layer(void)
@@ -1258,6 +1274,8 @@ static const struct LayerBook *Layer(void)
         return &sBook->origin;          // T-533: only the sections that have come back (Origin_Open)
     if (sBook->book == BOOK_SHADOW)
         return &sShadowBook;            // T-606
+    if (sBook->book >= BOOK_LORE)
+        return &sDaemicomBooks[sBook->book - BOOK_LORE];   // T-622
     return &sLayerBooks[sBook->book == BOOK_UNITY ? 3 : sBook->book == BOOK_EUDAIMON ? 2 : sBook->book == BOOK_HERMETIC];
 }
 
@@ -3358,6 +3376,7 @@ static void Task_BookInit(u8 taskId)
                    : (sBook->book == BOOK_UNITY)    ? sUnityPal
                    : (sBook->book == BOOK_ORIGIN)   ? sOriginPal      // T-533
                    : (sBook->book == BOOK_SHADOW)   ? sShadowPal      // T-606
+                   : (sBook->book >= BOOK_LORE)     ? sLorePal        // T-622
                    : sTextbookPal;
 
     switch (sBook->initState)
@@ -3544,6 +3563,18 @@ void Origin_Open(void)
 void Shadow_Open(void)
 {
     if (OpenBook(BOOK_SHADOW, VIEW_COVER))
+        sBook->picEntry = 0xFF;
+}
+
+//  T-622: one of the DAEMICOM's four, VAR_0x8004 0 to 3 (THE LORE, the USER MANUAL, FAMILIARS, TALISMANS), open at its
+//  cover. The script fades first.
+void Daemicom_OpenBook(void)
+{
+    u16 which = gSpecialVar_0x8004;
+
+    if (which >= ARRAY_COUNT(sDaemicomBooks))
+        which = 0;
+    if (OpenBook(BOOK_LORE + which, VIEW_COVER))
         sBook->picEntry = 0xFF;
 }
 

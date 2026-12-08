@@ -1,6 +1,11 @@
 PalletTown_PlayersHouse_2F_Text_PlayedWithNES::
     .string "The old machine still starts.\p"
-    .string "Type a code?$"
+    .string "DAEMICOM, it says on the front.$"
+
+@  T-622, DRAFT.
+PalletTown_PlayersHouse_2F_Text_DaemicomBooks::
+    .string "Four thin books are stacked\n"
+    .string "beside it.$"
 
 PalletTown_PlayersHouse_2F_Text_CodeUnknown::
     .string "The cursor blinks.\p"

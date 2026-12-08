@@ -560,4 +560,5 @@ gSpecials::
 	def_special WireMailbox_Play             @ T-630: message VAR_0x8005 into gStringVar4; VAR_RESULT FALSE past the last
 	def_special WireMailbox_Ack              @ T-630: every message heard: the ack into the outbox (sector 31)
 	def_special WireMailbox_CallOut          @ T-628: the player calls out down the line: an event in the outbox
+	def_special Daemicom_OpenBook            @ T-622: one of the DAEMICOM's four books, VAR_0x8004 0-3, at its cover (waitstate)
 gSpecialsEnd::
