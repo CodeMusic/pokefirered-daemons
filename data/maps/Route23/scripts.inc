@@ -126,3 +126,26 @@ Route23_EventScript_EarthBadgeGuardTrigger::
 Route23_EventScript_VictoryRoadGateSign::
 	msgbox Route23_Text_VictoryRoadGateSign, MSGBOX_SIGN
 	end
+
+@ T-709 (the user, 2026-12-07: "A book on Route 23"): PENUMBRA, left in the grass by somebody who walked this road. It
+@ opens where it is found, at its first page; from then on the NOTEBOOK holds it. removeobject sets its flag. DRAFT.
+Route23_EventScript_Penumbra::
+	lockall
+	msgbox Route23_Text_Penumbra
+	closemessage
+	removeobject VAR_LAST_TALKED
+	setflag FLAG_NOTEBOOK_PENUMBRA
+	setvar VAR_0x8004, FLAG_NOTEBOOK_PENUMBRA
+	fadescreen FADE_TO_BLACK
+	special Notebook_ReadFlagEntry
+	waitstate
+	playse SE_SELECT
+	goto_if_unset FLAG_GOT_NOTEBOOK, Route23_EventScript_PenumbraKept
+	msgbox Route23_Text_PenumbraFiled
+	releaseall
+	end
+
+Route23_EventScript_PenumbraKept::
+	msgbox Route23_Text_PenumbraKept
+	releaseall
+	end
