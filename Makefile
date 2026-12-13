@@ -137,7 +137,7 @@ MAKEFLAGS += --no-print-directory
 ALL_BUILDS := firered firered_rev1 firered_rev10 leafgreen leafgreen_rev1 leafgreen_rev10
 ALL_BUILDS += $(ALL_BUILDS:%=%_modern)
 
-RULES_NO_SCAN += clean clean-assets tidy generated clean-generated
+RULES_NO_SCAN += clean clean-assets tidy generated clean-generated mind-test
 .PHONY: all rom modern compare firered_debug leafgreen_debug $(ALL_BUILDS) $(ALL_BUILDS:%=compare_%)
 .PHONY: $(RULES_NO_SCAN)
 
@@ -226,6 +226,14 @@ tidy:
 	$(RM) $(ALL_BUILDS:%=poke%{.gba,.elf,.map})
 	$(RM) $(foreach b,$(ALL_BUILDS),$(call DAEMONS_ROM_STEM,$(b)){.gba,.elf,.map})
 	$(RM) -r $(BUILD_DIR)
+
+# T-849: ONE MIND's shared cases against the C port of the mind, on the host (test/mind/run_cases.c). The cases are
+# made by DAEMONS' tools/mind_port.py. -std=gnu89 -Werror, so nothing agbcc would refuse slips in.
+MIND_TEST_CC ?= cc
+mind-test:
+	@mkdir -p $(BUILD_DIR)
+	$(MIND_TEST_CC) -std=gnu89 -Wall -Werror -iquote include -iquote test/mind -o $(BUILD_DIR)/mind_test test/mind/run_cases.c src/daemons_mind.c
+	$(BUILD_DIR)/mind_test
 
 # "friendly" target names for convenience sake
 firered:                ; @$(MAKE) GAME_VERSION=FIRERED

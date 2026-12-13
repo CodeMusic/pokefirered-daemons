@@ -3498,6 +3498,9 @@ u32 GetBoxMonData3(struct BoxPokemon *boxMon, s32 field, u8 *data)
     case MON_DATA_DAEMONS_GIFT:   // T-406: the INDEX's BOUND line says A GIFT
         retVal = substruct0->filler & 1;
         break;
+    case MON_DATA_DAEMONS_MIND:   // T-849: ONE MIND's extra word, bits 0-14 (include/daemons_mind.h); bit 0 stays the GIFT's
+        retVal = substruct0->filler >> 1;
+        break;
     case MON_DATA_SPECIES_OR_EGG:
         retVal = substruct0->species;
         if (substruct0->species && (substruct3->isEgg || boxMon->isBadEgg))
@@ -3918,6 +3921,9 @@ void SetBoxMonData(struct BoxPokemon *boxMon, s32 field, const void *dataArg)
         break;
     case MON_DATA_DAEMONS_GIFT:   // T-406
         substruct0->filler = (substruct0->filler & ~1) | (*data & 1);
+        break;
+    case MON_DATA_DAEMONS_MIND:   // T-849: data is a u16, little-endian; the GIFT's bit 0 is kept
+        substruct0->filler = (substruct0->filler & 1) | (((data[0] | (data[1] << 8)) & 0x7FFF) << 1);
         break;
     case MON_DATA_IVS:
     {

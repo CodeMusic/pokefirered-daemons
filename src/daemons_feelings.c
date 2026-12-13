@@ -5,6 +5,9 @@
 #include "pokemon.h"
 #include "pokemon_storage_system.h"
 #include "daemons_feelings.h"
+#include "daemons_mind.h"
+#include "daemons_mind_record.h"
+#include "constants/daemons_mind_kinds.h"
 #include "daemon_saturation.h"
 #include "daemons_follower.h"
 #include "daemons_time.h"
@@ -21,23 +24,9 @@
 #include "constants/pokemon.h"
 #include "constants/trainers.h"
 
-// T-431 P1: see include/daemons_feelings.h. The four values and the stamp live in the daemon's own record, so they go
-// wherever it goes -- a box, a trade, the companion and back -- and nothing here is resident: 0 B of EWRAM and IWRAM.
-
-// 255 * 2^(-ticks / 18), rounded: what is left of a value after that many 10-minute ticks (a 3-hour half-life), out
-// of 255. Past the last entry -- a day -- nothing is left.
-static const u8 sFade[FEELINGS_LOOK_BACK + 1] = {
-    255, 245, 236, 227, 219, 210, 202, 195, 187, 180, 174, 167, 161, 155, 149, 143,
-    138, 133, 128, 123, 118, 114, 109, 105, 101,  97,  94,  90,  87,  83,  80,  77,
-     74,  72,  69,  66,  64,  61,  59,  57,  55,  53,  51,  49,  47,  45,  43,  42,
-     40,  39,  37,  36,  34,  33,  32,  31,  30,  28,  27,  26,  25,  24,  23,  23,
-     22,  21,  20,  19,  19,  18,  17,  17,  16,  15,  15,  14,  14,  13,  13,  12,
-     12,  11,  11,  10,  10,  10,   9,   9,   9,   8,   8,   8,   7,   7,   7,   7,
-      6,   6,   6,   6,   5,   5,   5,   5,   5,   4,   4,   4,   4,   4,   4,   4,
-      3,   3,   3,   3,   3,   3,   3,   3,   3,   2,   2,   2,   2,   2,   2,   2,
-      2,   2,   2,   2,   2,   2,   1,   1,   1,   1,   1,   1,   1,   1,   1,   1,
-      1,
-};
+// T-431 P1: see include/daemons_feelings.h. T-849: since ONE MIND, what a daemon feels is its mind (src/daemons_mind.c,
+// kept in its record by src/daemons_mind_record.c): the eight moods, RESTLESS, the thought, its nature. This file keeps
+// the game's moments and what is shown, and Feelings_Get reads the mind as the old four for the readers made for them.
 
 // ---- T-431 P2 and P4: the SUMMARY's fourth page (src/pokemon_summary_screen.c draws it) ---------------------------
 
@@ -63,11 +52,11 @@ static const u8 sFeelingsLine_Ever[]          = _("It goes where you go, as ever
 
 void Feelings_GridCell(const struct DaemonFeelings *f, u8 *col, u8 *row)
 {
-    s32 x = (s32)f->glad - (s32)f->sad;     // -100 .. 100, right is glad
-    s32 y = f->calm;                        // -100 .. 100, up is calm
+    s32 x = f->valence;     // -100 .. 100, right is pleasant
+    s32 y = f->arousal;     // -100 .. 100, down is stirred
 
     *col = (x + 100) * FEELINGS_GRID / 201;
-    *row = (100 - y) * FEELINGS_GRID / 201;
+    *row = (y + 100) * FEELINGS_GRID / 201;
 }
 
 // MAD 0 is a cool slate (88, 120, 168), MAD 100 an ember (232, 88, 40); between, the straight line. Then friendship
@@ -93,55 +82,66 @@ u16 Feelings_DotColour(u8 mad, u8 friendship)
     return buf[1];
 }
 
-// The plan's scheme: MAD 40 or more speaks first; then the 3x3 reading of GLAD - SAD against CALM (20 either side of
-// 0 is the middle); then, where the plan gives two lines, friendship picks (under 100 the wary one, 150 and over the
-// close one; between them the nearer, split at 125 -- a choice the plan left open). All near zero and friendship 220
-// or more is "It goes where you go, as ever." A daemon never stamped (an old save's, an in-game trade's) has no
-// history to read: it takes that line at 220 and over, and otherwise "It dozes the moment you stop."
+// The plan's scheme, on ONE MIND's readings (T-849; the user, 2026-12-12: the grid on valence and arousal, the same
+// sixteen lines): MAD 4 or more speaks first; then the 3x3 reading of valence against arousal (0.2 either side of 0 is
+// the middle; calm is the still end of arousal, afraid the stirred); then, where the plan gives two lines, friendship
+// picks (under 100 the wary one, 150 and over the close one; between them the nearer, split at 125). Every mood within
+// 2 of where it rests and friendship 220 or more is "It goes where you go, as ever." A daemon never stamped (an old
+// save's, an in-game trade's) has no history to read: it takes that line at 220 and over, and otherwise "It dozes the
+// moment you stop."
+#define LINE_MAD        (4 * MIND_FX)
+#define LINE_QUIET      (2 * MIND_FX)
+#define LINE_LEAN       (MIND_FX / 5)
 const u8 *Feelings_BehaviourLine(struct BoxPokemon *boxMon, u8 friendship)
 {
-    struct DaemonFeelings f;
-    s32 x, quiet;
-    bool8 close = friendship >= (FEELINGS_FRIEND_LOW + FEELINGS_FRIEND_HIGH) / 2;
+    struct MindState st;
+    s32 x, y, d;
+    bool8 close = friendship >= (FEELINGS_FRIEND_LOW + FEELINGS_FRIEND_HIGH) / 2, quiet = TRUE;
+    u8 i;
 
     if (!Feelings_IsSet(boxMon))
         return friendship >= FEELINGS_FRIEND_EVER ? sFeelingsLine_Ever : sFeelingsLine_MiddleCalm;
 
-    Feelings_Get(boxMon, &f);
-    x = (s32)f.glad - (s32)f.sad;
-    quiet = f.glad < FEELINGS_QUIET && f.mad < FEELINGS_QUIET && f.sad < FEELINGS_QUIET
-         && f.calm < FEELINGS_QUIET && f.calm > -FEELINGS_QUIET;
-
-    if (f.mad >= FEELINGS_MAD_LINE)
+    MindRecord_Read(boxMon, &st);
+    x = st.valence;
+    y = st.arousal;
+    for (i = 0; i < MIND_AXES; i++)
     {
-        if (f.calm <= -FEELINGS_LEAN)
+        d = st.mood[i] - st.base[i];
+        if (d >= LINE_QUIET || d <= -LINE_QUIET)
+            quiet = FALSE;
+    }
+
+    if (st.mood[MIND_MAD] >= LINE_MAD)
+    {
+        if (y >= LINE_LEAN)
             return sFeelingsLine_MadAfraid;
-        if (x <= -FEELINGS_LEAN)
+        if (x <= -LINE_LEAN)
             return sFeelingsLine_MadSad;
         return sFeelingsLine_Mad;
     }
     if (quiet && friendship >= FEELINGS_FRIEND_EVER)
         return sFeelingsLine_Ever;
 
-    if (x >= FEELINGS_LEAN)
+    if (x >= LINE_LEAN)
     {
-        if (f.calm >= FEELINGS_LEAN)
+        if (y <= -LINE_LEAN)
             return sFeelingsLine_GladCalm;
-        if (f.calm <= -FEELINGS_LEAN)
+        if (y >= LINE_LEAN)
             return sFeelingsLine_GladAfraid;
         return sFeelingsLine_GladMiddle;
     }
-    if (x <= -FEELINGS_LEAN)
+    if (x <= -LINE_LEAN)
     {
-        if (f.calm >= FEELINGS_LEAN)
+        if (y <= -LINE_LEAN)
             return sFeelingsLine_SadCalm;
-        if (f.calm <= -FEELINGS_LEAN)
+        if (y >= LINE_LEAN)
             return close ? sFeelingsLine_SadAfraidClose : sFeelingsLine_SadAfraidWary;
         return close ? sFeelingsLine_SadClose : sFeelingsLine_SadWary;
     }
-    if (f.calm >= FEELINGS_LEAN)
+    if (y <= -LINE_LEAN)
         return sFeelingsLine_MiddleCalm;
-    if (f.calm <= -FEELINGS_LEAN)
+    if (y >= LINE_LEAN)
         return sFeelingsLine_MiddleAfraid;
     return close ? sFeelingsLine_MiddleClose : sFeelingsLine_MiddleWary;
 }
@@ -178,61 +178,35 @@ bool8 Feelings_IsSet(struct BoxPokemon *boxMon)
         && (GetBoxMonData(boxMon, MON_DATA_UNUSED_RIBBONS) & FEELINGS_RIBBON_INIT);
 }
 
-static u16 Stamp(struct BoxPokemon *boxMon)
+// T-849: the bridge. The mind read as the old four (glad, mad and sad as the mood x 10, 0..100; calm as -afraid x 10),
+// and its valence and arousal x 100, for the follower's face, THE THREE, the DEBUG page and the SUMMARY.
+static s16 Tens(s32 fx, s16 lo)
 {
-    return GetBoxMonData(boxMon, MON_DATA_TOUGH) | (GetBoxMonData(boxMon, MON_DATA_SHEEN) << 8);
-}
+    s32 v = fx * 10 / MIND_FX;
 
-static void SetStamp(struct BoxPokemon *boxMon, u16 stamp)
-{
-    u8 lo = stamp, hi = stamp >> 8;
-
-    SetBoxMonData(boxMon, MON_DATA_TOUGH, &lo);
-    SetBoxMonData(boxMon, MON_DATA_SHEEN, &hi);
-}
-
-// How many ticks ago it was stamped, or a day and more when the clock that stamped it is not the clock now (a save
-// moved between a cartridge with a clock and one without): that reads as long gone.
-static u16 TicksSince(struct BoxPokemon *boxMon)
-{
-    bool8 fromClock;
-    u16 now = Feelings_Now(&fromClock);
-    bool8 stampedByClock = (GetBoxMonData(boxMon, MON_DATA_UNUSED_RIBBONS) & FEELINGS_RIBBON_CLOCK) != 0;
-
-    if (stampedByClock != fromClock)
-        return 0xFFFF;
-    return (u16)(now - Stamp(boxMon));
-}
-
-static u8 Faded(u8 value, u16 ticks)
-{
-    if (ticks > FEELINGS_LOOK_BACK)
-        return 0;
-    return (value * sFade[ticks] + 127) / 255;
-}
-
-static s8 FadedSigned(s8 value, u16 ticks)
-{
-    return value < 0 ? -(s8)Faded(-value, ticks) : (s8)Faded(value, ticks);
+    return v < lo ? lo : v > FEELINGS_MAX ? FEELINGS_MAX : v;
 }
 
 void Feelings_Get(struct BoxPokemon *boxMon, struct DaemonFeelings *out)
 {
-    u16 ticks;
+    struct MindState st;
 
     out->glad = out->mad = out->sad = 0;
-    out->calm = 0;
+    out->calm = out->valence = out->arousal = 0;
     if (!Feelings_IsSet(boxMon))
         return;
-    ticks = TicksSince(boxMon);
-    out->glad = Faded(GetBoxMonData(boxMon, MON_DATA_COOL), ticks);
-    out->mad = Faded(GetBoxMonData(boxMon, MON_DATA_BEAUTY) & FEELINGS_MAD_MASK, ticks);
-    out->sad = Faded(GetBoxMonData(boxMon, MON_DATA_CUTE), ticks);
-    out->calm = FadedSigned((s8)GetBoxMonData(boxMon, MON_DATA_SMART), ticks);
+    MindRecord_Read(boxMon, &st);
+    out->glad = Tens(st.mood[MIND_GLAD], 0);
+    out->mad = Tens(st.mood[MIND_MAD], 0);
+    out->sad = Tens(st.mood[MIND_SAD], 0);
+    out->calm = Tens(-st.mood[MIND_AFRAID], FEELINGS_CALM_MIN);
+    out->valence = st.valence * 100 / MIND_FX;
+    out->arousal = st.arousal * 100 / MIND_FX;
 }
 
-// T-471: EVO_BEAUTY's reading. Before the first push the byte is still the daemon's own BEAUTY; after, MAD lives in
-// it and only the kept bit speaks for BEAUTY -- so a feeling can neither evolve a FEEBAS nor stop one evolving.
+// T-471: EVO_BEAUTY's reading. Before the first push the byte is still the daemon's own BEAUTY; after, the mind lives in
+// it and only the kept bit (the contest bytes' bit 15, which the mind never writes) speaks for BEAUTY -- so a feeling
+// can neither evolve a FEEBAS nor stop one evolving.
 u8 Feelings_EvolutionBeauty(struct BoxPokemon *boxMon)
 {
     u8 byte = GetBoxMonData(boxMon, MON_DATA_BEAUTY);
@@ -242,53 +216,16 @@ u8 Feelings_EvolutionBeauty(struct BoxPokemon *boxMon)
     return (byte & FEELINGS_BEAUTY_KEPT) ? FEELINGS_BEAUTY_KEPT_AT : 0;
 }
 
-static u8 Clamp(s16 v)
-{
-    return v < 0 ? 0 : v > FEELINGS_MAX ? FEELINGS_MAX : v;
-}
-
-static s8 ClampCalm(s16 v)
-{
-    return v < FEELINGS_CALM_MIN ? FEELINGS_CALM_MIN : v > FEELINGS_MAX ? FEELINGS_MAX : v;
-}
-
-// The values as they are now, plus the push, stamped now with the clock it came from.
-static void Store(struct BoxPokemon *boxMon, s16 glad, s16 mad, s16 sad, s16 calm)
-{
-    bool8 fromClock;
-    u16 now = Feelings_Now(&fromClock);
-    u8 g = Clamp(glad), m = Clamp(mad), s = Clamp(sad);
-    s8 c = ClampCalm(calm);
-    u8 beauty = GetBoxMonData(boxMon, MON_DATA_BEAUTY);
-    u8 ribbons = (GetBoxMonData(boxMon, MON_DATA_UNUSED_RIBBONS) & ~FEELINGS_RIBBON_CLOCK) | FEELINGS_RIBBON_INIT;
-
-    //  T-471: the byte is BEAUTY until the first push and MAD after; a BEAUTY that would already evolve is kept.
-    if (Feelings_IsSet(boxMon))
-        m |= beauty & FEELINGS_BEAUTY_KEPT;
-    else if (beauty >= FEELINGS_BEAUTY_KEPT_AT)
-        m |= FEELINGS_BEAUTY_KEPT;
-    if (fromClock)
-        ribbons |= FEELINGS_RIBBON_CLOCK;
-    SetBoxMonData(boxMon, MON_DATA_COOL, &g);
-    SetBoxMonData(boxMon, MON_DATA_BEAUTY, &m);
-    SetBoxMonData(boxMon, MON_DATA_CUTE, &s);
-    SetBoxMonData(boxMon, MON_DATA_SMART, &c);
-    SetStamp(boxMon, now);
-    SetBoxMonData(boxMon, MON_DATA_UNUSED_RIBBONS, &ribbons);
-}
-
-// T-433: AFFINITY (vanilla's Soothe Bell) already makes friendship rise half again as fast; now GLAD does too.
+// The old four's push, kept for its callers: glad, mad, sad and calm as tenths of a point (CALM turned to afraid).
 void Feelings_Push(struct BoxPokemon *boxMon, s8 glad, s8 mad, s8 sad, s8 calm)
 {
-    struct DaemonFeelings f;
-    s16 g = glad;
+    s8 tenths[MIND_AXES] = {0};
 
-    if (!IsPushable(boxMon))
-        return;
-    if (g > 0 && ItemId_GetHoldEffect(GetBoxMonData(boxMon, MON_DATA_HELD_ITEM)) == HOLD_EFFECT_FRIENDSHIP_UP)
-        g = g * 3 / 2;
-    Feelings_Get(boxMon, &f);
-    Store(boxMon, f.glad + g, f.mad + mad, f.sad + sad, f.calm + calm);
+    tenths[MIND_GLAD] = glad;
+    tenths[MIND_MAD] = mad;
+    tenths[MIND_SAD] = sad;
+    tenths[MIND_AFRAID] = -calm;
+    Mind_PushTenths(boxMon, tenths, 0);
 }
 
 static bool8 IsPlayerPartyMon(struct Pokemon *mon)
@@ -296,10 +233,16 @@ static bool8 IsPlayerPartyMon(struct Pokemon *mon)
     return mon >= &gPlayerParty[0] && mon < &gPlayerParty[PARTY_SIZE];
 }
 
-static void PushMon(struct Pokemon *mon, s8 glad, s8 mad, s8 sad, s8 calm)
+// T-849: a moment, as its kind's row in the shared PUSHES table (constants/daemons_mind_kinds.h)
+static void PushMon(struct Pokemon *mon, u8 kind)
 {
     if (IsPlayerPartyMon(mon))
-        Feelings_Push(&mon->box, glad, mad, sad, calm);
+        Mind_PushKind(&mon->box, kind);
+}
+
+static void PushItemRow(struct BoxPokemon *boxMon, s8 glad, s8 mad, s8 calm)
+{
+    Feelings_Push(boxMon, glad, mad, 0, calm);   // an item's row: tenths of a point, as PUSHES' item rows are
 }
 
 //  ---------------------------------------------------------------- the events
@@ -311,22 +254,23 @@ void Feelings_OnFriendshipEvent(struct Pokemon *mon, u8 event)
     switch (event)
     {
     case FRIENDSHIP_EVENT_GROW_LEVEL:
-        PushMon(mon, FEEL_LEVEL_GLAD, 0, 0, 0);
+        PushMon(mon, MIND_KIND_LEVEL);
         break;
     case FRIENDSHIP_EVENT_LEARN_TMHM:
-        PushMon(mon, FEEL_TM_GLAD, 0, 0, 0);
+        PushMon(mon, MIND_KIND_TM);
         break;
     case FRIENDSHIP_EVENT_MASSAGE:
-        PushMon(mon, FEEL_MASSAGE_GLAD, 0, 0, FEEL_MASSAGE_CALM);
+        PushMon(mon, MIND_KIND_MASSAGE);
         break;
     case FRIENDSHIP_EVENT_FAINT_SMALL:
-        PushMon(mon, 0, 0, FEEL_FAINT_SAD, FEEL_FAINT_CALM);
+        PushMon(mon, MIND_KIND_FAINT);
         break;
     case FRIENDSHIP_EVENT_FAINT_LARGE:
-        PushMon(mon, 0, FEEL_FAINT_HARD_MAD, FEEL_FAINT_SAD, FEEL_FAINT_CALM);
+        PushMon(mon, MIND_KIND_FAINT);
+        PushMon(mon, MIND_KIND_FAINT_HARD);     // on top of a faint
         break;
     case FRIENDSHIP_EVENT_FAINT_OUTSIDE_BATTLE:
-        PushMon(mon, 0, 0, FEEL_POISON_SAD, FEEL_POISON_CALM);
+        PushMon(mon, MIND_KIND_POISON_FAINT);
         break;
     }
 }
@@ -467,13 +411,14 @@ void Feelings_OnItemUsed(struct Pokemon *mon, u16 item)
         return;
     if (item == ITEM_AWAKENING && gSpecialVar_ItemId == ITEM_POKE_FLUTE)
     {
-        PushMon(mon, 0, FEEL_INTERRUPT_MAD, 0, FEEL_INTERRUPT_CALM);
+        PushMon(mon, MIND_KIND_INTERRUPT);
         return;
     }
     row = FindItemFeelings(item);
     if (row == NULL)
         return;
-    PushMon(mon, row->glad, row->mad, row->sad, row->calm);
+    if (IsPlayerPartyMon(mon))
+        Feelings_Push(&mon->box, row->glad, row->mad, row->sad, row->calm);
     AddFriendship(mon, row->friendship);
 }
 
@@ -490,7 +435,6 @@ void Feelings_OnHeldItemActed(u8 battler, u16 item)
 {
     const struct ItemFeelings *row;
     u8 slot, holdEffect;
-    s8 glad = 0, mad = 0, calm = 0;
     s8 relation;
 
     if (GetBattlerSide(battler) != B_SIDE_PLAYER || !BattleIsOurs() || item == ITEM_ENIGMA_BERRY)
@@ -502,24 +446,17 @@ void Feelings_OnHeldItemActed(u8 battler, u16 item)
     if (holdEffect >= HOLD_EFFECT_CONFUSE_SPICY && holdEffect <= HOLD_EFFECT_CONFUSE_SOUR)
     {
         relation = GetFlavorRelationByPersonality(gBattleMons[battler].personality, holdEffect - HOLD_EFFECT_CONFUSE_SPICY);
-        if (relation > 0)
-            glad = FEEL_FLAVOUR_LIKED_GLAD;
-        else if (relation < 0)
-            mad = FEEL_FLAVOUR_DISLIKED_MAD;
-        else
+        if (relation == 0)
             return;
+        gBattleStruct->feelingsHeldActed |= 1 << slot;
+        Mind_PushKind(&gPlayerParty[slot].box, relation > 0 ? MIND_KIND_FLAVOUR_LIKED : MIND_KIND_FLAVOUR_DISLIKED);
+        return;
     }
-    else
-    {
-        row = FindItemFeelings(item);
-        if (row == NULL)
-            return;
-        glad = row->glad;
-        mad = row->mad;
-        calm = row->calm;
-    }
+    row = FindItemFeelings(item);
+    if (row == NULL)
+        return;
     gBattleStruct->feelingsHeldActed |= 1 << slot;
-    Feelings_Push(&gPlayerParty[slot].box, glad, mad, 0, calm);
+    PushItemRow(&gPlayerParty[slot].box, row->glad, row->mad, row->calm);
 }
 
 // The INTERRUPT, in battle, before it wakes anyone (VARIOUS_CHECK_POKEFLUTE): each daemon of yours asleep, in battle or
@@ -538,16 +475,16 @@ void Feelings_OnPokeFluteInBattle(void)
          || !(GetMonData(&gPlayerParty[i], MON_DATA_STATUS) & STATUS1_SLEEP)
          || GetAbilityBySpecies(species, GetMonData(&gPlayerParty[i], MON_DATA_ABILITY_NUM)) == ABILITY_SOUNDPROOF)
             continue;
-        Feelings_Push(&gPlayerParty[i].box, 0, FEEL_INTERRUPT_MAD, 0, FEEL_INTERRUPT_CALM);
+        Mind_PushKind(&gPlayerParty[i].box, MIND_KIND_INTERRUPT);
     }
 }
 
-static void PushParty(s8 glad, s8 mad, s8 sad, s8 calm)
+static void PushParty(u8 kind)
 {
     u8 i;
 
     for (i = 0; i < PARTY_SIZE; i++)
-        Feelings_Push(&gPlayerParty[i].box, glad, mad, sad, calm);
+        Mind_PushKind(&gPlayerParty[i].box, kind);
 }
 
 // A REMNANT met (BattleIntroPrintWildMonAttacked). With the RESOLVER, DAEMON TOWER 6F's COREFILE is unveiled -- the
@@ -562,46 +499,46 @@ void Feelings_OnGhostBattleIntro(void)
         if (FlagGet(FLAG_FEELINGS_REMNANT_UNVEILED))
             return;
         FlagSet(FLAG_FEELINGS_REMNANT_UNVEILED);
-        PushParty(0, 0, 0, FEEL_UNVEILED_CALM);
+        PushParty(MIND_KIND_REMNANT_UNVEILED);     // a trauma: it moves a trait
     }
     else if (DaemonsRemnantDream())
     {
-        PushParty(0, 0, 0, FEEL_REMNANT_DREAM_CALM);
+        PushParty(MIND_KIND_REMNANT_DREAM);
     }
     else
     {
-        PushParty(0, 0, 0, FEEL_MASKED_CALM);
+        PushParty(MIND_KIND_REMNANT_MASKED);
     }
 }
 
 // Special, DAEMON TOWER 6F: "the mother's spirit was calmed".
 void Feelings_RemnantCalmed(void)
 {
-    PushParty(0, 0, FEEL_SPIRIT_CALMED_SAD, FEEL_SPIRIT_CALMED_CALM);
+    PushParty(MIND_KIND_SPIRIT_CALMED);
 }
 
 void Feelings_OnRoutineForgotten(struct Pokemon *mon)
 {
-    PushMon(mon, 0, 0, FEEL_TM_FORGOT_SAD, 0);
+    PushMon(mon, MIND_KIND_TM_FORGOT);
 }
 
 // Evolved: glad, and a little unsettled. An evolution a RARE CANDY's level set off still gets this -- growth
 // happened; it was only hurried.
 void Feelings_OnEvolved(struct Pokemon *mon)
 {
-    PushMon(mon, FEEL_EVOLVED_GLAD, 0, 0, FEEL_EVOLVED_CALM);
+    PushMon(mon, MIND_KIND_EVOLVED);
 }
 
 void Feelings_OnEvolutionStopped(struct Pokemon *mon)
 {
-    PushMon(mon, 0, FEEL_EVO_STOPPED_MAD, 0, 0);
+    PushMon(mon, MIND_KIND_EVO_STOPPED);
 }
 
 // A daemon released from the party, in the PC (ReleaseMon, after it is gone): the party sees one go. One released from
 // a box was never with them, and saddens no one (the user, 2026-10-22) -- ReleaseMon only calls this for the party.
 void Feelings_OnRelease(void)
 {
-    PushParty(0, 0, FEEL_RELEASED_SAD, 0);
+    PushParty(MIND_KIND_RELEASED);             // a trauma
 }
 
 // The HALL OF FAME, before its save: the whole party, glad and calm, and a little friendlier.
@@ -609,7 +546,7 @@ void Feelings_OnHallOfFame(void)
 {
     u8 i;
 
-    PushParty(FEEL_HOF_GLAD, 0, 0, FEEL_HOF_CALM);
+    PushParty(MIND_KIND_HOF);
     for (i = 0; i < PARTY_SIZE; i++)
         AddFriendship(&gPlayerParty[i], FEEL_HOF_FRIENDSHIP);
 }
@@ -617,7 +554,7 @@ void Feelings_OnHallOfFame(void)
 // An in-game trade's daemon, just put in the party (its condition bytes were the trade's; this is its first push).
 void Feelings_OnTradeReceived(struct Pokemon *mon)
 {
-    PushMon(mon, 0, 0, FEEL_TRADED_SAD, FEEL_TRADED_CALM);
+    PushMon(mon, MIND_KIND_TRADED);            // a trauma
 }
 
 // The instrument (T-417), played to the lead: eight notes or more, or a song matched. At most once an hour --
@@ -635,7 +572,22 @@ void Feelings_OnPlayed(void)
     if (slot < 0)
         return;
     VarSet(VAR_FEELINGS_PLAYED, now + 1);
-    Feelings_Push(&gPlayerParty[slot].box, FEEL_PLAYED_GLAD, 0, 0, FEEL_PLAYED_CALM);
+    Mind_PushKind(&gPlayerParty[slot].box, MIND_KIND_PLAYED);
+}
+
+// T-849 (GUESS, the adapters design): a routine of the player's own daemon super effective -- engagement, once a
+// battle for each daemon (gBattleStruct->mindWellUsed, a bit a party slot).
+void Feelings_OnSuperEffective(u8 battler)
+{
+    u8 slot;
+
+    if (GetBattlerSide(battler) != B_SIDE_PLAYER || !BattleIsOurs())
+        return;
+    slot = gBattlerPartyIndexes[battler];
+    if (slot >= PARTY_SIZE || (gBattleStruct->mindWellUsed & (1 << slot)))
+        return;
+    gBattleStruct->mindWellUsed |= 1 << slot;
+    Mind_PushKind(&gPlayerParty[slot].box, MIND_KIND_SUPER_EFFECTIVE);
 }
 
 // The battle is over. Won: each daemon that took part (gBattleStruct->feelingsTookPart, a bit a party slot, set as
@@ -654,13 +606,15 @@ void Feelings_OnBattleEnd(void)
     for (i = 0; i < PARTY_SIZE; i++)
     {
         if (gBattleOutcome == B_OUTCOME_WON && (tookPart & (1 << i)))
-            Feelings_Push(&gPlayerParty[i].box, FEEL_WON_GLAD, 0, 0, 0);
+            Mind_PushKind(&gPlayerParty[i].box, MIND_KIND_WON);
         else if (gBattleOutcome == B_OUTCOME_WON
               && ItemId_GetHoldEffect(GetMonData(&gPlayerParty[i], MON_DATA_HELD_ITEM)) == HOLD_EFFECT_EXP_SHARE
               && GetMonData(&gPlayerParty[i], MON_DATA_HP) != 0)
-            Feelings_Push(&gPlayerParty[i].box, FEEL_WEIGHT_SHARE_GLAD, 0, 0, 0);   // T-433: the win it sat out
+            Mind_PushKind(&gPlayerParty[i].box, MIND_KIND_WEIGHT_SHARE);   // T-433: the win it sat out
         else if (gBattleOutcome == B_OUTCOME_LOST)
-            Feelings_Push(&gPlayerParty[i].box, 0, FEEL_LOST_MAD, FEEL_LOST_SAD, FEEL_LOST_CALM);
+            // T-849: a white-out with this daemon fainted is a trauma (the adapters design); the rest are only lost
+            Mind_PushKind(&gPlayerParty[i].box, GetMonData(&gPlayerParty[i], MON_DATA_HP) == 0
+                                                ? MIND_KIND_WHITEOUT_FAINTED : MIND_KIND_LOST);
     }
     // T-433: a LEADER, one of the four or the champion beaten -- the whole party, on top of the win's own push.
     if (gBattleOutcome == B_OUTCOME_WON && (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
@@ -671,7 +625,7 @@ void Feelings_OnBattleEnd(void)
         case TRAINER_CLASS_LEADER:
         case TRAINER_CLASS_ELITE_FOUR:
         case TRAINER_CLASS_CHAMPION:
-            PushParty(FEEL_LEADER_GLAD, 0, 0, 0);
+            PushParty(MIND_KIND_LEADER);
             break;
         }
     }
@@ -686,41 +640,53 @@ void Feelings_OnWalk(void)
         return;
     slot = Follower_LeadSlot();
     if (slot >= 0)
-        Feelings_Push(&gPlayerParty[slot].box, FEEL_WALK_GLAD, 0, 0, FEEL_WALK_CALM);
+        Mind_PushKind(&gPlayerParty[slot].box, MIND_KIND_FOLLOW_WALK);
 }
 
 // An item given to hold -- only when it was holding nothing (T-433), so swapping two back and forth earns nothing.
 // GiveItemToMon (party_menu.c) checks.
 void Feelings_OnHeldItemGiven(struct Pokemon *mon)
 {
-    PushMon(mon, FEEL_HELD_ITEM_GLAD, 0, 0, 0);
+    PushMon(mon, MIND_KIND_HELD_ITEM);
 }
 
 // Into a box: what it feels now is kept and stamped, so the stamp says when it went in.
 void Feelings_OnDeposit(struct BoxPokemon *boxMon)
 {
-    struct DaemonFeelings f;
+    struct Mind mind;
+    s32 now;
 
     if (!IsPushable(boxMon) || !Feelings_IsSet(boxMon))
         return;
-    Feelings_Get(boxMon, &f);
-    Store(boxMon, f.glad, f.mad, f.sad, f.calm);
+    MindRecord_Load(boxMon, &mind, &now);
+    MindRecord_Store(boxMon, &mind, now);
 }
 
 // Out of a box: how long it was in is the stamp's age (nothing pushes a boxed daemon). Under an hour, nothing; up to a
-// day, a little sad; longer, sadder and a little afraid. A daemon never stamped (boxed before this build, or caught
-// straight into one) has no known time in there and is left as it is; one stamped by the other clock reads as gone.
+// day, a little sad; longer, sadder and adrift. A daemon in a box is asleep (T-849): it builds no RESTLESS there, so its
+// time alone moves on by the time it was boxed. A daemon never stamped (boxed before this build, or caught straight
+// into one) has no known time in there and is left as it is; one stamped by the other clock reads as gone.
 void Feelings_OnWithdraw(struct Pokemon *mon)
 {
+    struct Mind mind;
+    s32 now;
     u16 ticks;
 
     if (!IsPushable(&mon->box) || !Feelings_IsSet(&mon->box))
         return;
-    ticks = TicksSince(&mon->box);
+    ticks = MindRecord_TicksSince(&mon->box);
+    if (ticks != 0xFFFF && ticks > 0)
+    {
+        MindRecord_Load(&mon->box, &mind, &now);
+        mind.together += (s32)ticks * MIND_TICK;
+        if (mind.together > now)
+            mind.together = now;
+        MindRecord_Store(&mon->box, &mind, now);
+    }
     if (ticks > FEELINGS_LOOK_BACK)
-        Feelings_Push(&mon->box, 0, 0, FEEL_BOX_DAY_SAD, FEEL_BOX_DAY_CALM);
+        Mind_PushKind(&mon->box, MIND_KIND_BOX_DAY);
     else if (ticks >= FEEL_BOX_HOURS_FROM)
-        Feelings_Push(&mon->box, 0, 0, FEEL_BOX_HOURS_SAD, 0);
+        Mind_PushKind(&mon->box, MIND_KIND_BOX_HOURS);
 }
 
 // The CHECKPOINT's machine, when the player asked for it (EventScript_PkmnCenterNurse_HealPkmn): the whole party,
@@ -731,7 +697,7 @@ void Feelings_CheckpointHeal(void)
     u8 i;
 
     for (i = 0; i < PARTY_SIZE; i++)
-        Feelings_Push(&gPlayerParty[i].box, 0, 0, 0, FEEL_HEAL_CALM);
+        Mind_PushKind(&gPlayerParty[i].box, MIND_KIND_HEAL);
 }
 
 //  ---------------------------------------------------------------- DEBUG
@@ -739,8 +705,7 @@ void Feelings_CheckpointHeal(void)
 #if DAEMONS_DEBUG
 static void Age(struct BoxPokemon *boxMon, u16 ticks)
 {
-    if (Feelings_IsSet(boxMon))
-        SetStamp(boxMon, Stamp(boxMon) - ticks);
+    MindRecord_DebugAge(boxMon, ticks);
 }
 
 // +3 HOURS: every stamp in the party and the boxes made older, as if the time had passed.

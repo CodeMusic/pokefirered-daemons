@@ -2126,6 +2126,7 @@ static void Cmd_resultmessage(void)
         {
         case MOVE_RESULT_SUPER_EFFECTIVE:
             stringId = STRINGID_SUPEREFFECTIVE;
+            Feelings_OnSuperEffective(gBattlerAttacker);   // T-849: a routine used well
             break;
         case MOVE_RESULT_NOT_VERY_EFFECTIVE:
             stringId = STRINGID_NOTVERYEFFECTIVE;
