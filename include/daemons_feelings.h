@@ -29,6 +29,9 @@
 #define FEELINGS_RIBBON_INIT    (1 << 0)
 #define FEELINGS_RIBBON_CLOCK   (1 << 1)
 
+// T-849: what each moment pushes is now its row of ONE MIND's shared PUSHES table (constants/daemons_mind_kinds.h,
+// written by DAEMONS' tools/mind_port.py from the companion's pushes.ts), on the eight moods. The numbers below are
+// what they were; only the item rows' tenths (sItemFeelings), the box's hour and the instrument's hour are still read.
 // What each event pushes: GLAD, MAD, SAD, CALM. ALL DRAFT (the plan's section 2, and the user's answers in section 8:
 // MAD only from losses and hard faints; a small sad push back from a box).
 #define FEEL_WON_GLAD           8       // a battle won: each daemon that took part
@@ -85,12 +88,16 @@
 
 enum { FEEL_GLAD, FEEL_MAD, FEEL_SAD, FEEL_CALM, FEEL_COUNT };
 
+// T-849: since ONE MIND, the old four are a reading of the mind (Feelings_Get): glad, mad and sad as the mood x 10,
+// calm as -afraid x 10, plus the core's valence and arousal x 100 (-100..100), which the SUMMARY and THE THREE read.
 struct DaemonFeelings
 {
     u8 glad;
     u8 mad;
     u8 sad;
     s8 calm;
+    s8 valence;
+    s8 arousal;
 };
 
 struct Pokemon;
@@ -127,6 +134,7 @@ void Feelings_OnRelease(void);                                     // a daemon r
 void Feelings_OnHallOfFame(void);
 void Feelings_OnTradeReceived(struct Pokemon *mon);                // an in-game trade's daemon, just arrived
 void Feelings_OnPlayed(void);                                      // the instrument, played to the lead
+void Feelings_OnSuperEffective(u8 battler);                        // T-849: a routine of its own super effective (once a battle)
 
 // T-431 P2 and P4: what the SUMMARY's fourth page shows (docs/private/plan-feelings-2026-10-21.md sections 3 and 5).
 #define FEELINGS_GRID           9       // cells a side
@@ -137,7 +145,8 @@ void Feelings_OnPlayed(void);                                      // the instru
 #define FEELINGS_FRIEND_HIGH    150     // ... at or over this the close one (between them: the nearer, split at 125)
 #define FEELINGS_FRIEND_EVER    220     // all near zero and this friendly: "It goes where you go, as ever."
 
-// The dot's cell, 0..8 each way: across by GLAD - SAD (right is glad), down from CALM (row 0 calm, row 8 afraid).
+// The dot's cell, 0..8 each way (T-849, the user 2026-12-12): across by valence (right is pleasant), down by arousal
+// (row 0 still, row 8 stirred).
 void Feelings_GridCell(const struct DaemonFeelings *f, u8 *col, u8 *row);
 // The dot's colour: its hue from MAD (a cool slate at 0 to an ember at 100), then greyed by friendship as the
 // daemon's own picture is (T-424).

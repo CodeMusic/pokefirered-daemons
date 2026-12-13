@@ -99,6 +99,7 @@ void Mind_Pack(const struct Mind *mind, s32 now, s32 nowTick, u8 beautyTop, u8 f
 void Mind_Unpack(const struct MindPacked *p, const s8 *species, s32 bond, s32 nowTick, s32 now, u8 clock, s32 atLeastTicks, struct Mind *out);
 bool8 Mind_IsPacked(const struct MindPacked *p);                                                 // its format bit
 void Mind_BaseOf(const struct Mind *mind, s32 *base);                                           // baseOf
+s32 Mind_ValueAt(const struct Mind *mind, u8 axis, s32 now);                                    // valueAt, at its own base
 void Mind_NatureOf(const struct Mind *mind, s8 *nature);                                        // natureOf
 
 #endif // GUARD_DAEMONS_MIND_H

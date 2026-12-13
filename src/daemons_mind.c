@@ -186,6 +186,14 @@ static s32 ValueAt(const struct Mind *mind, s32 axis, const s32 *base, s32 now)
     return base[axis];
 }
 
+s32 Mind_ValueAt(const struct Mind *mind, u8 axis, s32 now)
+{
+    s32 base[MIND_AXES];
+
+    Mind_BaseOf(mind, base);
+    return ValueAt(mind, axis, base, now);
+}
+
 // ---- push.ts ----------------------------------------------------------------------------------------------------
 
 void Mind_New(struct Mind *mind, const s8 *species, s32 bond, s32 now)

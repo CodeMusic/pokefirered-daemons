@@ -66,24 +66,20 @@ static void Derive(struct Pokemon *mon, u8 *out)
         v = Up(v, THREE_CLOSURE_VIRTUE);
     out[THREE_CLOSURE] = v;
 
+    // T-849 (the adapters design): ATTUNEMENT from ONE MIND's valence, VOLTAGE from its arousal, both x 100, against
+    // the thresholds CALM and the strongest feeling had (DRAFT)
     v = 2;
-    if (f.calm >= THREE_ATTUNE_CALM_3)
+    if (f.valence >= THREE_ATTUNE_CALM_3)
         v++;
-    if (f.calm >= THREE_ATTUNE_CALM_4)
+    if (f.valence >= THREE_ATTUNE_CALM_4)
         v++;
-    if (f.calm <= THREE_ATTUNE_CALM_1)
+    if (f.valence <= THREE_ATTUNE_CALM_1)
         v--;
-    if (f.calm <= THREE_ATTUNE_CALM_0)
+    if (f.valence <= THREE_ATTUNE_CALM_0)
         v--;
     out[THREE_ATTUNEMENT] = v;
 
-    peak = f.glad;
-    if (f.mad > peak)
-        peak = f.mad;
-    if (f.sad > peak)
-        peak = f.sad;
-    if (f.calm < 0 && -f.calm > peak)
-        peak = -f.calm;
+    peak = f.arousal < 0 ? -f.arousal : f.arousal;
     out[THREE_VOLTAGE] = peak < THREE_VOLTAGE_FEEL_2 ? 1 : peak < THREE_VOLTAGE_FEEL_3 ? 2
                        : peak < THREE_VOLTAGE_FEEL_4 ? 3 : 4;
 
