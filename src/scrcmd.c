@@ -1,4 +1,5 @@
 #include "global.h"
+#include "daemons_feelings.h"   // T-849
 #include "gflib.h"
 #include "script.h"
 #include "mystery_event_script.h"
@@ -597,8 +598,11 @@ bool8 ScrCmd_comparestat(struct ScriptContext * ctx)
 bool8 ScrCmd_setworldmapflag(struct ScriptContext * ctx)
 {
     u16 value = ScriptReadHalfword(ctx);
+    bool8 first = !FlagGet(value);
     QuestLog_RecordEnteredMap(value);
     MapPreview_SetFlag(value);
+    if (first)
+        Feelings_OnNewMap();   // T-849: somewhere new
     return FALSE;
 }
 

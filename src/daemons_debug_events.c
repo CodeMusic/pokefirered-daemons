@@ -25,6 +25,7 @@
 #include "daemons_holidays.h"        // T-416
 #include "daemons_follower.h"        // T-18
 #include "daemons_feelings.h"        // T-431
+#include "daemons_mind.h"            // T-849
 #include "daemons_three.h"           // T-454
 #include "pokemon.h"
 #include "pokemon_storage_system.h"   // T-473
@@ -74,6 +75,7 @@ enum
     EV_NEAR_SONG, EV_ASK_SING,                                              // T-596
     EV_FEEL_SLOT1, EV_FEEL_SLOT6 = EV_FEEL_SLOT1 + PARTY_SIZE - 1,            // T-431
     EV_FEEL_3H, EV_FEEL_12H, EV_FEEL_DAY, EV_FEEL_GLAD, EV_FEEL_MAD, EV_FEEL_SAD, EV_FEEL_AFRAID,
+    EV_FEEL_COMPANIONSHIP, EV_FEEL_BELONGING, EV_FEEL_ENGAGEMENT, EV_FEEL_EXCITEMENT,   // T-849: ONE MIND's eight
     EV_FEEL_USE_ITEM,                                                       // T-433
     EV_CRYSTAL_AGAIN,                                                       // T-457
     EV_SOUNDING,                                                            // T-458
@@ -231,10 +233,14 @@ static const u8 sName_Feelings[]    = _("FEELINGS >");               // T-431
 static const u8 sName_Feel3H[]      = _("+3 HOURS (EVERY STAMP)");
 static const u8 sName_Feel12H[]     = _("+12 HOURS (EVERY STAMP)");
 static const u8 sName_FeelDay[]     = _("+1 DAY (EVERY STAMP)");
-static const u8 sName_FeelGlad[]    = _("PUSH GLAD +30");
-static const u8 sName_FeelMad[]     = _("PUSH MAD +30");
-static const u8 sName_FeelSad[]     = _("PUSH SAD +30");
-static const u8 sName_FeelAfraid[]  = _("PUSH AFRAID (CALM -30)");
+static const u8 sName_FeelGlad[]    = _("PUSH GLAD +3");             // T-849: a mood's points, the eight of ONE MIND
+static const u8 sName_FeelMad[]     = _("PUSH MAD +3");
+static const u8 sName_FeelSad[]     = _("PUSH SAD +3");
+static const u8 sName_FeelAfraid[]  = _("PUSH AFRAID +3");
+static const u8 sName_FeelCompany[] = _("PUSH COMPANIONSHIP +3");
+static const u8 sName_FeelBelong[]  = _("PUSH BELONGING +3");
+static const u8 sName_FeelEngage[]  = _("PUSH ENGAGEMENT +3");
+static const u8 sName_FeelExcite[]  = _("PUSH EXCITEMENT +3");
 static const u8 sName_FeelUseItem[] = _("USE THE ITEM ON SLOT 1");
 
 static const u8 sName_Three[]        = _("THE THREE >");             // T-454
@@ -388,6 +394,10 @@ static const struct DbgRow sRows_Feelings[] = {
     { sName_FeelMad,    R_GIVE, EV_FEEL_MAD },
     { sName_FeelSad,    R_GIVE, EV_FEEL_SAD },
     { sName_FeelAfraid, R_GIVE, EV_FEEL_AFRAID },
+    { sName_FeelCompany, R_GIVE, EV_FEEL_COMPANIONSHIP },
+    { sName_FeelBelong, R_GIVE, EV_FEEL_BELONGING },
+    { sName_FeelEngage, R_GIVE, EV_FEEL_ENGAGEMENT },
+    { sName_FeelExcite, R_GIVE, EV_FEEL_EXCITEMENT },
     { sName_FeelUseItem, R_GIVE, EV_FEEL_USE_ITEM },
 };
 
@@ -787,10 +797,14 @@ static void Apply(u8 ev, bool8 on)
     case EV_FEEL_3H:      Feelings_DebugAge(FEELINGS_HALF_LIFE); return;          // T-431
     case EV_FEEL_12H:     Feelings_DebugAge(FEELINGS_HALF_LIFE * 4); return;
     case EV_FEEL_DAY:     Feelings_DebugAge(FEELINGS_LOOK_BACK + 1); return;
-    case EV_FEEL_GLAD:    Feelings_DebugPushLead(FEEL_GLAD); return;
-    case EV_FEEL_MAD:     Feelings_DebugPushLead(FEEL_MAD); return;
-    case EV_FEEL_SAD:     Feelings_DebugPushLead(FEEL_SAD); return;
-    case EV_FEEL_AFRAID:  Feelings_DebugPushLead(FEEL_CALM); return;
+    case EV_FEEL_GLAD:    Feelings_DebugPushLead(MIND_GLAD); return;               // T-849: by ONE MIND's axis
+    case EV_FEEL_MAD:     Feelings_DebugPushLead(MIND_MAD); return;
+    case EV_FEEL_SAD:     Feelings_DebugPushLead(MIND_SAD); return;
+    case EV_FEEL_AFRAID:  Feelings_DebugPushLead(MIND_AFRAID); return;
+    case EV_FEEL_COMPANIONSHIP: Feelings_DebugPushLead(MIND_COMPANIONSHIP); return;
+    case EV_FEEL_BELONGING:     Feelings_DebugPushLead(MIND_BELONGING); return;
+    case EV_FEEL_ENGAGEMENT:    Feelings_DebugPushLead(MIND_ENGAGEMENT); return;
+    case EV_FEEL_EXCITEMENT:    Feelings_DebugPushLead(MIND_EXCITEMENT); return;
     case EV_FEEL_USE_ITEM: Feelings_DebugUseItem(); return;                     // T-433
     case EV_CRYSTAL_AGAIN: FlagClear(FLAG_HEARD_CRYSTAL_AT_RECEIVER); return;   // T-457: her line, heard again at the receiver
     case EV_THREE_CLOSURE:    Three_DebugCycle(THREE_CLOSURE); return;          // T-454
