@@ -215,6 +215,7 @@ void Mind_PushTenths(struct BoxPokemon *boxMon, const s8 *tenths, u16 flags)
     MindRecord_Load(boxMon, &mind, &now);
     e.at = MIND_AT_NOW;
     e.flags = flags | MIND_EV_WHY;      // a game moment's why is its kind: it may start a thought (kept without words)
+    e.eases = 0;                        // T-831: only a dream eases a thought, and a dream is the companion's (it comes home in the mind)
     for (i = 0; i < MIND_AXES; i++)
         e.shifts[i] = tenths[i] * 10;
     // T-433: AFFINITY (vanilla's Soothe Bell) makes friendship rise half again as fast; GLAD too.

@@ -320,6 +320,21 @@ void Mind_Push(struct Mind *mind, const struct MindEvent *e, s32 now)
         mind->at[a] = now;
         mind->thought.on = FALSE;
     }
+    // T-831 (the dreams plan, call A): a night that works the thought through takes rounds off it; with none left, or its
+    // hold already past, it ends, its axis fading on from where it stood (the TypeScript's mindPush)
+    if (mind->thought.on && e->eases > 0)
+    {
+        s32 left = (s32)mind->thought.rounds - e->eases;
+        a = mind->thought.axis;
+        if (left >= 1 && mind->thought.since + left * T_RETURN > now)
+            mind->thought.rounds = left;
+        else
+        {
+            mind->v[a] = ValueAt(mind, a, base, now);
+            mind->at[a] = now;
+            mind->thought.on = FALSE;
+        }
+    }
     for (axis = 0; axis < MIND_AXES; axis++)
     {
         if (made[axis] != 0)

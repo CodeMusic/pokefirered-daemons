@@ -101,6 +101,24 @@ static const struct MindCaseStep sCase13[] = {
     { 3600, 0, { 0, { 0 }, 0 }, 0, 1, sCase13Step2 },
     { 10800, 0, { 0, { 0 }, 0 }, 0, 1, sCase13Step3 },
 };
+static const struct MindExpect sCase14Step3[] = { { MIND_X_MOOD, 2, 9000 }, { MIND_X_THOUGHT, 0, 2000 } };
+static const struct MindExpect sCase14Step4[] = { { MIND_X_MOOD, 2, 4500 } };
+static const struct MindCaseStep sCase14[] = {
+    { 0, 1, { 0, { 0, 0, 300, 0, 0, 0, 0, 0 }, MIND_EV_TOGETHER | MIND_EV_WHY | MIND_EV_TALK }, 0, 0, NULL },
+    { 0, 1, { 0, { 0, 0, 300, 0, 0, 0, 0, 0 }, MIND_EV_TOGETHER | MIND_EV_WHY | MIND_EV_TALK }, 0, 0, NULL },
+    { 3600, 1, { 3600, { 0, 0, 0, 0, 0, 0, 0, 0 }, 0, 1 }, 0, 0, NULL },
+    { 25200, 0, { 0, { 0 }, 0 }, 0, 2, sCase14Step3 },
+    { 36000, 0, { 0, { 0 }, 0 }, 0, 1, sCase14Step4 },
+};
+static const struct MindExpect sCase15Step3[] = { { MIND_X_THOUGHT, 0, -1000 }, { MIND_X_MOOD, 2, 9000 } };
+static const struct MindExpect sCase15Step4[] = { { MIND_X_MOOD, 2, 4500 } };
+static const struct MindCaseStep sCase15[] = {
+    { 0, 1, { 0, { 0, 0, 300, 0, 0, 0, 0, 0 }, MIND_EV_TOGETHER | MIND_EV_WHY | MIND_EV_TALK }, 0, 0, NULL },
+    { 0, 1, { 0, { 0, 0, 300, 0, 0, 0, 0, 0 }, MIND_EV_TOGETHER | MIND_EV_WHY | MIND_EV_TALK }, 0, 0, NULL },
+    { 3600, 1, { 3600, { 0, 0, 0, 0, 0, 0, 0, 0 }, 0, 3 }, 0, 0, NULL },
+    { 3600, 0, { 0, { 0 }, 0 }, 0, 2, sCase15Step3 },
+    { 10800, 0, { 0, { 0 }, 0 }, 0, 1, sCase15Step4 },
+};
 
 static const struct MindCase sCases[] = {
     { "a push fades in a straight line to base over four hours", { 0, 0, 0, 0, 0 }, 0, 0, 0, 4, sCase0 },
@@ -117,6 +135,8 @@ static const struct MindCase sCases[] = {
     { "afraid and absorbed are in awe", { 0, 0, 0, 0, 0 }, 0, 0, 0, 3, sCase11 },
     { "a clock that goes back keeps the mood where it had faded to", { 0, 0, 0, 0, 0 }, 0, 0, 0, 3, sCase12 },
     { "a pack and unpack keeps the whole values and the fade", { 0, 0, 0, 0, 0 }, 0, 0, 0, 4, sCase13 },
+    { "a night eases a thought by one round (the dreams plan, call A)", { 0, 0, 0, 0, 10 }, 0, 1, 0, 5, sCase14 },
+    { "a night that eases every round ends the thought, fading from where it stood", { 0, 0, 0, 0, 10 }, 0, 1, 0, 5, sCase15 },
 };
 
 static const struct MindCaseStep sPack0[] = {
