@@ -268,7 +268,9 @@
 //  T-462 (C-200, agreed with the companion 2026-10-28): ITS DREAMS. 0x40D4-0x40D7 are the COMPANION's -- written at a
 //  SYNC that brings a new dream (the game closed), left as they are when there is none; the game only reads them.
 #define VAR_ITS_DREAM              0x40D4 // low byte: the night's quality (0 none, 1 broken, 2 quiet, 3 vivid; bit 2 tucked
-                                          //   in); high byte: the dream's image, 0-15 (DAEMONS docs/its_dreams.json)
+                                          //   in; T-831, bits 3-4 its tone: 0 none or STILL, 1 BRIGHT, 2 UNEASY,
+                                          //   read by no one here yet); high byte: the dream's image, 0-15
+                                          //   (DAEMONS docs/its_dreams.json)
 #define VAR_ITS_DREAM_HOURS        0x40D5 // the night's length, in tenths of an hour
 #define VAR_ITS_DREAM_NIGHTS       0x40D6 // low byte: nights since the last SYNC; high byte: rested nights (each capped 255)
 #define VAR_ITS_DREAM_DAY          0x40D7 // the day the dream was had, counted from 2026-01-01 -- a new value is a new dream

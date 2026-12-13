@@ -64,6 +64,7 @@ struct MindEvent
     s32 at;                     // when it happened, or MIND_AT_NOW
     s16 shifts[MIND_AXES];      // hundredths of a point
     u16 flags;                  // MIND_EV_*
+    u8 eases;                   // T-831 (the dreams plan, call A): rounds a night takes off the thought
 };
 
 // What every platform reads back (the TypeScript's State, less causes).
