@@ -19,7 +19,10 @@
 // T-596, THE HUM: a daemon near its evolution hums one bar of its own part (SONG_HUM, DaemonSong_Hum), every voice of
 // it at HUM_VOLUME and the map's music left as it is, so it sits under the music where a song sits over it; the note
 // sounding and the pitch heard are kept in the task (tHeard), so the follower can draw what it hums as it hums it.
-// It costs no RAM but the task's own data: no static, no heap. The chord is a song of one held note a track defined
+// It costs no RAM but the task's own data and sSongPerf (four bytes): no heap.
+// T-831, SONGS OF THE MIND part B: personality writes the song once, mood performs it every time. sSongPerf is how this
+// song is being performed (include/daemon_song_style.h): its tempo, volume and note length from the singer's mood, its
+// voices and bass from each part's own nature. Its zeros are the song as written, exactly as before. The chord is a song of one held note a track defined
 // here (PLAY's HARP from voicegroup193 and a track in ROM), so no song table row, no voicegroup and no .mid were added.
 #include "global.h"
 #include "daemon_song.h"
@@ -36,6 +39,8 @@
 #include "event_data.h"
 #include "event_scripts.h"
 #include "pokedex.h"
+#include "daemon_song_style.h"     // T-831: how a song is performed
+#include "daemons_mind_record.h"   // T-831: the singer's mind now
 
 extern const struct Evolution gEvolutionTable[][EVOS_PER_MON];
 
@@ -150,9 +155,14 @@ static const u8 sNaturalSemitone[12] = {0, 0, 2, 2, 4, 5, 5, 7, 7, 9, 9, 11};
 
 static void Task_DaemonSong(u8 taskId);
 
+// T-831: how the song playing is performed; all zeros (as it never needs setting, docs/engine.md trap 2) is as written
+static struct SongPerf sSongPerf;
+extern const s8 gDaemonNatures[NUM_SPECIES][5];   // src/data/daemon_natures.h (DAEMONS docs/ocean.csv)
+
 // T-596: a voice's volume, a hum's turned down to HUM_VOLUME
 static u16 Loud(s16 *data, u16 volume)
 {
+    volume = SongStyle_Level(volume, &sSongPerf);   // T-831: the mood's volume, never above 256
     return (data[tShare] & SHARE_HUM) ? volume * HUM_VOLUME / 256 : volume;
 }
 
@@ -250,7 +260,7 @@ static u16 NextRng(s16 *data)
 
 static s32 FrameAt(const struct DaemonSongPart *p, s32 half)
 {
-    return half * 1800 / p->bpm;   // a half beat at bpm is 30 / bpm seconds
+    return SongStyle_FrameAt(half, p->bpm, &sSongPerf);   // a half beat at bpm is 30 / bpm seconds, at the mood's tempo
 }
 
 // ------------------------------------------------------------------------------------------------------ the static
@@ -347,6 +357,17 @@ static u8 PartNotes(s16 *data)
 
 static void BeginPart(s16 *data)
 {
+    // T-831: each part sung with its own form's voices and bass (an evolution's earlier verses keep theirs); the mood,
+    // and so the tempo, volume and length, stay the singer's. A song sung as written (sSongPerf all zeros) stays so.
+    if (sSongPerf.tempo != 0)
+    {
+        struct SongPerf style;
+        u16 species = InChorus(data) ? data[tPart0 + data[tParts] - 1] : VerseSpecies(data);
+
+        SongStyle_Of(gDaemonNatures[species < NUM_SPECIES ? species : SPECIES_NONE], NULL, &style);
+        sSongPerf.voices = style.voices;
+        sSongPerf.backing = style.backing;
+    }
     data[tFrame] = 0;
     data[tNote] = 0;
     data[tMelCum] = 0;
@@ -378,6 +399,17 @@ static u8 ShinyNote(u16 species, u8 index, u8 note)
     return note;
 }
 
+// T-831: three voices -- a harmony a third below a learned note (two steps down its key), on SE1, which a learned note
+// leaves free (a static note's chord is SE1's, and stops this). The chord's song of one track, at 60% of the tune.
+static void StartHarmony(s16 *data, const struct DaemonSongPart *p)
+{
+    MPlayStart(&gMPlayInfo_SE1, (struct SongHeader *)&sChordSongs[0]);
+    m4aMPlayImmInit(&gMPlayInfo_SE1);
+    m4aMPlayPitchControl(&gMPlayInfo_SE1, TRACKS_ALL, (KeyStep(data[tTrue] + 60, -2, p->tonic, p->minor) - 60) * 256
+                         - ((data[tShare] & SHARE_FLAT) ? ALMOST_FLAT : 0));
+    m4aMPlayVolumeControl(&gMPlayInfo_SE1, TRACKS_ALL, Loud(data, 256 * 60 / 100));
+}
+
 static void StartNote(s16 *data)
 {
     const struct DaemonSongPart *p = Part(data);
@@ -398,8 +430,10 @@ static void StartNote(s16 *data)
     {
         data[tNear] = -1;
         m4aMPlayStop(&gMPlayInfo_SE1);
-        if (data[tShare] & SHARE_HUM)
+        if ((data[tShare] & SHARE_HUM) || sSongPerf.level != 0)   // T-831: or at the mood's volume
             m4aMPlayVolumeControl(&gMPlayInfo_SE2, TRACKS_ALL, Loud(data, 256));
+        if (SongStyle_Harmony(&sSongPerf, TRUE))
+            StartHarmony(data, p);
     }
     else
     {
@@ -422,19 +456,62 @@ static void StartNote(s16 *data)
     data[tNote]++;
 }
 
+static void StrikeBass(s16 *data, s16 midi)
+{
+    Play_SoundNote(PLAY_HARP, midi - 60, TRUE);
+    m4aMPlayVolumeControl(&gMPlayInfo_SE3, TRACKS_ALL, SongStyle_Level(70 + 80 * PartShare(data) / 255, &sSongPerf));
+}
+
+// T-831: the backing between the written roots, on each beat of the root sounding (include/daemon_song_style.h's
+// SongStyle_Strike): a pulse strikes the root again, broken goes root, fifth, octave, fifth, a walk steps to a key step
+// below the next root. Held and drone strike nothing more: the root a bar, as written.
+static void BeatBass(s16 *data, const struct DaemonSongPart *p)
+{
+    const u8 *b;
+    u8 beats, beat;
+    s32 start;
+
+    if (data[tBass] == 0 || sSongPerf.backing == SONG_BACK_HELD || sSongPerf.backing == SONG_BACK_DRONE)
+        return;
+    b = sSongBass[p->bass + data[tBass] - 1];
+    beats = b[1] / 2;
+    start = data[tBassCum] - b[1];
+    for (beat = 1; beat < beats; beat++)
+    {
+        if (data[tFrame] != FrameAt(p, start + 2 * beat))
+            continue;
+        switch (SongStyle_Strike(&sSongPerf, beat, beats, data[tBass] < p->bassCount))
+        {
+        case SONG_STRIKE_ROOT:
+            StrikeBass(data, b[0]);
+            break;
+        case SONG_STRIKE_FIFTH:
+            StrikeBass(data, KeyStep(b[0], 4, p->tonic, p->minor));
+            break;
+        case SONG_STRIKE_OCTAVE:
+            StrikeBass(data, b[0] + 12);
+            break;
+        case SONG_STRIKE_APPROACH:
+            StrikeBass(data, KeyStep(sSongBass[p->bass + data[tBass]][0], -1, p->tonic, p->minor));
+            break;
+        }
+    }
+}
+
 static void StartBass(s16 *data)
 {
     const struct DaemonSongPart *p = Part(data);
     const u8 *b = sSongBass[p->bass + data[tBass]];
 
-    Play_SoundNote(PLAY_HARP, b[0] - 60, TRUE);
-    m4aMPlayVolumeControl(&gMPlayInfo_SE3, TRACKS_ALL, 70 + 80 * PartShare(data) / 255);
+    if (SongStyle_Voices(&sSongPerf) != 1)   // T-831: one voice sings alone
+        StrikeBass(data, b[0]);
     data[tBassCum] += b[1];
     data[tBass]++;
 }
 
 static void EndSong(u8 taskId, bool8 cut)
 {
+    memset(&sSongPerf, 0, sizeof(sSongPerf));   // T-831: the next song is as written until it is told otherwise
     m4aMPlayStop(&gMPlayInfo_SE1);
     if (cut)
     {
@@ -482,7 +559,20 @@ static void Task_DaemonSong(u8 taskId)
             m4aMPlayStop(&gMPlayInfo_SE1);
             data[tNear] = -1;
         }
+        // T-831: a learned note sung short (afraid, mad) stops sooner -- never later than the ring would stop it
+        else if (PartShare(data) >= sSongNotes[p->note + data[tNote] - 1][2])
+        {
+            s32 start = FrameAt(p, data[tMelCum] - len), stop = SongStyle_StopAt(start, FrameAt(p, data[tMelCum]), &sSongPerf);
+
+            if (stop > start && data[tFrame] == stop && (len <= NOTE_RING || stop < FrameAt(p, data[tMelCum] - len + NOTE_RING)))
+            {
+                m4aMPlayStop(&gMPlayInfo_SE2);
+                m4aMPlayStop(&gMPlayInfo_SE1);   // and its harmony
+            }
+        }
     }
+    if (data[tLimit] == 0)
+        BeatBass(data, p);
     if (data[tLimit] == 0 && data[tBass] < p->bassCount && data[tFrame] >= FrameAt(p, data[tBassCum]))
         StartBass(data);
 
@@ -516,7 +606,23 @@ void DaemonSong_Stop(void)
         EndSong(taskId, TRUE);
 }
 
-bool8 DaemonSong_Start(u16 species, u8 share, u8 mode)
+// T-831: how a daemon sings its song now. A held daemon (`singer`): its species' nature and its mind now. One no one holds
+// (NULL): its nature alone, calm.
+void DaemonSong_PerfOf(struct BoxPokemon *singer, u16 species, struct SongPerf *out)
+{
+    const s8 *nature = gDaemonNatures[species < NUM_SPECIES ? species : SPECIES_NONE];
+    struct MindState state;
+
+    if (singer == NULL)
+    {
+        SongStyle_Of(nature, NULL, out);
+        return;
+    }
+    MindRecord_Read(singer, &state);
+    SongStyle_Of(nature, &state, out);
+}
+
+bool8 DaemonSong_Start(u16 species, u8 share, u8 mode, const struct SongPerf *perf)
 {
     u16 line[MAX_PARTS];
     u8 count = 0, taskId, i;
@@ -525,6 +631,8 @@ bool8 DaemonSong_Start(u16 species, u8 share, u8 mode)
     DaemonSong_Stop();
     if (!DaemonSong_Has(species))
         return FALSE;
+    if (perf != NULL)   // T-831: else as written (DaemonSong_Stop left it so)
+        sSongPerf = *perf;
     line[count++] = species;
     if (!(mode & SONG_OWN_PART))
     {
@@ -560,8 +668,8 @@ bool8 DaemonSong_Start(u16 species, u8 share, u8 mode)
 }
 
 // A held daemon of the species (the party first, then the boxes): its share of its own part and its mode (a shiny).
-// FALSE, with the share and mode untouched, when nobody holds one.
-static bool8 Held(u16 species, u8 *share, u8 *mode)
+// NULL, with the share and mode untouched, when nobody holds one; else the daemon (T-831: it sings as it feels).
+static struct BoxPokemon *Held(u16 species, u8 *share, u8 *mode)
 {
     u32 i, j;
 
@@ -571,7 +679,7 @@ static bool8 Held(u16 species, u8 *share, u8 *mode)
         {
             *share = DaemonSong_MonShare(&gPlayerParty[i]);
             *mode |= DaemonSong_MonMode(&gPlayerParty[i]);
-            return TRUE;
+            return &gPlayerParty[i].box;
         }
     }
     for (i = 0; i < TOTAL_BOXES_COUNT; i++)
@@ -584,11 +692,11 @@ static bool8 Held(u16 species, u8 *share, u8 *mode)
             {
                 *share = BoxMonShare(box);
                 *mode |= BoxMonMode(box);
-                return TRUE;
+                return box;
             }
         }
     }
-    return FALSE;
+    return NULL;
 }
 
 // T-613 (T-610's sound): a summoned daemon sings its whole song -- every verse before its own, then its own as far as
@@ -597,9 +705,10 @@ static bool8 Held(u16 species, u8 *share, u8 *mode)
 bool8 DaemonSong_StartSummoned(u16 species)
 {
     u8 share = 0, mode = SONG_LINE;
+    struct SongPerf perf;
 
-    Held(species, &share, &mode);
-    return DaemonSong_Start(species, share, mode);
+    DaemonSong_PerfOf(Held(species, &share, &mode), species, &perf);
+    return DaemonSong_Start(species, share, mode, &perf);
 }
 
 void DaemonSong_PlayForIndex(u16 species)
@@ -607,6 +716,8 @@ void DaemonSong_PlayForIndex(u16 species)
     u32 i, j;
     u8 share = SONG_SHARE_WHOLE, mode = SONG_LINE;
     bool8 found = FALSE;
+    struct BoxPokemon *singer = NULL;
+    struct SongPerf perf;
 
     if (DaemonSong_IsPlaying())
     {
@@ -619,6 +730,7 @@ void DaemonSong_PlayForIndex(u16 species)
         {
             share = DaemonSong_MonShare(&gPlayerParty[i]);
             mode |= DaemonSong_MonMode(&gPlayerParty[i]);
+            singer = &gPlayerParty[i].box;
             found = TRUE;
         }
     }
@@ -632,13 +744,15 @@ void DaemonSong_PlayForIndex(u16 species)
             {
                 share = BoxMonShare(box);
                 mode |= BoxMonMode(box);
+                singer = box;
                 found = TRUE;
             }
         }
     }
     if (!found)
         mode |= SONG_NO_CHORUS;   // T-613: the chorus stays hidden until a daemon the player holds knows its song whole
-    if (!DaemonSong_Start(species, share, mode))
+    DaemonSong_PerfOf(singer, species, &perf);   // T-831: the first held sings as it feels; else its nature, calm
+    if (!DaemonSong_Start(species, share, mode, &perf))
         PlayCry_NormalNoDucking(species, 0, CRY_VOLUME_RS, CRY_PRIORITY_NORMAL);
 }
 
@@ -659,7 +773,7 @@ u8 DaemonSong_Wish(struct Pokemon *mon)
 
 // The bar it hums: the one holding the first note it has not learned (the last bar, when it has them all) -- or, one
 // time in three, any bar before that, one it already sings. (A bar of under three notes takes the one before it in.)
-bool8 DaemonSong_Hum(u16 species, u8 share, u16 seed, bool8 shiny)
+bool8 DaemonSong_Hum(u16 species, u8 share, u16 seed, bool8 shiny, const struct SongPerf *perf)
 {
     const struct DaemonSongPart *p;
     u8 i, first, end, bar, frontier;
@@ -716,6 +830,8 @@ bool8 DaemonSong_Hum(u16 species, u8 share, u16 seed, bool8 shiny)
         }
     }
 
+    if (perf != NULL)   // T-831: hummed as it feels
+        sSongPerf = *perf;
     taskId = CreateTask(Task_DaemonSong, 80);
     data = gTasks[taskId].data;
     data[tPart0] = species;
@@ -965,6 +1081,9 @@ static void Task_WaitSong(u8 taskId)
 
 void DaemonSong_SingAlmost(void)
 {
-    DaemonSong_Start(gSpecialVar_0x8004, SONG_SHARE_WHOLE, SONG_OWN_PART | SONG_ALMOST);
+    struct SongPerf perf;
+
+    DaemonSong_PerfOf(NULL, gSpecialVar_0x8004, &perf);   // T-831: its nature, calm
+    DaemonSong_Start(gSpecialVar_0x8004, SONG_SHARE_WHOLE, SONG_OWN_PART | SONG_ALMOST, &perf);
     CreateTask(Task_WaitSong, 80);   // a frame later at the soonest, so the script is already waiting
 }

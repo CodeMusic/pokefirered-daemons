@@ -64,6 +64,7 @@ static void Run(const struct MindCaseStep *step, struct Mind *mind, const s8 *sp
 }
 
 int RunSongCases(void);   // T-831: run_song_cases.c
+int RunSongPerf(void);    // T-831: run_song_perf.c
 
 int main(int argc, char **argv)
 {
@@ -193,5 +194,6 @@ int main(int argc, char **argv)
     }
     printf("mind-test: %d ran, %d skipped (slow), %d failed\n", ran, skipped, failed);
     failed += RunSongCases();   // T-831, SONGS OF THE MIND part B (run_song_cases.c)
+    failed += RunSongPerf();    // T-831, part B Task 2: the player's side (run_song_perf.c)
     return failed != 0;
 }

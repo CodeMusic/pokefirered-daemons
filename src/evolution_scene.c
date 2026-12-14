@@ -31,6 +31,7 @@
 #include "daemon_saturation.h"
 #include "daemons_three.h"   // T-548: the lean's purple
 #include "daemon_song.h"     // T-595: it sings its part, then changes
+#include "daemon_song_style.h"   // T-831: as it feels
 
 extern struct Evolution gEvolutionTable[][EVOS_PER_MON];
 
@@ -740,7 +741,10 @@ static void Task_EvolutionScene(u8 taskId)
     case EVOSTATE_INTRO_SING:
         if (IsCryFinished())
         {
-            DaemonSong_Start(gTasks[taskId].tPreEvoSpecies, SONG_SHARE_WHOLE, SONG_OWN_PART | DaemonSong_MonMode(mon));   // T-602
+            struct SongPerf perf;   // T-831: it sings as it feels
+
+            DaemonSong_PerfOf(&mon->box, gTasks[taskId].tPreEvoSpecies, &perf);
+            DaemonSong_Start(gTasks[taskId].tPreEvoSpecies, SONG_SHARE_WHOLE, SONG_OWN_PART | DaemonSong_MonMode(mon), &perf);   // T-602
             gTasks[taskId].tState++;
         }
         break;
@@ -837,7 +841,12 @@ static void Task_EvolutionScene(u8 taskId)
         if (IsCryFinished())
         {
             if (DaemonSong_GrowsOn(gTasks[taskId].tPostEvoSpecies))
-                DaemonSong_Start(gTasks[taskId].tPostEvoSpecies, 0, SONG_OWN_PART | SONG_ALLUSION | DaemonSong_MonMode(mon));
+            {
+                struct SongPerf perf;   // T-831: as it feels, in its new form's nature
+
+                DaemonSong_PerfOf(&mon->box, gTasks[taskId].tPostEvoSpecies, &perf);
+                DaemonSong_Start(gTasks[taskId].tPostEvoSpecies, 0, SONG_OWN_PART | SONG_ALLUSION | DaemonSong_MonMode(mon), &perf);
+            }
             gTasks[taskId].tState++;
         }
         break;
@@ -1208,7 +1217,10 @@ static void Task_TradeEvolutionScene(u8 taskId)
     case T_EVOSTATE_INTRO_SING:   // T-595, as EVOSTATE_INTRO_SING
         if (IsCryFinished())
         {
-            DaemonSong_Start(gTasks[taskId].tPreEvoSpecies, SONG_SHARE_WHOLE, SONG_OWN_PART | DaemonSong_MonMode(mon));   // T-602
+            struct SongPerf perf;   // T-831: it sings as it feels
+
+            DaemonSong_PerfOf(&mon->box, gTasks[taskId].tPreEvoSpecies, &perf);
+            DaemonSong_Start(gTasks[taskId].tPreEvoSpecies, SONG_SHARE_WHOLE, SONG_OWN_PART | DaemonSong_MonMode(mon), &perf);   // T-602
             gTasks[taskId].tState++;
         }
         break;
@@ -1300,7 +1312,12 @@ static void Task_TradeEvolutionScene(u8 taskId)
         if (IsCryFinished())
         {
             if (DaemonSong_GrowsOn(gTasks[taskId].tPostEvoSpecies))
-                DaemonSong_Start(gTasks[taskId].tPostEvoSpecies, 0, SONG_OWN_PART | SONG_ALLUSION | DaemonSong_MonMode(mon));
+            {
+                struct SongPerf perf;   // T-831: as it feels, in its new form's nature
+
+                DaemonSong_PerfOf(&mon->box, gTasks[taskId].tPostEvoSpecies, &perf);
+                DaemonSong_Start(gTasks[taskId].tPostEvoSpecies, 0, SONG_OWN_PART | SONG_ALLUSION | DaemonSong_MonMode(mon), &perf);
+            }
             gTasks[taskId].tState++;
         }
         break;

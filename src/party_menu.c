@@ -1,5 +1,6 @@
 #include "global.h"
 #include "daemon_song.h"   // T-595: SING
+#include "daemon_song_style.h"   // T-831: as it feels
 #include "daemons_witching.h"   // T-480
 #include "daemons_feelings.h"   // T-431
 #include "daemons_spirits.h"    // T-519
@@ -6768,6 +6769,7 @@ static void CursorCB_Sing(u8 taskId)
 {
     struct Pokemon *mon = &gPlayerParty[gPartyMenu.slotId];
     u8 share = DaemonSong_MonShare(mon);
+    struct SongPerf perf;
 
     PlaySE(SE_SELECT);
     PartyMenuRemoveWindow(&sPartyMenuInternal->windowId[0]);
@@ -6783,6 +6785,7 @@ static void CursorCB_Sing(u8 taskId)
     }
     StringExpandPlaceholders(gStringVar4, share == SONG_SHARE_WHOLE ? sText_SingWhole : sText_SingKnown);
     DisplayPartyMenuMessage(gStringVar4, TRUE);
-    DaemonSong_Start(GetMonData(mon, MON_DATA_SPECIES), share, SONG_LINE | DaemonSong_MonMode(mon));   // T-602
+    DaemonSong_PerfOf(&mon->box, GetMonData(mon, MON_DATA_SPECIES), &perf);   // T-831: it sings as it feels
+    DaemonSong_Start(GetMonData(mon, MON_DATA_SPECIES), share, SONG_LINE | DaemonSong_MonMode(mon), &perf);   // T-602
     gTasks[taskId].func = Task_PartySinging;
 }

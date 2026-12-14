@@ -79,3 +79,62 @@ void SongStyle_Of(const s8 *nature, const struct MindState *state, struct SongPe
     if (t > best)
         out->length = 100;
 }
+
+// ------------------------------------------------------------------------------------------------- the player's side
+
+// a SongPerf of zeros is the song at rest (the player's static is never initialised: docs/engine.md trap 2)
+static u8 TempoOf(const struct SongPerf *perf)
+{
+    return (perf == NULL || perf->tempo == 0) ? 100 : perf->tempo;
+}
+
+s32 SongStyle_FrameAt(s32 half, u8 bpm, const struct SongPerf *perf)
+{
+    return half * 1800 * 100 / ((s32)bpm * TempoOf(perf));   // a half beat at bpm is 30 / bpm seconds
+}
+
+u16 SongStyle_Level(u16 volume, const struct SongPerf *perf)
+{
+    u32 v = (perf == NULL || perf->level == 0) ? volume : (u32)volume * perf->level / 100;
+
+    return v > 256 ? 256 : v;
+}
+
+s32 SongStyle_StopAt(s32 start, s32 end, const struct SongPerf *perf)
+{
+    // 95 is the song as written: the harp's own decay. Shorter is a mood's (afraid 55, mad 80).
+    if (perf == NULL || perf->length == 0 || perf->length >= 95)
+        return -1;
+    return start + (end - start) * perf->length / 100;
+}
+
+u8 SongStyle_Voices(const struct SongPerf *perf)
+{
+    return (perf == NULL || perf->voices == 0) ? 2 : perf->voices;
+}
+
+bool8 SongStyle_Harmony(const struct SongPerf *perf, bool8 learned)
+{
+    return learned && SongStyle_Voices(perf) == 3;
+}
+
+// held and drone strike the root once (today); a pulse strikes it each beat; broken goes root, fifth, octave, fifth;
+// a walk steps to a key step below the next root on the root's last beat
+u8 SongStyle_Strike(const struct SongPerf *perf, u8 beat, u8 beats, bool8 hasNext)
+{
+    static const u8 sBroken[4] = { SONG_STRIKE_ROOT, SONG_STRIKE_FIFTH, SONG_STRIKE_OCTAVE, SONG_STRIKE_FIFTH };
+
+    if (perf == NULL || beat == 0 || beat >= beats || SongStyle_Voices(perf) == 1)
+        return SONG_STRIKE_NONE;
+    switch (perf->backing)
+    {
+    case SONG_BACK_PULSE:
+        return SONG_STRIKE_ROOT;
+    case SONG_BACK_BROKEN:
+        return sBroken[beat % 4];
+    case SONG_BACK_WALK:
+        return (beat == beats - 1 && hasNext) ? SONG_STRIKE_APPROACH : SONG_STRIKE_NONE;
+    default:
+        return SONG_STRIKE_NONE;
+    }
+}
