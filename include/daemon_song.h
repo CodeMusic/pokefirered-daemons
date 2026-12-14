@@ -21,7 +21,13 @@
 #define SONG_WISH_FROM  160    // its own part's share from which it wishes to sing (of 255: five-eighths learned)
 
 bool8 DaemonSong_Has(u16 species);
-bool8 DaemonSong_Start(u16 species, u8 share, u8 mode);   // FALSE: no song for it (play its cry instead)
+struct SongPerf;      // T-831: include/daemon_song_style.h
+struct BoxPokemon;
+// FALSE: no song for it (play its cry instead). T-831: `perf` how it is performed (DaemonSong_PerfOf), NULL as written.
+bool8 DaemonSong_Start(u16 species, u8 share, u8 mode, const struct SongPerf *perf);
+// T-831, SONGS OF THE MIND: how `species` is sung by `singer` (a held daemon: its nature and its mind now), or by no one
+// held (NULL: its nature alone, calm).
+void DaemonSong_PerfOf(struct BoxPokemon *singer, u16 species, struct SongPerf *out);
 bool8 DaemonSong_IsPlaying(void);
 void DaemonSong_Stop(void);
 u8 DaemonSong_ShareOf(u16 species, u32 exp);               // its own part, learned from its experience
@@ -35,7 +41,7 @@ void DaemonSong_PlayForIndex(u16 species);
 // T-596: how much it wishes to sing, 0 (not at all: an egg, a final form, under SONG_WISH_FROM) to 255 (perfect).
 u8 DaemonSong_Wish(struct Pokemon *mon);
 // One bar of its own part as it knows it: the bar it is learning, or now and then one it has already, by `seed`.
-bool8 DaemonSong_Hum(u16 species, u8 share, u16 seed, bool8 shiny);   // T-602: shiny, as a shiny hums it
+bool8 DaemonSong_Hum(u16 species, u8 share, u16 seed, bool8 shiny, const struct SongPerf *perf);   // T-602: shiny, as a shiny hums it
 bool8 DaemonSong_IsHumming(void);
 // The note sounding: a number new with every note, its pitch heard this frame and its true pitch (semitones from middle
 // C), and how near it is to learned (0..255, or -1: learned). FALSE when nothing is sung.

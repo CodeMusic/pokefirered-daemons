@@ -232,7 +232,7 @@ tidy:
 MIND_TEST_CC ?= cc
 mind-test:
 	@mkdir -p $(BUILD_DIR)
-	$(MIND_TEST_CC) -std=gnu89 -Wall -Werror -iquote include -iquote test/mind -o $(BUILD_DIR)/mind_test test/mind/run_cases.c src/daemons_mind.c
+	$(MIND_TEST_CC) -std=gnu89 -Wall -Werror -iquote include -iquote test/mind -o $(BUILD_DIR)/mind_test test/mind/run_cases.c test/mind/run_song_cases.c test/mind/run_song_perf.c src/daemons_mind.c src/daemon_song_style.c
 	$(BUILD_DIR)/mind_test
 
 # "friendly" target names for convenience sake

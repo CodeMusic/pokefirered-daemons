@@ -44,6 +44,7 @@
 #include "constants/metatile_behaviors.h"
 #include "daemon_song.h"        // T-596: the wish to sing
 #include "daemon_song_words.h"  // T-610: its words as it sings them
+#include "daemon_song_style.h"  // T-831: as it feels
 #include "play.h"               // T-596: PLAY's own note colours, and not over PLAY
 #include "random.h"
 #include "task.h"
@@ -1964,6 +1965,7 @@ static void Hum(struct Sprite *sprite)
 {
     s8 slot;
     struct Pokemon *mon;
+    struct SongPerf perf;
 
     if (sFollower.singing && DaemonSong_IsPlaying())
     {
@@ -1992,7 +1994,8 @@ static void Hum(struct Sprite *sprite)
         return;
     mon = &gPlayerParty[slot];
     sFollower.heardSerial = 0xFFFF;
-    if (DaemonSong_Hum(GetMonData(mon, MON_DATA_SPECIES), DaemonSong_MonShare(mon), Random(), DaemonSong_MonMode(mon) != 0))
+    DaemonSong_PerfOf(&mon->box, GetMonData(mon, MON_DATA_SPECIES), &perf);   // T-831: it hums as it feels
+    if (DaemonSong_Hum(GetMonData(mon, MON_DATA_SPECIES), DaemonSong_MonShare(mon), Random(), DaemonSong_MonMode(mon) != 0, &perf))
     {
         sFollower.humTicked = TRUE;
 #if DAEMONS_DEBUG
@@ -2079,13 +2082,15 @@ void Follower_SingAsked(void)
 {
     s8 slot = Follower_LeadSlot();
     struct Pokemon *mon;
+    struct SongPerf perf;
 
     if (slot >= 0)
     {
         mon = &gPlayerParty[slot];
         LoadHumPalette();   // without a slot it still sings; only the notes are not drawn
         sFollower.heardSerial = 0xFFFF;
-        if (DaemonSong_Start(GetMonData(mon, MON_DATA_SPECIES), DaemonSong_MonShare(mon), SONG_LINE | DaemonSong_MonMode(mon)))
+        DaemonSong_PerfOf(&mon->box, GetMonData(mon, MON_DATA_SPECIES), &perf);   // T-831: it sings as it feels
+        if (DaemonSong_Start(GetMonData(mon, MON_DATA_SPECIES), DaemonSong_MonShare(mon), SONG_LINE | DaemonSong_MonMode(mon), &perf))
         {
             sFollower.singing = TRUE;
             CreateTask(Task_FollowerSinging, 80);
