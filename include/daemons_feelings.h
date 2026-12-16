@@ -135,6 +135,7 @@ void Feelings_OnHallOfFame(void);
 void Feelings_OnTradeReceived(struct Pokemon *mon);                // an in-game trade's daemon, just arrived
 void Feelings_OnPlayed(void);                                      // the instrument, played to the lead
 void Feelings_OnSuperEffective(u8 battler);                        // T-849: a routine of its own super effective (once a battle)
+void Feelings_OnNewMap(void);                                      // T-849: a place's world-map flag set for the first time
 
 // T-431 P2 and P4: what the SUMMARY's fourth page shows (docs/private/plan-feelings-2026-10-21.md sections 3 and 5).
 #define FEELINGS_GRID           9       // cells a side
@@ -157,7 +158,7 @@ const u8 *Feelings_BehaviourLine(struct BoxPokemon *boxMon, u8 friendship);
 
 #if DAEMONS_DEBUG
 void Feelings_DebugAge(u16 ticks);                                 // every stamp, party and boxes, made older
-void Feelings_DebugPushLead(u8 which);                             // FEEL_GLAD, MAD, SAD, or FEEL_CALM for AFRAID
+void Feelings_DebugPushLead(u8 axis);                              // T-849: MIND_GLAD .. MIND_EXCITEMENT, three points
 void Feelings_DebugUseItem(void);                                  // T-433: gSpecialVar_ItemId used on party slot 1
 // What the SUMMARY's fourth page last drew, for the theatre (tools/theatre_route.py's `summary`): [0] the line's
 // address, [1] its cell (col | row << 8) and the dot's colour << 16. 8 bytes, the DEBUG build only.

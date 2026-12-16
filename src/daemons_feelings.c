@@ -490,6 +490,13 @@ static void PushParty(u8 kind)
 // A REMNANT met (BattleIntroPrintWildMonAttacked). With the RESOLVER, DAEMON TOWER 6F's COREFILE is unveiled -- the
 // one battle that plays "RESOLVER unveiled the REMNANT's identity!" -- and the whole party is afraid, once in a game.
 // Without it, a masked REMNANT on any floor; in DOLDRUM CAVE before it is understood, the dream (T-254).
+// T-849: a town or route first reached (its world-map flag set for the first time): a little excitement, a new thing,
+// for every daemon in the party
+void Feelings_OnNewMap(void)
+{
+    PushParty(MIND_KIND_NEW_MAP);
+}
+
 void Feelings_OnGhostBattleIntro(void)
 {
     if (!(gBattleTypeFlags & BATTLE_TYPE_GHOST))
@@ -733,16 +740,20 @@ void Feelings_DebugUseItem(void)
 }
 
 // PUSH GLAD / MAD / SAD / AFRAID: a large push (+30, or calm -30) on the first daemon that is not an egg.
-void Feelings_DebugPushLead(u8 which)
+// T-849: three points on one of ONE MIND's eight axes (MIND_GLAD .. MIND_EXCITEMENT), for the lead daemon
+void Feelings_DebugPushLead(u8 axis)
 {
     u8 i;
+    s8 tenths[MIND_AXES] = {0};
 
+    if (axis >= MIND_AXES)
+        return;
+    tenths[axis] = 30;
     for (i = 0; i < PARTY_SIZE; i++)
     {
         if (!IsPushable(&gPlayerParty[i].box))
             continue;
-        Feelings_Push(&gPlayerParty[i].box, which == FEEL_GLAD ? 30 : 0, which == FEEL_MAD ? 30 : 0,
-                      which == FEEL_SAD ? 30 : 0, which == FEEL_CALM ? -30 : 0);
+        Mind_PushTenths(&gPlayerParty[i].box, tenths, 0);
         return;
     }
 }
