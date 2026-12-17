@@ -12,20 +12,20 @@ CeladonCity_Text_GymIsGreatFullOfWomen::
 CeladonCity_Text_GameCornerIsBadForCitysImage::
     .string "VERDIGRIS takes pride in its\n"
     .string "efforts to keep the city beautiful.\p"
-    .string "That's why the new GAME CORNER is\n"
+    .string "That's why the new DAEMICOM is\n"
     .string "bad for our city's image.$"
 
 @  T-427, DRAFT.
 CeladonCity_Text_TakingsCameBack::
-    .string "Did you hear? Whatever the GAME\n"
-    .string "CORNER kept has come back to\l"
+    .string "Did you hear? Whatever the\n"
+    .string "DAEMICOM kept has come back to\l"
     .string "VERDIGRIS.\p"
     .string "It's going on the parks!$"
 
 @  T-427, DRAFT.
 CeladonCity_Text_TakingsCameBackAmount::
-    .string "Did you hear? Whatever the GAME\n"
-    .string "CORNER kept has come back to\l"
+    .string "Did you hear? Whatever the\n"
+    .string "DAEMICOM kept has come back to\l"
     .string "VERDIGRIS.\p"
     .string "¥{STR_VAR_1}, to the last coin!\n"
     .string "It's going on the parks!$"
@@ -98,7 +98,7 @@ CeladonCity_Text_PrizeExchangeSign::
 
 @  T-324, DRAFT.
 CeladonCity_Text_GameCornerSign::
-    .string "CORPUS GAME CORNER\n"
+    .string "CORPUS DAEMICOM\n"
     .string "Tuned For Your\l"
     .string "Enjoyment!$"
 

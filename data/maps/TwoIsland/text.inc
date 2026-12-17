@@ -5,7 +5,7 @@ TwoIsland_Text_IslandSign::
 
 @  T-324, DRAFT.
 TwoIsland_Text_JoyfulGameCornerSign::
-    .string "JOYFUL GAME CORNER\n"
+    .string "JOYFUL DAEMICOM\n"
     .string "Two games. Come back\l"
     .string "tomorrow and beat yourself.$"
 

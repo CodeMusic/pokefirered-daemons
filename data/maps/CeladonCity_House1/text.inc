@@ -9,8 +9,8 @@ CeladonCity_House1_Text_ShippedMonsAsSlotPrizes::
     .string "slot prizes!$"
 
 CeladonCity_House1_Text_DontTouchGameCornerPoster::
-    .string "Don't touch the poster at the GAME\n"
-    .string "CORNER!\p"
+    .string "Don't touch the poster at the\n"
+    .string "DAEMICOM!\p"
     .string "There's no secret switch behind it!$"
 
 @ Text for the replaced altars in the rocket chiefs house / celadon mansion

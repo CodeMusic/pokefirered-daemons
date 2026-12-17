@@ -30,7 +30,7 @@ EventScript_HousePlant::
 @  T-427, DRAFT.
 Text_HouseLedgerKept::
 	.string "A ledger lies open on the desk.\p"
-	.string "UP FROM THE GAME CORNER\n"
+	.string "UP FROM THE DAEMICOM\n"
 	.string "AND ITS BRANCHES: ¥{STR_VAR_1}\p"
 	.string "Every coin counted, and every\n"
 	.string "coin welcome!\p"
@@ -40,7 +40,7 @@ Text_HouseLedgerKept::
 @  T-427, DRAFT.
 Text_HouseLedgerOwed::
 	.string "A ledger lies open on the desk.\p"
-	.string "UP FROM THE GAME CORNER\n"
+	.string "UP FROM THE DAEMICOM\n"
 	.string "AND ITS BRANCHES: -¥{STR_VAR_1}\p"
 	.string "OWED BY {PLAYER}: ¥{STR_VAR_1}\n"
 	.string "We look forward to your visit!\p"
@@ -49,7 +49,7 @@ Text_HouseLedgerOwed::
 @  T-427, DRAFT.
 Text_HouseLedgerNone::
 	.string "A ledger lies open on the desk.\p"
-	.string "UP FROM THE GAME CORNER\n"
+	.string "UP FROM THE DAEMICOM\n"
 	.string "AND ITS BRANCHES: ¥0\p"
 	.string "A fresh page! Thank you for\n"
 	.string "playing!\p"
