@@ -22,10 +22,10 @@ CeladonCity_GameCorner_Text_ComePlaySometime::
 
 CeladonCity_GameCorner_Text_SorryDontHaveCoinCase::
     .string "Oh, I'm sorry. You don't have a\n"
-    .string "TOKEN CASE.$"
+    .string "WALLET.$"
 
 CeladonCity_GameCorner_Text_CoinCaseIsFull::
-    .string "Whoops! Your TOKEN CASE is full.$"
+    .string "Whoops! Your WALLET is full.$"
 
 CeladonCity_GameCorner_Text_CantAffordCoins::
     .string "You can't afford the COINS.$"
@@ -141,10 +141,10 @@ CeladonCity_GameCorner_Text_SwitchBehindPosterPushIt::
     .string "Let's push it!$"
 
 CeladonCity_GameCorner_Text_CoinCaseIsRequired::
-    .string "A TOKEN CASE is required…$"
+    .string "A WALLET is required…$"
 
 CeladonCity_GameCorner_Text_DontHaveCoinCase::
-    .string "Oops! Don't have the TOKEN CASE!$"
+    .string "Oops! Don't have the WALLET!$"
 
 CeladonCity_GameCorner_Text_SlotMachineWantToPlay::
     .string "A slot machine!\n"
