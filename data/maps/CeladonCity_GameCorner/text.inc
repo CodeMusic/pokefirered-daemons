@@ -11,7 +11,7 @@ CeladonCity_GameCorner_Text_CanExchangeCoinsNextDoor::
     .string "on the same luck and the same tunes.$"
 
 CeladonCity_GameCorner_Text_WelcomeBuySomeCoins::
-    .string "Welcome to CORPUS GAME CORNER!\p"
+    .string "Welcome to CORPUS DAEMICOM!\p"
     .string "Do you need some game coins?\p"
     .string "It's ¥1000 for 50 coins. Would you\n"
     .string "like some?$"

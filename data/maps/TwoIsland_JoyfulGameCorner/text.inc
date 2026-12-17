@@ -19,7 +19,7 @@ TwoIsland_JoyfulGameCorner_Text_PleaseHelpFindLostelle::
     .string "{E_ISLAND}{E_ISLAND}{E_ISLAND} {E_ARROW_RIGHT}!$"
 
 TwoIsland_JoyfulGameCorner_Text_IsThisOnlyThreeIsland::
-    .string "Hah? What is this GAME CORNER?\n"
+    .string "Hah? What is this DAEMICOM?\n"
     .string "How much sadder can this get?\p"
     .string "Those clowns…\p"
     .string "They said they'd be waiting on the\n"

@@ -4166,7 +4166,7 @@
       "price": 0,
       "holdEffect": "HOLD_EFFECT_NONE",
       "holdEffectParam": 0,
-      "description_english": "A token spends only where it was\\nissued. Holds the GAME CORNER's\\nCOINS, up to 9,999.",
+      "description_english": "A token spends only where it was\\nissued. Holds the DAEMICOM's\\nCOINS, up to 9,999.",
       "importance": 1,
       "registrability": 0,
       "pocket": "POCKET_KEY_ITEMS",
