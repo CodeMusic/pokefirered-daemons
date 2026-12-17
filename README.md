@@ -175,7 +175,7 @@ in-game word is still a **DRAFT** until it is approved.
   hour, the season.
 - **The NOTEBOOK**: the pages the player finds and writes, in sections, each
   saying where it was found — among them a DREAM LOG, opened with "I had a
-  dream." at the dawn after a milestone. **ITS DREAMS** (T-462, DRAFT) files
+  dream." at the dawn after a milestone. **ITS DREAMS** (T-462) files
   the dreams a daemon had while carried on the companion, written into the
   save at SYNC.
 - **Two books to find**, THE GUIDE and THE SUBTLE LAYER. Once the second is
