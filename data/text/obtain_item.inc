@@ -20,10 +20,10 @@ Text_FoundXCoins::
 
 Text_PutCoinsAwayInCoinCase::
 	.string "{PLAYER} put the COINS away in the\n"
-	.string "TOKEN CASE.$"
+	.string "WALLET.$"
 
 Text_CoinCaseIsFull::
-	.string "Too bad! The TOKEN CASE is full…$"
+	.string "Too bad! The WALLET is full…$"
 
 Text_NothingToPutThemIn::
 	.string "Too bad!\n"
