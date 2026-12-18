@@ -81,7 +81,7 @@ struct DaemonSummon
 
 #include "data/daemon_summons.h"
 #include "data/daemon_song_shiny.h"   // T-602: the notes a shiny sings that its kind does not
-#include "data/text/daemon_quotations.h"   // T-599's QUOTATIONS (a stub of NULLs until it lands)
+#include "data/text/daemon_quotations.h"   // T-599's QUOTATIONS
 
 #define FLICKER      4      // a static note's pitch moves every this many frames
 #define PART_GAP     36     // frames between one part and the next (gensongs: 0.6 s)

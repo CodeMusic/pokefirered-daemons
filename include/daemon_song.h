@@ -72,7 +72,7 @@ struct DaemonSongSinging
     u8 tonic, minor;
 };
 bool8 DaemonSong_Singing(struct DaemonSongSinging *now);
-const u8 *DaemonSong_Quotation(u16 species);        // T-599's QUOTATION, or NULL (every one, until it lands)
+const u8 *DaemonSong_Quotation(u16 species);        // T-599's QUOTATION, or NULL
 const u8 *DaemonSong_IndexQuotation(u16 species);   // ...only once it has come to its song: the INDEX's
 #if DAEMONS_DEBUG
 u32 DaemonSong_ExpAtShare(u16 species, u8 share);   // DEBUG -> FOLLOWER: the experience its part is this far at
