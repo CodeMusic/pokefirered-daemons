@@ -2269,6 +2269,18 @@ static void SummonSpawn(void)
 #define tHop    data[2]
 #define tCried  data[3]
 
+// T-599: the message box holds two lines, so a quotation's second line break waits for A and scrolls.
+static void ScrollThirdLine(u8 *text)
+{
+    u32 breaks = 0;
+
+    for (; *text != EOS; text++)
+    {
+        if (*text == CHAR_NEWLINE && ++breaks > 1)
+            *text = CHAR_PROMPT_SCROLL;
+    }
+}
+
 static void Task_SummonArrive(u8 taskId)
 {
     s16 *data = gTasks[taskId].data;
@@ -2345,6 +2357,7 @@ static void Task_SummonArrive(u8 taskId)
         {
             StringCopy(gStringVar1, gSpeciesNames[sSummon.species]);
             StringExpandPlaceholders(gStringVar4, quotation);
+            ScrollThirdLine(gStringVar4);
         }
         DestroyTask(taskId);
         ScriptContext_Enable();
