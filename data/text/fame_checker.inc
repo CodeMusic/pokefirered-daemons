@@ -17,12 +17,12 @@ gFameCheckerFlavorText_ProfOak2::
 	.string "Everyone says so. Very few of them\n"
 	.string "have read her.$"
 
+@  T-749, DRAFT.
 gFameCheckerFlavorText_ProfOak3::
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}She lives with her grandchildren,\n"
-	.string "VERA and {RIVAL}.\p"
-	.string "She had a son. Nobody brings him\n"
-	.string "up.$"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}She does not talk about her\n"
+	.string "family.\p"
+	.string "Nobody asks her twice.$"
 
 gFameCheckerFlavorText_ProfOak4::
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p"
@@ -59,11 +59,11 @@ gFameCheckerFlavorText_Daisy2::
 	.string "just watching. It took an hour.\p"
 	.string "I think her name was VERA.$"
 
+@  T-749, DRAFT.
 gFameCheckerFlavorText_Daisy3::
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}Family and friends?\p"
-	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}CRYSTAL CLEAR reportedly lives\n"
-	.string "with her grandchildren, VERA and\l"
-	.string "{RIVAL}.$"
+	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}VERA reportedly lives at the\n"
+	.string "lab, where the instruments are.$"
 
 gFameCheckerFlavorText_Daisy4::
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}What is this person like?\p"
@@ -1465,13 +1465,13 @@ PokemonJournal_Text_SpecialFeatureLance::
 	.string "The LEAGUE's accountants have\n"
 	.string "asked him to reconsider.$"
 
+@  T-749, DRAFT.
 PokemonJournal_Text_SpecialFeatureProfOak::
 	.string "DAEMON JOURNAL\p"
 	.string "Special Feature: CRYSTAL CLEAR,\n"
 	.string "the DAEMON Researcher!\p"
-	.string "CRYSTAL CLEAR reportedly lives\n"
-	.string "with her grandchildren VERA and\l"
-	.string "{RIVAL}.$"
+	.string "CRYSTAL CLEAR declined to discuss\n"
+	.string "anything but the INDEX.$"
 
 PokemonJournal_Text_SpecialFeatureDaisyOak::
 	.string "This is a DAEMON JOURNAL from\n"
