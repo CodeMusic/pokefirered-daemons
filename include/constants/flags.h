@@ -2065,6 +2065,9 @@
 //  T-712: CONTENT and CONTEXT have met over a link, and this cartridge has shown their colour (daemons_join.c). Once.
 #define FLAG_EDITIONS_MET                    (DAEMONS_FLAGS_START + 0x335)
 
+//  T-711: S.T.A.R.R. has spoken its waking lines in DOLDRUM CAVE. Once.
+#define FLAG_STARR_WOKE                      (DAEMONS_FLAGS_START + 0x336)
+
 //  T-749: AL has said the floor's line in the FOUNDRY lobby, or his chance has passed (the 7F battle is over).
 #define FLAG_HIDE_FOUNDRY_LOBBY_AL           (DAEMONS_FLAGS_START + 0x337)
 

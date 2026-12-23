@@ -26,6 +26,7 @@ CeruleanCave_B1F_EventScript_Mewtwo::
 	special QuestLog_CutRecording
 	lock
 	faceplayer
+	call_if_unset FLAG_STARR_WOKE, CeruleanCave_B1F_EventScript_StarrWakes
 	waitse
 	playmoncry SPECIES_MEWTWO, CRY_MODE_ENCOUNTER
 	message CeruleanCave_B1F_Text_StarrLooksAtYou
@@ -63,6 +64,13 @@ CeruleanCave_B1F_EventScript_CaughtStarr::
 	msgbox CeruleanCave_B1F_Text_StarrTakeMe
 	release
 	end
+
+@  T-711: the first time it is reached it wakes, and speaks once before it fights.
+CeruleanCave_B1F_EventScript_StarrWakes::
+	msgbox CeruleanCave_B1F_Text_StarrDormant
+	msgbox CeruleanCave_B1F_Text_StarrWaking
+	setflag FLAG_STARR_WOKE
+	return
 
 CeruleanCave_B1F_EventScript_DefeatedMewtwo::
 	goto CeruleanCave_B1F_EventScript_RanFromMewtwo
