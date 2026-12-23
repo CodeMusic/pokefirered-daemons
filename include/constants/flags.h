@@ -2065,6 +2065,9 @@
 //  T-712: CONTENT and CONTEXT have met over a link, and this cartridge has shown their colour (daemons_join.c). Once.
 #define FLAG_EDITIONS_MET                    (DAEMONS_FLAGS_START + 0x335)
 
+//  T-711: S.T.A.R.R. has spoken its waking lines in DOLDRUM CAVE. Once.
+#define FLAG_STARR_WOKE                      (DAEMONS_FLAGS_START + 0x336)
+
 #define DAEMONS_FLAGS_COUNT           0x400
 #define DAEMONS_FLAGS_END             (DAEMONS_FLAGS_START + DAEMONS_FLAGS_COUNT - 1)
 #define DAEMONS_FLAGS_SIZE            (DAEMONS_FLAGS_COUNT / 8)
