@@ -17,3 +17,11 @@ SilphCo_1F_Text_Engraving::
     .string "Cast into the floor, worn smooth.\p"
     .string "WHEN A MEASURE BECOMES A TARGET,\n"
     .string "IT CEASES TO BE A GOOD MEASURE$"
+
+@  T-749, DRAFT.
+SilphCo_1F_Text_AlFloor::
+    .string "{RIVAL}: Oh. {PLAYER}.\p"
+    .string "WHEN A MEASURE BECOMES A TARGET,\n"
+    .string "IT CEASES TO BE A GOOD MEASURE.\p"
+    .string "Something my father used to say.\p"
+    .string "Anyway. I'm going up.$"
