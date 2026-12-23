@@ -2068,6 +2068,9 @@
 //  T-711: S.T.A.R.R. has spoken its waking lines in DOLDRUM CAVE. Once.
 #define FLAG_STARR_WOKE                      (DAEMONS_FLAGS_START + 0x336)
 
+//  T-749: AL has said the floor's line in the FOUNDRY lobby, or his chance has passed (the 7F battle is over).
+#define FLAG_HIDE_FOUNDRY_LOBBY_AL           (DAEMONS_FLAGS_START + 0x337)
+
 #define DAEMONS_FLAGS_COUNT           0x400
 #define DAEMONS_FLAGS_END             (DAEMONS_FLAGS_START + DAEMONS_FLAGS_COUNT - 1)
 #define DAEMONS_FLAGS_SIZE            (DAEMONS_FLAGS_COUNT / 8)
