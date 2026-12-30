@@ -1594,11 +1594,11 @@ u8 TypeCalc(u16 move, u8 attacker, u8 defender)
     return flags;
 }
 
-u8 AI_TypeCalc(u16 move, u16 targetSpecies, u8 targetAbility)
+u8 AI_TypeCalc(u16 move, u16 targetSpecies, u8 targetType2, u8 targetAbility)   // T-676: targetType2, its leaned one
 {
     s32 i = 0;
     u8 flags = 0;
-    u8 type1 = gSpeciesInfo[targetSpecies].types[0], type2 = gSpeciesInfo[targetSpecies].types[1];
+    u8 type1 = gSpeciesInfo[targetSpecies].types[0], type2 = targetType2;
     u8 moveType;
 
     if (move == MOVE_STRUGGLE)

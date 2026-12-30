@@ -3,6 +3,7 @@
 #include "event_data.h"
 #include "event_object_movement.h"
 #include "pokemon.h"
+#include "daemons_align.h"   // T-676
 #include "string_util.h"
 #include "battle_main.h"
 #include "item.h"
@@ -100,7 +101,7 @@ void DaemonsCast_ErmineAsks(void)
 
         if (species == SPECIES_NONE || species == SPECIES_EGG)
             continue;
-        if (gSpeciesInfo[species].types[0] == type || gSpeciesInfo[species].types[1] == type)
+        if (gSpeciesInfo[species].types[0] == type || Align_Type2(&gPlayerParty[i].box, species) == type)   // T-676
         {
             gSpecialVar_Result = 1;
             return;

@@ -11,6 +11,9 @@
 // MON_DATA_DAEMONS_ALIGN, eleven bits of its encrypted record that FRLG never awards or draws (the WINNING to WORLD
 // ribbons): bits 0-5 the count, bits 6-10 the second type it has become, plus one (0: the one it was born with, so an
 // old save's daemon and every trainer's are as they were). The body is the first type and never changes (9.4).
+//
+// Battle, the AI's type check, the SUMMARY and the field's reads (the season's party check, a follower's TOUCH) all
+// read the leaned type. Only link play (union_room.c, trade.c) still reads the species' own.
 
 #define ALIGN_BATTLES       50
 #define ALIGN_COUNT_MASK    0x3F
