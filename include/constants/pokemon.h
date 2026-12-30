@@ -93,6 +93,7 @@
 #define MON_DATA_SPDEF2                   88
 #define MON_DATA_DAEMONS_GIFT             89   // T-406: substruct0's spare u16, bit 0 -- given by a script (givemon), not bound
 #define MON_DATA_DAEMONS_MIND             90   // T-849: substruct0's spare u16, bits 1-15 -- ONE MIND's extra word, its first 15 bits
+#define MON_DATA_DAEMONS_ALIGN            91   // T-676: the eleven ribbon bits FRLG never awards, WINNING to WORLD (include/daemons_align.h)
 
 // Pokemon types
 #define TYPE_NONE           255

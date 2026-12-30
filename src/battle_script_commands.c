@@ -1,4 +1,5 @@
 #include "global.h"
+#include "daemons_align.h"
 #include "daemons_witching.h"   // T-480
 #include "daemons_feelings.h"   // T-433
 #include "daemons_three.h"      // T-454
@@ -4695,7 +4696,7 @@ static void Cmd_switchindataupdate(void)
         monData[i] = gBattleBufferB[gActiveBattler][4 + i];
 
     gBattleMons[gActiveBattler].type1 = gSpeciesInfo[gBattleMons[gActiveBattler].species].types[0];
-    gBattleMons[gActiveBattler].type2 = gSpeciesInfo[gBattleMons[gActiveBattler].species].types[1];
+    gBattleMons[gActiveBattler].type2 = Align_BattlerType2(gActiveBattler);   // T-676
     gBattleMons[gActiveBattler].ability = GetAbilityBySpecies(gBattleMons[gActiveBattler].species, gBattleMons[gActiveBattler].abilityNum);
 
     // check knocked off item

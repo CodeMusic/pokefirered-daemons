@@ -1,6 +1,7 @@
 #define IS_POKEMON_C
 
 #include "global.h"
+#include "daemons_align.h"
 #include "gflib.h"
 #include "daemons_seasons.h"   // T-532: the MUSAI branch's seasonal colours
 #include "random.h"
@@ -3501,6 +3502,19 @@ u32 GetBoxMonData3(struct BoxPokemon *boxMon, s32 field, u8 *data)
     case MON_DATA_DAEMONS_MIND:   // T-849: ONE MIND's extra word, bits 0-14 (include/daemons_mind.h); bit 0 stays the GIFT's
         retVal = substruct0->filler >> 1;
         break;
+    case MON_DATA_DAEMONS_ALIGN:  // T-676: include/daemons_align.h
+        retVal = substruct3->winningRibbon
+               | (substruct3->victoryRibbon << 1)
+               | (substruct3->artistRibbon << 2)
+               | (substruct3->effortRibbon << 3)
+               | (substruct3->marineRibbon << 4)
+               | (substruct3->landRibbon << 5)
+               | (substruct3->skyRibbon << 6)
+               | (substruct3->countryRibbon << 7)
+               | (substruct3->nationalRibbon << 8)
+               | (substruct3->earthRibbon << 9)
+               | (substruct3->worldRibbon << 10);
+        break;
     case MON_DATA_SPECIES_OR_EGG:
         retVal = substruct0->species;
         if (substruct0->species && (substruct3->isEgg || boxMon->isBadEgg))
@@ -3925,6 +3939,23 @@ void SetBoxMonData(struct BoxPokemon *boxMon, s32 field, const void *dataArg)
     case MON_DATA_DAEMONS_MIND:   // T-849: data is a u16, little-endian; the GIFT's bit 0 is kept
         substruct0->filler = (substruct0->filler & 1) | (((data[0] | (data[1] << 8)) & 0x7FFF) << 1);
         break;
+    case MON_DATA_DAEMONS_ALIGN:  // T-676: data is a u16, little-endian
+    {
+        u16 align = data[0] | (data[1] << 8);
+
+        substruct3->winningRibbon = align & 1;
+        substruct3->victoryRibbon = (align >> 1) & 1;
+        substruct3->artistRibbon = (align >> 2) & 1;
+        substruct3->effortRibbon = (align >> 3) & 1;
+        substruct3->marineRibbon = (align >> 4) & 1;
+        substruct3->landRibbon = (align >> 5) & 1;
+        substruct3->skyRibbon = (align >> 6) & 1;
+        substruct3->countryRibbon = (align >> 7) & 1;
+        substruct3->nationalRibbon = (align >> 8) & 1;
+        substruct3->earthRibbon = (align >> 9) & 1;
+        substruct3->worldRibbon = (align >> 10) & 1;
+        break;
+    }
     case MON_DATA_IVS:
     {
 #ifdef BUGFIX
@@ -4225,7 +4256,7 @@ static void CopyPlayerPartyMonToBattleData(u8 battlerId, u8 partyIndex)
     gBattleMons[battlerId].abilityNum = GetMonData(&gPlayerParty[partyIndex], MON_DATA_ABILITY_NUM, NULL);
     gBattleMons[battlerId].otId = GetMonData(&gPlayerParty[partyIndex], MON_DATA_OT_ID, NULL);
     gBattleMons[battlerId].type1 = gSpeciesInfo[gBattleMons[battlerId].species].types[0];
-    gBattleMons[battlerId].type2 = gSpeciesInfo[gBattleMons[battlerId].species].types[1];
+    gBattleMons[battlerId].type2 = Align_Type2(&gPlayerParty[partyIndex].box, gBattleMons[battlerId].species);   // T-676
     gBattleMons[battlerId].ability = GetAbilityBySpecies(gBattleMons[battlerId].species, gBattleMons[battlerId].abilityNum);
     GetMonData(&gPlayerParty[partyIndex], MON_DATA_NICKNAME, nickname);
     StringCopy_Nickname(gBattleMons[battlerId].nickname, nickname);
