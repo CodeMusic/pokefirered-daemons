@@ -14,6 +14,7 @@
 #include "constants/pokemon.h"   // T-575
 #include "constants/region_map_sections.h"   // T-575
 #include "pokemon.h"   // T-575
+#include "daemons_align.h"   // T-676
 #include "daemons_follower.h"   // T-575
 #include "event_object_movement.h"
 #include "constants/event_objects.h"
@@ -317,7 +318,7 @@ static bool8 FollowedBy(u8 type)
     if (slot < 0 || FlagGet(FLAG_FOLLOWER_OFF))
         return FALSE;
     species = GetMonData(&gPlayerParty[slot], MON_DATA_SPECIES);
-    return gSpeciesInfo[species].types[0] == type || gSpeciesInfo[species].types[1] == type;
+    return gSpeciesInfo[species].types[0] == type || Align_Type2(&gPlayerParty[slot].box, species) == type;   // T-676
 }
 
 // (2) Rain on stone: with a LATENT daemon following, once a night, the first step into an old place -- DAEMON TOWER's

@@ -1,4 +1,5 @@
 #include "global.h"
+#include "daemons_align.h"
 #include "daemons_witching.h"   // T-480
 #include "daemons_feelings.h"   // T-431
 #include "gflib.h"
@@ -2789,7 +2790,7 @@ void FaintClearSetData(void)
     }
     gBattleResources->flags->flags[gActiveBattler] = 0;
     gBattleMons[gActiveBattler].type1 = gSpeciesInfo[gBattleMons[gActiveBattler].species].types[0];
-    gBattleMons[gActiveBattler].type2 = gSpeciesInfo[gBattleMons[gActiveBattler].species].types[1];
+    gBattleMons[gActiveBattler].type2 = Align_BattlerType2(gActiveBattler);   // T-676
 }
 
 static void BattleIntroGetMonsData(void)
@@ -2854,7 +2855,7 @@ static void BattleIntroDrawTrainersOrMonsSprites(void)
                 ptr[i] = gBattleBufferB[gActiveBattler][4 + i];
 
             gBattleMons[gActiveBattler].type1 = gSpeciesInfo[gBattleMons[gActiveBattler].species].types[0];
-            gBattleMons[gActiveBattler].type2 = gSpeciesInfo[gBattleMons[gActiveBattler].species].types[1];
+            gBattleMons[gActiveBattler].type2 = Align_BattlerType2(gActiveBattler);   // T-676
             gBattleMons[gActiveBattler].ability = GetAbilityBySpecies(gBattleMons[gActiveBattler].species, gBattleMons[gActiveBattler].abilityNum);
             hpOnSwitchout = &gBattleStruct->hpOnSwitchout[GetBattlerSide(gActiveBattler)];
             *hpOnSwitchout = gBattleMons[gActiveBattler].hp;
@@ -4177,6 +4178,7 @@ static void HandleEndTurn_FinishBattle(void)
         }
         TrySetQuestLogBattleEvent();
         Feelings_OnBattleEnd();   // T-431: won, each who took part; lost, the whole party
+        Align_OnBattleEnd();      // T-676: each who took part leans toward its streaks
         if (gBattleTypeFlags & BATTLE_TYPE_TRAINER)
             ClearRematchStateByTrainerId();
         BeginFastPaletteFade(DaemonsRemnantDream() ? 2 : 3);   // T-254: the dream ends in white

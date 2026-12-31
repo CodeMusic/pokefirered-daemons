@@ -1,4 +1,5 @@
 #include "global.h"
+#include "daemons_align.h"
 #include "daemons_witching.h"   // T-480
 #include "daemons_away.h"
 #include "daemons_feelings.h"
@@ -2187,7 +2188,7 @@ static void BufferMonInfo(void)
     }
 
     sMonSummaryScreen->monTypes[0] = gSpeciesInfo[dexNum].types[0];
-    sMonSummaryScreen->monTypes[1] = gSpeciesInfo[dexNum].types[1];
+    sMonSummaryScreen->monTypes[1] = Align_Type2(&sMonSummaryScreen->currentMon.box, dexNum);   // T-676
 
     GetMonData(&sMonSummaryScreen->currentMon, MON_DATA_NICKNAME, tempStr);
     StringCopyN_Multibyte(sMonSummaryScreen->summary.nicknameStrBuf, tempStr, POKEMON_NAME_LENGTH);

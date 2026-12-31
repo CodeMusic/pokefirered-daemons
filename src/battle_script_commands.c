@@ -1,4 +1,5 @@
 #include "global.h"
+#include "daemons_align.h"
 #include "daemons_witching.h"   // T-480
 #include "daemons_feelings.h"   // T-433
 #include "daemons_three.h"      // T-454
@@ -1593,11 +1594,11 @@ u8 TypeCalc(u16 move, u8 attacker, u8 defender)
     return flags;
 }
 
-u8 AI_TypeCalc(u16 move, u16 targetSpecies, u8 targetAbility)
+u8 AI_TypeCalc(u16 move, u16 targetSpecies, u8 targetType2, u8 targetAbility)   // T-676: targetType2, its leaned one
 {
     s32 i = 0;
     u8 flags = 0;
-    u8 type1 = gSpeciesInfo[targetSpecies].types[0], type2 = gSpeciesInfo[targetSpecies].types[1];
+    u8 type1 = gSpeciesInfo[targetSpecies].types[0], type2 = targetType2;
     u8 moveType;
 
     if (move == MOVE_STRUGGLE)
@@ -4695,7 +4696,7 @@ static void Cmd_switchindataupdate(void)
         monData[i] = gBattleBufferB[gActiveBattler][4 + i];
 
     gBattleMons[gActiveBattler].type1 = gSpeciesInfo[gBattleMons[gActiveBattler].species].types[0];
-    gBattleMons[gActiveBattler].type2 = gSpeciesInfo[gBattleMons[gActiveBattler].species].types[1];
+    gBattleMons[gActiveBattler].type2 = Align_BattlerType2(gActiveBattler);   // T-676
     gBattleMons[gActiveBattler].ability = GetAbilityBySpecies(gBattleMons[gActiveBattler].species, gBattleMons[gActiveBattler].abilityNum);
 
     // check knocked off item
