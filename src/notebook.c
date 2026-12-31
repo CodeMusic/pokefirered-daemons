@@ -18,6 +18,7 @@
 #include "book_reader.h"
 #include "play.h"   // T-417: the SONGBOOK
 #include "notebook.h"
+#include "constants/notebook.h"
 #include "constants/songs.h"
 #include "data/notebook_documents.h"   // T-224: the documents tools/gbadocs.py has placed
 #include "overworld.h"   // T-403: a page's map, for the TOWN MAP
@@ -65,8 +66,8 @@ enum
     NB_SECTION_COUNT
 };
 
-#define NB_CLOSE      0x7F
-#define NB_SHOW_MAP   0x7E   // T-403: R on a page -- the script opens the TOWN MAP where it was found
+#define NB_CLOSE      NOTEBOOK_CLOSE      // T-822: constants/notebook.h, shared with the script
+#define NB_SHOW_MAP   NOTEBOOK_SHOW_MAP   // T-403: R on a page -- the script opens the TOWN MAP where it was found
 #define NB_MAX_SHOWN  6
 
 //  An entry is held when FLAG is set and, if it has one, FLAG2 as well. KIND says where its words come from:
@@ -618,6 +619,8 @@ static const struct NotebookEntry sEntries[] =
     { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_Cuckoo, sText_Penumbra_Cuckoo },
     { NB_PENUMBRA,     NB_KIND_TEXT,  0, FLAG_NOTEBOOK_PENUMBRA,       0, sTitle_Penumbra_OneMore, sText_Penumbra_OneMore },
 };
+// T-822: a page's index must never read as BACK or the TOWN MAP
+STATIC_ASSERT(ARRAY_COUNT(sEntries) < NOTEBOOK_SHOW_MAP && NB_SECTION_COUNT < NOTEBOOK_SHOW_MAP, NotebookIndicesUnderTheirSignals)
 
 #if DAEMONS_DEBUG
 //  T-394: GAME EVENTS' NOTEBOOK, EVERY PAGE -- every document's flags set, so the NOTEBOOK opens full. Not the paper's
@@ -1226,7 +1229,7 @@ void Notebook_HasEntries(void)
     sSectionScroll = sSectionRow = 0;
 }
 
-//  The sections that hold something, in their fixed order, then CLOSE. VAR_RESULT: the section, or 0x7F.
+//  The sections that hold something, in their fixed order, then CLOSE. VAR_RESULT: the section, or NOTEBOOK_CLOSE.
 void Notebook_ChooseSection(void)
 {
     u8 s, n = 0;
@@ -1251,7 +1254,7 @@ void Notebook_ChooseSection(void)
 }
 
 //  VAR_0x8005 is the section. The entries held in it, in AUTHORED order, then BACK.
-//  VAR_RESULT: the entry's index in sEntries, or 0x7F.
+//  VAR_RESULT: the entry's index in sEntries, or NOTEBOOK_CLOSE.
 //  T-412: in the DREAM LOG, once the attendant has told one of her dreams, the list is headed in two -- YOUR DREAMS,
 //  then HER DREAMS -- headings the cursor passes over. A player she never dreamt for sees it unheaded.
 //  T-462: and ITS DREAMS, a third part, headed the same way -- once there is one, or one of hers, the list is headed.
