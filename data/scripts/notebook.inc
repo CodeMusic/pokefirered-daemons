@@ -11,15 +11,15 @@ EventScript_NotebookSections::
 	waitmessage
 	special Notebook_ChooseSection
 	waitstate
-	goto_if_eq VAR_RESULT, 0x7F, EventScript_NotebookClose
+	goto_if_eq VAR_RESULT, NOTEBOOK_CLOSE, EventScript_NotebookClose
 	copyvar VAR_0x8005, VAR_RESULT
 EventScript_NotebookEntries::
 	message Text_NotebookWhichPage
 	waitmessage
 	special Notebook_ChooseEntry
 	waitstate
-	goto_if_eq VAR_RESULT, 0x7F, EventScript_NotebookSections
-	goto_if_eq VAR_RESULT, 0x7E, EventScript_NotebookShowMap   @ T-403: R -- where the page was found
+	goto_if_eq VAR_RESULT, NOTEBOOK_CLOSE, EventScript_NotebookSections
+	goto_if_eq VAR_RESULT, NOTEBOOK_SHOW_MAP, EventScript_NotebookShowMap   @ T-403: R -- where the page was found
 	copyvar VAR_0x8006, VAR_RESULT
 	closemessage
 	fadescreen FADE_TO_BLACK

@@ -2,6 +2,7 @@
 #include "constants/flags.h"
 #include "constants/play.h"
 #include "constants/holidays.h"   @ T-416
+#include "constants/notebook.h"   @ T-822
 #include "constants/event_objects.h"
 #include "constants/event_object_movement.h"
 #include "constants/decorations.h"
