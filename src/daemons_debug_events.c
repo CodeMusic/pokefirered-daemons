@@ -62,6 +62,7 @@ enum
     EV_INTERRUPT, EV_GOTO_POINTS, EV_GUIDE, EV_SUBTLE, EV_HERMETIC, EV_EUDAIMON, EV_SPELLS, EV_MENDED, EV_HORIZON, EV_GLOBAL_INDEX, EV_STREAM, EV_COMPANION, EV_INSTRUMENT,
     EV_GROVES_LIT, EV_LIGHT_NIGHTS, EV_OTHER_EDITION,                       // T-528
     EV_ORIGIN,                                                              // T-533
+    EV_PROFILE,                                                             // T-816
     EV_SHADOW,                                                              // T-606
     EV_COMPASS, EV_COMPASS_READ,                                            // T-586
     EV_MARKS_ALL, EV_MARK1, EV_MARK8 = EV_MARK1 + 7,
@@ -134,6 +135,7 @@ static const u8 sName_Instrument[]   = _("THE FLUTE");
 #endif
 static const u8 sName_Ticket[]       = _("S.S. ANNE TICKET");
 static const u8 sName_FirKey[]       = _("THE FIR IN ITS KEY");     // T-395
+static const u8 sName_Profile[]      = _("THE PROFILE >");          // T-816
 static const u8 sName_Compass[]      = _("DAVID'S COMPASS");        // T-586
 static const u8 sName_CompassRead[]  = _("THE COMPASS, READ");      // T-586: its rose set, the needle settled
 static const u8 sName_Groves[]       = _("EVERY GROVE FOUND");      // T-395: THE NEXUS's doors
@@ -271,6 +273,7 @@ static const struct DbgRow sRows_Events[] = {
     { sName_EveryDaemon, R_GIVE,   EV_EVERY_DAEMON },
     { sName_ArtC,        R_SCREEN, 0 },               // T-452: the 28 arm C redrew, old then new
     { sName_Stock,       R_GIVE,   EV_STOCK },
+    { sName_Profile,     R_GIVE,   EV_PROFILE },      // T-816: CORPUS's tenth floor, with a file on slot 1 or as it is
     { sName_Opening,     R_GIVE,   EV_OPENING },
     { sName_Origin,      R_TOGGLE, EV_ORIGIN },       // T-533: its sections follow the UNDERSTANDINGS (and the 8th MARK)
     { sName_Shoes,       R_TOGGLE, EV_SHOES },
@@ -1171,6 +1174,11 @@ void DaemonsDebug_EventsAsk(void)
      && GetEvolutionTargetSpecies(&gPlayerParty[0], EVO_MODE_ITEM_USE, gSpecialVar_ItemId) != SPECIES_NONE)
     {
         gSpecialVar_0x8004 = 3;   // T-608: an evolution item -- GAME EVENTS closes, and the scene ends on the field
+        return;
+    }
+    if (sPages[sPage].rows[gSpecialVar_Result].arg == EV_PROFILE && sPages[sPage].rows[gSpecialVar_Result].kind == R_GIVE)
+    {
+        gSpecialVar_0x8004 = 4;   // T-816: it warps, so GAME EVENTS closes
         return;
     }
     if (sPages[sPage].rows[gSpecialVar_Result].kind != R_ASK)

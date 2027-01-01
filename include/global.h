@@ -4,6 +4,7 @@
 #include "config.h"
 #include "gba/gba.h"
 #include <string.h>
+#include "daemons_profile.h"   // T-816: ROUTINE_RECORD_SIZE
 #include "constants/global.h"
 #include "constants/flags.h"
 #include "constants/vars.h"
@@ -354,7 +355,10 @@ struct SaveBlock2
     /*0xAF0*/ struct BerryCrush berryCrush;
     /*0xB00*/ struct PokemonJumpRecords pokeJump;
     /*0xB10*/ struct BerryPickingResults berryPick;
-    /*0xB20*/ u8 filler_B20[0x400 - DAEMONS_FLAGS_SIZE - 8];
+    /*0xB20*/ u8 filler_B20[0x400 - DAEMONS_FLAGS_SIZE - 8 - ROUTINE_RECORD_SIZE];
+    //  T-816: how often the player has used a routine of each type -- THE PROFILE's file, and never shown. Out of the
+    //  filler like what follows it, so nothing moves; an old save's is all zero (include/daemons_profile.h).
+    /*0xE84*/ u8 routineRecord[ROUTINE_RECORD_SIZE];
     //  T-427 (the user, 2026-10-19): the take as it stood when CORPUS fell -- what VERDIGRIS names afterwards, frozen
     //  there while houseTake goes on counting. Recorded once (FLAG_HOUSE_TAKE_FROZEN). Plain, like the take below it.
     /*0xE98*/ s32 houseTakeAtFall;

@@ -32,3 +32,9 @@ SilphCo_10F_EventScript_Grunt::
 	trainerbattle_single TRAINER_TEAM_ROCKET_GRUNT_39, SilphCo_10F_Text_GruntIntro, SilphCo_10F_Text_GruntDefeat
 	msgbox SilphCo_10F_Text_GruntPostBattle, MSGBOX_AUTOCLOSE
 	end
+
+@ T-816: THE PROFILE. She battles from the file the game has kept of the player's routines (src/daemons_profile.c).
+SilphCo_10F_EventScript_Profile::
+	trainerbattle_single TRAINER_CORPUS_PROFILE, SilphCo_10F_Text_ProfileIntro, SilphCo_10F_Text_ProfileDefeat
+	msgbox SilphCo_10F_Text_ProfilePostBattle, MSGBOX_AUTOCLOSE
+	end

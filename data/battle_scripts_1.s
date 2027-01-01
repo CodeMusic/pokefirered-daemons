@@ -3332,6 +3332,15 @@ BattleScript_MoveUsedIsDisabled::
 	waitmessage B_WAIT_TIME_LONG
 	goto BattleScript_MoveEnd
 
+@ T-816: THE PROFILE bet on this routine. It is said, it is paid for, and it does not land.
+BattleScript_ProfileReady::
+	attackstring
+	ppreduce
+	pause B_WAIT_TIME_SHORT
+	printstring STRINGID_PROFILEREADY
+	waitmessage B_WAIT_TIME_LONG
+	goto BattleScript_MoveEnd
+
 BattleScript_SelectingDisabledMove::
 	printselectionstring STRINGID_PKMNMOVEISDISABLED
 	endselectionscript
