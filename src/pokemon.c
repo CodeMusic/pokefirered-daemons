@@ -2574,6 +2574,34 @@ static u16 DaemonsStreakPower(u16 move, u16 power, u8 battlerId)
     return power + DAEMONS_STREAK_BONUS_MAX * differing / (shared + differing);
 }
 
+// T-677, DRAFT: two daemons who saw differently and land together. In a double battle, a damaging routine aimed at
+// one foe strikes a fifth harder when the user's partner aimed its own damaging routine at the same foe this turn,
+// and the two chose routines of different types the turn before. Agreeing from the start earns nothing (2.12, 10
+// Open, home 2). Either side may earn it; nothing is said. Read only once the turn's choices are all in
+// (battle_main.c, DaemonsMeetingRecord), so the AI's forecasts during the choice see plain power.
+#define DAEMONS_MEETING_NUM 6
+#define DAEMONS_MEETING_DEN 5
+static bool8 DaemonsMeeting(u16 move, u8 battlerIdAtk, u8 battlerIdDef)
+{
+    u8 partner = BATTLE_PARTNER(battlerIdAtk);
+    u16 partnerMove;
+
+    if (!(gBattleTypeFlags & BATTLE_TYPE_DOUBLE) || gBattleStruct == NULL || !gBattleStruct->meetingOn)
+        return FALSE;
+    if (partner >= gBattlersCount || (gAbsentBattlerFlags & gBitTable[partner]))
+        return FALSE;
+    if (gBattleMoves[move].power == 0 || gBattleMoves[move].target != MOVE_TARGET_SELECTED)
+        return FALSE;
+    partnerMove = gChosenMoveByBattler[partner];
+    if (gBattleStruct->meetingType[battlerIdAtk] == 0 || gBattleStruct->meetingType[partner] == 0
+     || gBattleMoves[partnerMove].power == 0 || gBattleMoves[partnerMove].target != MOVE_TARGET_SELECTED)
+        return FALSE;
+    if (gBattleStruct->moveTarget[battlerIdAtk] != battlerIdDef || gBattleStruct->moveTarget[partner] != battlerIdDef)
+        return FALSE;
+    return gBattleStruct->meetingTypeBefore[battlerIdAtk] != 0 && gBattleStruct->meetingTypeBefore[partner] != 0
+        && gBattleStruct->meetingTypeBefore[battlerIdAtk] != gBattleStruct->meetingTypeBefore[partner];
+}
+
 // T-490: which side a routine strikes with, as it is being used at TYPE. The routine's own category
 // (gBattleMoves[].split) decides -- except a STATUS routine, which has no power of its own: HUSTLE's accuracy and
 // COUNTER's bookkeeping still ask it which side it uses, so its type answers, as it always did.
@@ -2614,6 +2642,8 @@ s32 CalculateBaseDamage(struct BattlePokemon *attacker, struct BattlePokemon *de
         gBattleMovePower = DaemonsStreakPower(move, gBattleMoves[move].power, battlerIdAtk);   // T-491
     else
         gBattleMovePower = powerOverride;
+    if (DaemonsMeeting(move, battlerIdAtk, battlerIdDef))   // T-677
+        gBattleMovePower = gBattleMovePower * DAEMONS_MEETING_NUM / DAEMONS_MEETING_DEN;
 
     if (!typeOverride)
         type = gBattleMoves[move].type;

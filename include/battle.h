@@ -467,6 +467,9 @@ struct BattleStruct
     u8 daemonsSeason;                   // T-532: the season this battle began in, + 1 (0: not read yet); the MUSAI
                                         // forms and the background keep it to the end (DaemonsDisplaySeason)
     u8 noAddress;                       // T-576: this turn's miss was a write without an address (daemons_three.c)
+    u8 meetingOn;                       // T-677: this turn's choices are all in (meetingType holds them)
+    u8 meetingType[MAX_BATTLERS_COUNT];       // T-677: the type + 1 of the routine each battler chose this turn; 0 none
+    u8 meetingTypeBefore[MAX_BATTLERS_COUNT]; // T-677: the same, the turn before
 }; // size == 0x200 bytes
 
 #define WITCH_SHIMMERING  (1 << 7)      // T-480: the player's battlers wear the shimmer now (put back when it stops)
