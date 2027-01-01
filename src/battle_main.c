@@ -2609,6 +2609,9 @@ void SwitchInClearSetData(void)
     s32 i;
     u8 *ptr;
 
+    gBattleStruct->meetingType[gActiveBattler] = 0;         // T-677: a new daemon in the slot has chosen nothing
+    gBattleStruct->meetingTypeBefore[gActiveBattler] = 0;
+
     if (gBattleMoves[gCurrentMove].effect != EFFECT_BATON_PASS)
     {
         for (i = 0; i < NUM_BATTLE_STATS; i++)
@@ -2711,6 +2714,9 @@ void FaintClearSetData(void)
 {
     s32 i;
     u8 *ptr;
+
+    gBattleStruct->meetingType[gActiveBattler] = 0;         // T-677: a new daemon in the slot has chosen nothing
+    gBattleStruct->meetingTypeBefore[gActiveBattler] = 0;
 
     for (i = 0; i < NUM_BATTLE_STATS; i++)
         gBattleMons[gActiveBattler].statStages[i] = DEFAULT_STAT_STAGE;
@@ -3198,6 +3204,7 @@ static void TryDoEventsBeforeFirstTurn(void)
         gChosenMoveByBattler[i] = MOVE_NONE;
     }
     Witching_TurnStart();   // T-480
+    gBattleStruct->meetingOn = FALSE;   // T-677
     TurnValuesCleanUp(FALSE);
     SpecialStatusesClear();
     *(&gBattleStruct->absentBattlerFlags) = gAbsentBattlerFlags;
@@ -3285,6 +3292,7 @@ void BattleTurnPassed(void)
         gChosenMoveByBattler[i] = MOVE_NONE;
     }
     Witching_TurnStart();   // T-480
+    gBattleStruct->meetingOn = FALSE;   // T-677
     for (i = 0; i < MAX_BATTLERS_COUNT; i++)
         *(gBattleStruct->monToSwitchIntoId + i) = PARTY_SIZE;
     *(&gBattleStruct->absentBattlerFlags) = gAbsentBattlerFlags;
@@ -3858,10 +3866,27 @@ u8 GetWhoStrikesFirst(u8 battler1, u8 battler2, bool8 ignoreChosenMoves)
     return strikesFirst;
 }
 
+// T-677: every battler's choice this turn, once all are in, and the one before it (pokemon.c, DaemonsMeetingPower).
+static void DaemonsMeetingRecord(void)
+{
+    s32 i;
+
+    for (i = 0; i < MAX_BATTLERS_COUNT; i++)
+    {
+        gBattleStruct->meetingTypeBefore[i] = gBattleStruct->meetingType[i];
+        gBattleStruct->meetingType[i] = 0;
+        if (i < gBattlersCount && gChosenActionByBattler[i] == B_ACTION_USE_MOVE && gChosenMoveByBattler[i] != MOVE_NONE)
+            gBattleStruct->meetingType[i] = gBattleMoves[gChosenMoveByBattler[i]].type + 1;
+    }
+    gBattleStruct->meetingOn = TRUE;
+}
+
 static void SetActionsAndBattlersTurnOrder(void)
 {
     s32 turnOrderId = 0;
     s32 i, j;
+
+    DaemonsMeetingRecord();   // T-677
 
     if (gBattleTypeFlags & BATTLE_TYPE_SAFARI)
     {
