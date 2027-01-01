@@ -393,7 +393,9 @@
 #define STRINGID_DURABLEHELD 391   // T-556, DRAFT
 #define STRINGID_DREAMSEVENTH 392   // T-557, DRAFT
 
-#define BATTLESTRINGS_COUNT     393
+#define STRINGID_PROFILEREADY 393   // T-816, DRAFT
+
+#define BATTLESTRINGS_COUNT     394
 
 // This is the string id that gBattleStringsTable starts with.
 // String ids before this (e.g. STRINGID_INTROMSG) are not in the table,

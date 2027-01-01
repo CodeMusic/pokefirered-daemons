@@ -28,6 +28,7 @@ DaemonsDebug_EventScript_GameEventsLoop::
 	goto_if_eq VAR_0x8004, TRUE, DaemonsDebug_EventScript_GameEventsAsk
 	goto_if_eq VAR_0x8004, 2, DaemonsDebug_EventScript_GameEventsArt
 	goto_if_eq VAR_0x8004, 3, DaemonsDebug_EventScript_GameEventsEvolve
+	goto_if_eq VAR_0x8004, 4, DaemonsDebug_EventScript_Profile
 DaemonsDebug_EventScript_GameEventsDo::
 	special DaemonsDebug_EventsDo
 	goto DaemonsDebug_EventScript_GameEventsLoop
@@ -61,6 +62,21 @@ DaemonsDebug_EventScript_GameEventsEvolve::
 	closemessage
 	releaseall
 	special DaemonsDebug_EventsDo
+	end
+
+@  T-816: THE PROFILE, unbeaten, on CORPUS's tenth floor: the player arrives by the stairs, two steps from her. YES
+@  fills the file with the type of slot 1's first routine; NO leaves it as the run has written it.
+DaemonsDebug_EventScript_Profile::
+	msgbox DaemonsDebug_Text_Profile, MSGBOX_YESNO
+	goto_if_eq VAR_RESULT, NO, DaemonsDebug_EventScript_ProfileGo
+	callnative Profile_DebugFavourLead
+DaemonsDebug_EventScript_ProfileGo::
+	cleartrainerflag TRAINER_CORPUS_PROFILE
+	clearflag FLAG_HIDE_SILPH_ROCKETS
+	closemessage
+	warp MAP_SILPH_CO_10F, 8, 4
+	waitstate
+	releaseall
 	end
 
 DaemonsDebug_EventScript_GameEventsEnd::
@@ -408,6 +424,10 @@ DaemonsDebug_EventScript_GardenAgain::
 	clearflag FLAG_GARDEN_HARE_GONE
 	setvar VAR_GARDEN_VISITS, 0
 	return
+
+DaemonsDebug_Text_Profile::
+	.string "DEBUG: a file full of slot 1's\n"
+	.string "first routine's type?$"
 
 DaemonsDebug_Text_Garden::
 	.string "DEBUG: THE GARDEN OF ECHOES?\p"

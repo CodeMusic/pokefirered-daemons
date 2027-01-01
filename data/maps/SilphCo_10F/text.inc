@@ -32,3 +32,15 @@ SilphCo_10F_Text_FloorSign::
     .string "FOUNDRY CO. HEAD OFFICE\n"
     .string "10F$"
 
+
+@  T-816, DRAFT.
+SilphCo_10F_Text_ProfileIntro::
+    .string "Oh, it's you! I've read your file.\p"
+    .string "I feel as if we've already met!$"
+
+SilphCo_10F_Text_ProfileDefeat::
+    .string "That isn't in here.$"
+
+SilphCo_10F_Text_ProfilePostBattle::
+    .string "I've been through it twice now.\p"
+    .string "That isn't in here.$"

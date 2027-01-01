@@ -10900,3 +10900,26 @@ static const struct TrainerMonNoItemDefaultMoves sParty_CueBallPaxton[] = {
         .species = SPECIES_MUK,
     },
 };
+
+// T-816, DRAFT. None of the three has a type it is immune to, so a daemon whose favoured routine is stopped can always
+// hurt them with another (src/daemons_profile.c). Nothing here locks a routine either: no DISABLE, no ENCORE.
+static const struct TrainerMonNoItemCustomMoves sParty_CorpusProfile[] = {
+    {
+        .iv = 50,
+        .lvl = 35,
+        .species = SPECIES_KADABRA,
+        .moves = {MOVE_PSYBEAM, MOVE_CONFUSION, MOVE_REFLECT, MOVE_RECOVER},
+    },
+    {
+        .iv = 50,
+        .lvl = 36,
+        .species = SPECIES_ELECTABUZZ,
+        .moves = {MOVE_THUNDER_PUNCH, MOVE_QUICK_ATTACK, MOVE_LIGHT_SCREEN, MOVE_SWIFT},
+    },
+    {
+        .iv = 50,
+        .lvl = 37,
+        .species = SPECIES_HYPNO,
+        .moves = {MOVE_PSYBEAM, MOVE_HEADBUTT, MOVE_MEDITATE, MOVE_POISON_GAS},
+    },
+};

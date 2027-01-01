@@ -305,7 +305,7 @@ u16 VarGetObjectEventGraphicsId(u8 idx)   // T-461: a VAR may name any id
 //  T-17, both halves of it. The first says the new block came OUT of the
 //  filler rather than after it; the second says the field below it did not
 //  move, which is the whole reason an existing save still loads.
-STATIC_ASSERT(sizeof(((struct SaveBlock2 *)0)->filler_B20) + 8 + DAEMONS_FLAGS_SIZE == 0x400,
+STATIC_ASSERT(sizeof(((struct SaveBlock2 *)0)->filler_B20) + ROUTINE_RECORD_SIZE + 8 + DAEMONS_FLAGS_SIZE == 0x400,
               DaemonsFlagsCameOutOfTheFiller);
 STATIC_ASSERT(offsetof(struct SaveBlock2, encryptionKey) == 0xF20,
               DaemonsFlagsMovedNothing);
@@ -314,6 +314,8 @@ STATIC_ASSERT(offsetof(struct SaveBlock2, houseTake) == 0xE9C, DaemonsHouseTakeC
 STATIC_ASSERT(offsetof(struct SaveBlock2, daemonsFlags) == 0xEA0, DaemonsHouseTakeMovedNothing);
 //  T-427: the take at CORPUS's fall, just below the take; the companion reads it too (profile_layout's house_take_at_fall).
 STATIC_ASSERT(offsetof(struct SaveBlock2, houseTakeAtFall) == 0xE98, DaemonsHouseTakeAtFallCameOutOfTheFiller);
+//  T-816: THE PROFILE's record, just below both.
+STATIC_ASSERT(offsetof(struct SaveBlock2, routineRecord) == 0xE84, DaemonsRoutineRecordCameOutOfTheFiller);
 
 //  T-406: the INDEX's first-met places came out of the recap's fourth scene, and nothing after them moved.
 STATIC_ASSERT(offsetof(struct SaveBlock1, daemonsFirstSeenMagic) == 0x2638, DaemonsFirstSeenIsTheFourthScene);

@@ -132,6 +132,7 @@ static const u8 sText_SinkTookTheHit[] = _("{B_DEF_NAME_WITH_PREFIX}'s\n{B_LAST_
 static const u8 sText_SeamHurts[] = _("{B_EFF_NAME_WITH_PREFIX}\nfelt it through the SEAM!");
 static const u8 sText_SeamMends[] = _("{B_EFF_NAME_WITH_PREFIX}\nwas mended through the SEAM!");
 static const u8 sText_SeamCarries[] = _("The SEAM carried it to\n{B_EFF_NAME_WITH_PREFIX}!");
+static const u8 sText_ProfileReady[] = _("It was ready for that.");   // T-816, DRAFT: THE PROFILE (src/daemons_profile.c)
 static const u8 sText_DurableHeld[] = _("{B_DEF_NAME_WITH_PREFIX} did not go down\nto one hit!");   // T-556, DRAFT: 5.3's creed, "a record does not go down to one hit"
 // T-557, DRAFT: the dream in DOLDRUM CAVE (T-254) ends on one line in S.T.A.R.R.'s terminal register -- a place and a
 // fact, nothing about why (0.7: point at a place, never name the understanding). It is the cave's second gate, said once
@@ -936,6 +937,7 @@ const u8 *const gBattleStringsTable[BATTLESTRINGS_COUNT - BATTLESTRINGS_TABLE_ST
     [STRINGID_TRAINER1WINTEXT - BATTLESTRINGS_TABLE_START]               = sText_Trainer1WinText,
     [STRINGID_TRAINER1MON2COMEBACK - BATTLESTRINGS_TABLE_START]          = sText_Trainer1RecallPkmn2,
     [STRINGID_TRAINER1MON1AND2COMEBACK - BATTLESTRINGS_TABLE_START]      = sText_Trainer1RecallBoth,
+    [STRINGID_PROFILEREADY - BATTLESTRINGS_TABLE_START]                  = sText_ProfileReady,   // T-816, DRAFT
     [STRINGID_PKMNALIGNED - BATTLESTRINGS_TABLE_START]                   = sText_PkmnAligned,   // T-489, DRAFT
     [STRINGID_SINKTOOKTHEHIT - BATTLESTRINGS_TABLE_START]                = sText_SinkTookTheHit,   // T-488, DRAFT
     [STRINGID_SEAMHURTS - BATTLESTRINGS_TABLE_START]                     = sText_SeamHurts,        // T-483 (5), DRAFT
