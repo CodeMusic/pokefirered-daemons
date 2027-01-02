@@ -19,8 +19,7 @@ ViridianCity_Gym_Text_GiovanniPostBattle::
     .string "it to choose.\p"
     .string "We are both to blame, I suppose.\p"
     .string "It has never said otherwise.\p"
-    .string "…\p"
-    .string "It could not have.$"
+    .string "…$"
 
 ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis::
     .string "The TRUE MARK is why a daemon of\n"
