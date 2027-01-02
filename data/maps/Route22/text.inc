@@ -1,6 +1,7 @@
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 Route22_Text_EarlyRivalIntro::
     .string "{RIVAL}: {PLAYER}.\p"
-    .string "Going to the LEAGUE? With what\n"
+    .string "Going to the BOARD? With what\n"
     .string "MARKs?\p"
     .string "They will not even open the gate.\p"
     .string "Well. Show me what you have.$"
@@ -9,8 +10,9 @@ Route22_Text_EarlyRivalDefeat::
     .string "That was luck.\p"
     .string "It was.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 Route22_Text_EarlyRivalPostBattle::
-    .string "Nobody at the LEAGUE loses.\p"
+    .string "Nobody on the BOARD loses.\p"
     .string "That is the whole point of it.\p"
     .string "Move.$"
 
@@ -47,7 +49,8 @@ Route22_Text_LateRivalVictory::
 	.string "あははーッ！$"
 
 @  T-324, DRAFT.
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 Route22_Text_LeagueGateSign::
-	.string "DAEMON LEAGUE\n"
+	.string "REVIEW BOARD\n"
 	.string "Front Gate$"
 

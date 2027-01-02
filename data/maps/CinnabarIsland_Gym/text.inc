@@ -155,9 +155,10 @@ CinnabarIsland_Gym_Text_PokemonQuizRules::
 CinnabarIsland_Gym_Text_QuizQuestion1::
     .string "CRAWLER evolves into PENDING?$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 CinnabarIsland_Gym_Text_QuizQuestion2::
-    .string "There are nine certified DAEMON\n"
-    .string "LEAGUE MARKS?$"
+    .string "There are nine certified REVIEW\n"
+    .string "BOARD MARKS?$"
 
 CinnabarIsland_Gym_Text_QuizQuestion3::
     .string "LOOP evolves three times?$"

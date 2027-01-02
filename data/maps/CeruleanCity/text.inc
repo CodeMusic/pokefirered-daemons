@@ -147,10 +147,11 @@ CeruleanCity_Text_WantBrightRedBicycle::
     .string "Against the outer wall. I am sure\n"
     .string "of that much.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 CeruleanCity_Text_ThisIsCeruleanCave::
     .string "This is DOLDRUM CAVE! Horribly\n"
     .string "strong DAEMONS live in there!\p"
-    .string "The DAEMON LEAGUE champion is the\n"
+    .string "The REVIEW BOARD's champion is the\n"
     .string "only person who is allowed in!$"
 
 @  T-324, DRAFT.

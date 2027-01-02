@@ -7,6 +7,7 @@ PokemonLeague_ChampionsRoom_Text_Intro::
 PokemonLeague_ChampionsRoom_Text_UnderIntro::
     .string "{COLOR PURPLE}{SHADOW LIGHT_GRAY}Before you can.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 PokemonLeague_ChampionsRoom_Text_IntroGoesOn::
     .string "A rival keeps me sharp. That is\n"
     .string "what you are for.\p"
@@ -15,12 +16,13 @@ PokemonLeague_ChampionsRoom_Text_IntroGoesOn::
     .string "I built teams that beat every type\n"
     .string "there is.\p"
     .string "And now…\p"
-    .string "I am the DAEMON LEAGUE champion.\p"
+    .string "I am the REVIEW BOARD's champion.\p"
     .string "{PLAYER}. Do you know what that\n"
     .string "means?\p"
     .string "I will tell you.\p"
     .string "It means I did it right.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 PokemonLeague_ChampionsRoom_Text_RematchIntro::
     .string "{RIVAL}: {PLAYER}. You came back.\p"
     .string "Good. A rival keeps me sharp.\p"
@@ -29,7 +31,7 @@ PokemonLeague_ChampionsRoom_Text_RematchIntro::
     .string "I built teams that beat every type\n"
     .string "there is.\p"
     .string "And now…\p"
-    .string "I am the DAEMON LEAGUE champion\n"
+    .string "I am the REVIEW BOARD's champion\n"
     .string "again.\p"
     .string "{PLAYER}. Do you know what that\n"
     .string "means?\p"
@@ -53,21 +55,23 @@ PokemonLeague_ChampionsRoom_Text_Victory::
     .string "ほめて　つかわす！\n"
     .string "はーッ！　はーはッはッ！$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 PokemonLeague_ChampionsRoom_Text_PostBattle::
     .string "Why did I lose?\p"
     .string "I did not make one mistake raising\n"
     .string "them. Not one.\p"
-    .string "…You are the DAEMON LEAGUE\n"
+    .string "…You are the REVIEW BOARD's\n"
     .string "champion.\p"
     .string "I do not like saying it.$"
 
 PokemonLeague_ChampionsRoom_Text_OakPlayer::
     .string "CRYSTAL: {PLAYER}!$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 PokemonLeague_ChampionsRoom_Text_OakCongratulations::
     .string "CRYSTAL: So. You won.\p"
-    .string "You are the DAEMON LEAGUE champion\n"
-    .string "now.\p"
+    .string "You are the REVIEW BOARD's\n"
+    .string "champion now.\p"
     .string "You left BLANCHE with {STR_VAR_1}.\n"
     .string "I remember the day.\p"
     .string "{PLAYER}. You are not the one who\n"

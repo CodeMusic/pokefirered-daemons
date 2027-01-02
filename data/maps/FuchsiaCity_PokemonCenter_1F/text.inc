@@ -4,11 +4,12 @@ FuchsiaCity_PokemonCenter_1F_Text_CantBecomeGoodTrainerWithOneMon::
     .string "But raising many DAEMONS evenly is\n"
     .string "no easy task, either.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 FuchsiaCity_PokemonCenter_1F_Text_PokemonLeagueWestOfViridian::
     .string "There's a narrow trail west of\n"
     .string "CALLOW CITY.\p"
-    .string "It goes to DAEMON LEAGUE HQ. The\n"
-    .string "HQ governs all USERS.$"
+    .string "It goes to the REVIEW BOARD. The\n"
+    .string "BOARD governs all USERS.$"
 
 @  T-540, DRAFT.
 FuchsiaCity_PokemonCenter_1F_Text_VisitSafariZoneForPokedex::

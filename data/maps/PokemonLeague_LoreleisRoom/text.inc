@@ -1,17 +1,18 @@
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 PokemonLeague_LoreleisRoom_Text_Intro::
-	.string "Welcome to the DAEMON LEAGUE.\p"
+	.string "Welcome to the REVIEW BOARD.\p"
 	.string "I am PHLEGMATIC.\n"
-	.string "Fourth of the REVIEW BOARD.\p"
+	.string "Its fourth seat.\p"
 	.string "There is no hurry. There never is.\p"
 	.string "FROZEN ROUTINES are powerful.\p"
 	.string "Your DAEMON will be at my mercy\n"
 	.string "once they hang.\p"
 	.string "Whenever you are ready.{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 PokemonLeague_LoreleisRoom_Text_RematchIntro::
-	.string "Welcome to the DAEMON LEAGUE.\p"
-	.string "I, PHLEGMATIC of the REVIEW\n"
-	.string "BOARD, am here again.\p"
+	.string "Welcome to the REVIEW BOARD.\p"
+	.string "I, PHLEGMATIC, am here again.\p"
 	.string "There is still no hurry.\p"
 	.string "FROZEN ROUTINES are powerful.\p"
 	.string "Your DAEMON will be at my mercy\n"
