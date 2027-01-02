@@ -503,11 +503,12 @@ gFameCheckerFlavorText_Lance3::
 	.string "He says the other thing was more\n"
 	.string "interesting.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 gFameCheckerFlavorText_Lance4::
 	.string "{COLOR BLUE}{SHADOW LIGHT_BLUE}There's a rumor…\p"
 	.string "{COLOR DARK_GRAY}{SHADOW LIGHT_GRAY}Asked his plans for the season,\n"
 	.string "SANGUINE said he hasn't any.\p"
-	.string "The LEAGUE's accountants have\n"
+	.string "The BOARD's accountants have\n"
 	.string "asked him to reconsider.$"
 
 gFameCheckerFlavorText_Lance5::
@@ -803,8 +804,9 @@ gFameCheckerFlavorTextOriginLocation_ProfOak2::
 gFameCheckerFlavorTextOriginLocation_ProfOak3::
 	.string "CALLOW CITY$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 gFameCheckerFlavorTextOriginLocation_ProfOak4::
-	.string "DAEMON LEAGUE$"
+	.string "REVIEW BOARD$"
 
 gFameCheckerFlavorTextOriginLocation_ProfOak5::
 	.string "RESEARCH LAB$"
@@ -954,11 +956,13 @@ gFameCheckerFlavorTextOriginLocation_Blaine4::
 gFameCheckerFlavorTextOriginLocation_Blaine5::
 	.string "RESORT SUBLIME$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 gFameCheckerFlavorTextOriginLocation_Lorelei0::
-	.string "DAEMON LEAGUE$"
+	.string "REVIEW BOARD$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 gFameCheckerFlavorTextOriginLocation_Lorelei1::
-	.string "DAEMON LEAGUE$"
+	.string "REVIEW BOARD$"
 
 gFameCheckerFlavorTextOriginLocation_Lorelei2::
 	.string "FOUR ISLAND$"
@@ -972,11 +976,13 @@ gFameCheckerFlavorTextOriginLocation_Lorelei4::
 gFameCheckerFlavorTextOriginLocation_Lorelei5::
 	.string "FOUR ISLAND$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 gFameCheckerFlavorTextOriginLocation_Bruno0::
-	.string "DAEMON LEAGUE$"
+	.string "REVIEW BOARD$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 gFameCheckerFlavorTextOriginLocation_Bruno1::
-	.string "DAEMON LEAGUE$"
+	.string "REVIEW BOARD$"
 
 gFameCheckerFlavorTextOriginLocation_Bruno2::
 	.string "BRAZEN CITY$"
@@ -990,8 +996,9 @@ gFameCheckerFlavorTextOriginLocation_Bruno4::
 gFameCheckerFlavorTextOriginLocation_Bruno5::
 	.string "LONG DROP$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 gFameCheckerFlavorTextOriginLocation_Agatha0::
-	.string "DAEMON LEAGUE$"
+	.string "REVIEW BOARD$"
 
 gFameCheckerFlavorTextOriginLocation_Agatha1::
 	.string "UMBRA PLATEAU$"
@@ -1002,17 +1009,20 @@ gFameCheckerFlavorTextOriginLocation_Agatha2::
 gFameCheckerFlavorTextOriginLocation_Agatha3::
 	.string "SEVEN ISLAND$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 gFameCheckerFlavorTextOriginLocation_Agatha4::
-	.string "DAEMON LEAGUE$"
+	.string "REVIEW BOARD$"
 
 gFameCheckerFlavorTextOriginLocation_Agatha5::
 	.string "SIX ISLAND$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 gFameCheckerFlavorTextOriginLocation_Lance0::
-	.string "DAEMON LEAGUE$"
+	.string "REVIEW BOARD$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 gFameCheckerFlavorTextOriginLocation_Lance1::
-	.string "DAEMON LEAGUE$"
+	.string "REVIEW BOARD$"
 
 gFameCheckerFlavorTextOriginLocation_Lance2::
 	.string "BRAZEN CITY$"
@@ -1456,13 +1466,14 @@ PokemonJournal_Text_SpecialFeatureAgatha::
 	.string "Asked who won, she said they both\n"
 	.string "did, and it cost them both.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 PokemonJournal_Text_SpecialFeatureLance::
 	.string "DAEMON JOURNAL\p"
 	.string "Special Feature: REVIEW\n"
 	.string "BOARD's SANGUINE!\p"
 	.string "Asked his plans for the season,\n"
 	.string "SANGUINE said he hasn't any.\p"
-	.string "The LEAGUE's accountants have\n"
+	.string "The BOARD's accountants have\n"
 	.string "asked him to reconsider.$"
 
 @  T-749, DRAFT.

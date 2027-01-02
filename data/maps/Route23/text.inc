@@ -1,7 +1,8 @@
 @  T-324, DRAFT.
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 Route23_Text_VictoryRoadGateSign::
     .string "UMBRAL ASCENT GATE\n"
-    .string "DAEMON LEAGUE\p"
+    .string "REVIEW BOARD\p"
     .string "It gets darker going up.$"
 
 

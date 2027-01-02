@@ -60,11 +60,12 @@ FourIsland_House2_Text_WowHoFLow::
 	.string "That's impressive, yup!\n"
 	.string "I'll give you one of these.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 FourIsland_House2_Text_WowHoFHigh::
 	.string "Whoa! You've made it into the HALL\n"
 	.string "OF FAME that often? That's\l"
 	.string "seriously incredible, yup!\p"
-	.string "You own the DAEMON LEAGUE! I'll\n"
+	.string "You own the REVIEW BOARD! I'll\n"
 	.string "give you one of these.$"
 
 FourIsland_House2_Text_WowHoFHighest::

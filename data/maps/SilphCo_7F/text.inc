@@ -114,13 +114,14 @@ SilphCo_7F_Text_RivalVictory::
     .string "まだまだ‥\l"
     .string "いちにんまえ　とは　いえないぜ$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 SilphCo_7F_Text_RivalPostBattle::
     .string "Well, {PLAYER}.\p"
     .string "I am going on ahead.\p"
     .string "The INDEX shows me what is strong\n"
     .string "now, and what it turns into.\p"
-    .string "I am going to the DAEMON LEAGUE.\n"
-    .string "The REVIEW BOARD can move over.\p"
+    .string "I am going to the REVIEW BOARD.\n"
+    .string "It can move over.\p"
     .string "I will be the strongest USER there\n"
     .string "is.\p"
     .string "{PLAYER}. You will be all right.\n"

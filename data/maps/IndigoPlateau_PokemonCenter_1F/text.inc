@@ -1,6 +1,7 @@
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 IndigoPlateau_PokemonCenter_1F_Text_GymGuyAdvice::
     .string "Yo! Champ in the making!\p"
-    .string "At the DAEMON LEAGUE, you will\n"
+    .string "Up ahead, you will\n"
     .string "face the REVIEW BOARD all in a\l"
     .string "row.\p"
     .string "If you lose, you have to start all\n"
@@ -13,13 +14,14 @@ IndigoPlateau_PokemonCenter_1F_Text_FaceEliteFourGoodLuck::
     .string "If you win, a door opens to the\n"
     .string "next USER! Good luck!$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 IndigoPlateau_PokemonCenter_1F_Text_LoreleiIsAbsentClosedForTimeBeing::
     .string "I am so sorry, but you've wasted\n"
     .string "your time coming here.\p"
     .string "PHLEGMATIC of the REVIEW BOARD is\n"
     .string "absent, you see.\p"
-    .string "As a result, the DAEMON LEAGUE is\n"
-    .string "closed for the time being.$"
+    .string "As a result, the BOARD is not\n"
+    .string "sitting for the time being.$"
 
 IndigoPlateau_PokemonCenter_1F_Text_AgathaWhuppedUs::
 	.string "MELANCHOLIC's LATENT daemons\n"

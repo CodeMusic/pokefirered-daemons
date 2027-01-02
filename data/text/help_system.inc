@@ -520,9 +520,10 @@ Help_Text_AnswerWantToEndSafari::
 	.string "session early, open the MENU and select\l"
 	.string "“SIGN OUT” at the top of the list.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 Help_Text_AnswerWhatIsAGym::
 	.string "BENCHMARKS are operated by the\n"
-	.string "DAEMON LEAGUE and are training\l"
+	.string "REVIEW BOARD and are training\l"
 	.string "facilities for USERS. They are all\l"
 	.string "across the land in cities and towns.\l"
 	.string "Each one is headed by a LEADER, who is\l"
@@ -1379,8 +1380,9 @@ Help_Text_DefinePlayTime::
 	.string "This is the total amount of time that\n"
 	.string "you have played this game.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 Help_Text_DefineBadges::
-	.string "The DAEMON LEAGUE MARKS that you have\n"
+	.string "The MARKS that you have\n"
 	.string "won are registered and shown. Earn\l"
 	.string "MARKS by outscoring BENCHMARK LEADERS in\l"
 	.string "various cities and towns.$"
@@ -1491,9 +1493,10 @@ Help_Text_DefineMoney2::
 	.string "up your prize money so you can enjoy\l"
 	.string "shopping at REPOS!$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 Help_Text_DefineBadges2::
-	.string "This indicates the number of DAEMONS\n"
-	.string "LEAGUE MARKS that you have won. Earn\l"
+	.string "This indicates the number of MARKS\n"
+	.string "that you have won. Earn\l"
 	.string "MARKS by outscoring BENCHMARK LEADERS in\l"
 	.string "various cities and towns.$"
 

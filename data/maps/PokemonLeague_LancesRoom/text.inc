@@ -1,3 +1,4 @@
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 PokemonLeague_LancesRoom_Text_Intro::
 	.string "Ah! I heard about you, {PLAYER}!\p"
 	.string "I lead the REVIEW BOARD.\p"
@@ -9,9 +10,10 @@ PokemonLeague_LancesRoom_Text_Intro::
 	.string "but their powers are superior.\p"
 	.string "I never know what they'll do.\n"
 	.string "That's the best part!\p"
-	.string "Your LEAGUE challenge ends with\n"
-	.string "me, {PLAYER}! Surprise me!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+	.string "Your REVIEW ends with me,\n"
+	.string "{PLAYER}! Surprise me!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 PokemonLeague_LancesRoom_Text_RematchIntro::
 	.string "Ah! So, you've returned, {PLAYER}!\p"
 	.string "I lead the REVIEW BOARD.\p"
@@ -23,18 +25,19 @@ PokemonLeague_LancesRoom_Text_RematchIntro::
 	.string "but their powers are superior.\p"
 	.string "Last time you did something I\n"
 	.string "never saw coming. Do it again!\p"
-	.string "Your LEAGUE challenge ends with\n"
-	.string "me, {PLAYER}!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
+	.string "Your REVIEW ends with me,\n"
+	.string "{PLAYER}!{PLAY_BGM}{MUS_ENCOUNTER_GYM_LEADER}$"
 
 PokemonLeague_LancesRoom_Text_Defeat::
 	.string "That's it!\p"
 	.string "Nobody planned that, and it was\n"
 	.string "wonderful.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 PokemonLeague_LancesRoom_Text_PostBattle::
 	.string "I didn't see a single turn of that\n"
 	.string "coming, {PLAYER}!\p"
-	.string "You are now the DAEMON LEAGUE\n"
+	.string "You are now the REVIEW BOARD's\n"
 	.string "champion!\p"
 	.string "…Or, you would have been, but\n"
 	.string "you have one more challenge\l"
@@ -43,6 +46,6 @@ PokemonLeague_LancesRoom_Text_PostBattle::
 	.string "name is…\p"
 	.string "{RIVAL}! He beat the REVIEW BOARD\n"
 	.string "before you!\p"
-	.string "He is the real DAEMON LEAGUE\n"
+	.string "He is the BOARD's real\n"
 	.string "champion!$"
 

@@ -15,9 +15,10 @@ Text_DoubleEdgeWhichMon::
     .string "Which DAEMON should I teach\n"
     .string "CLOBBER?$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 Text_DoubleEdgeTaught::
     .string "Keep that drive going for the\n"
-    .string "DAEMON LEAGUE!\p"
+    .string "REVIEW BOARD!\p"
     .string "Take a run at them and knock 'em\n"
     .string "out!$"
 
@@ -59,9 +60,10 @@ VictoryRoad_3F_Text_ColbyIntro::
 VictoryRoad_3F_Text_ColbyDefeat::
     .string "I don't believe it!$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 VictoryRoad_3F_Text_ColbyPostBattle::
     .string "All USERS here are headed to the\n"
-    .string "DAEMON LEAGUE! Be careful!$"
+    .string "REVIEW BOARD! Be careful!$"
 
 VictoryRoad_3F_Text_RayIntro::
     .string "RAY: Together, the two of us are\n"

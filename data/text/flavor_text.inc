@@ -41,16 +41,18 @@ Text_PokecenterSign::
 	.string "You Left Off$"
 
 @  T-324, DRAFT.
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 Text_Indigo_UltimateGoal::
 	.string "UMBRA PLATEAU\p"
 	.string "The last stop for USERS.\n"
-	.string "DAEMON LEAGUE HQ$"
+	.string "REVIEW BOARD HQ$"
 
 @  T-324, DRAFT.
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 Text_Indigo_HighestAuthority::
 	.string "UMBRA PLATEAU\p"
 	.string "The REVIEW BOARD sits here.\n"
-	.string "DAEMON LEAGUE HQ$"
+	.string "Its word is final.$"
 
 Text_Food::
 	.string "It should be packed with all kinds\n"

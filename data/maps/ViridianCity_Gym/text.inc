@@ -22,13 +22,14 @@ ViridianCity_Gym_Text_GiovanniPostBattle::
     .string "…\p"
     .string "It could not have.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 ViridianCity_Gym_Text_ExplainEarthBadgeTakeThis::
     .string "The TRUE MARK is why a daemon of\n"
     .string "any level will do what you ask.\p"
     .string "It is not a reward. It is a record\n"
     .string "that you were assessed.\p"
-    .string "It admits you to the DAEMON\n"
-    .string "LEAGUE. Take it and go.$"
+    .string "It admits you to the REVIEW\n"
+    .string "BOARD. Take it and go.$"
 
 ViridianCity_Gym_Text_ReceivedTM26FromGiovanni::
     .string "{PLAYER} received PLUGIN26 from\n"
@@ -106,8 +107,9 @@ ViridianCity_Gym_Text_TakashiIntro::
 ViridianCity_Gym_Text_TakashiDefeat::
     .string "It ought to have.$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 ViridianCity_Gym_Text_TakashiPostBattle::
-    .string "The DAEMON LEAGUE. You. Hm.$"
+    .string "The REVIEW BOARD. You. Hm.$"
 
 ViridianCity_Gym_Text_ColeIntro::
     .string "Mine perform under pressure. That\n"
@@ -126,9 +128,10 @@ ViridianCity_Gym_Text_SamuelIntro::
 ViridianCity_Gym_Text_SamuelDefeat::
     .string "I was outscored?$"
 
+@  T-871, DRAFT: the REVIEW BOARD, where the DAEMON LEAGUE was.
 ViridianCity_Gym_Text_SamuelPostBattle::
-    .string "You can go on to the DAEMON\n"
-    .string "LEAGUE only by outscoring our\l"
+    .string "You can go on to the REVIEW\n"
+    .string "BOARD only by outscoring our\l"
     .string "BENCHMARK LEADER!$"
 
 ViridianCity_Gym_Text_GymGuyAdvice::
